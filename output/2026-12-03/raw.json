@@ -27,6 +27,7 @@
    "vibe-coding",
    "wechat-minigame"
   ],
+<<<<<<< HEAD
   "stars": 4907,
   "forks": 739,
   "age_days": 7,
@@ -34,6 +35,15 @@
   "created": "2026-11-25",
   "relevance": 12.0,
   "score": 8412.0
+=======
+  "stars": 4960,
+  "forks": 747,
+  "age_days": 7,
+  "velocity": 708.57,
+  "created": "2026-11-25",
+  "relevance": 12.0,
+  "score": 8502.84
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -63,6 +73,7 @@
    "rust",
    "testing"
   ],
+<<<<<<< HEAD
   "stars": 645,
   "forks": 136,
   "age_days": 7,
@@ -70,6 +81,15 @@
   "created": "2026-11-25",
   "relevance": 3.5,
   "score": 322.49
+=======
+  "stars": 651,
+  "forks": 137,
+  "age_days": 7,
+  "velocity": 93.0,
+  "created": "2026-11-25",
+  "relevance": 3.5,
+  "score": 325.5
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -91,6 +111,7 @@
    "reproducible-research",
    "survival-game"
   ],
+<<<<<<< HEAD
   "stars": 462,
   "forks": 85,
   "age_days": 8,
@@ -98,6 +119,15 @@
   "created": "2026-11-24",
   "relevance": 3.5,
   "score": 202.12
+=======
+  "stars": 474,
+  "forks": 86,
+  "age_days": 8,
+  "velocity": 59.25,
+  "created": "2026-11-24",
+  "relevance": 3.5,
+  "score": 207.38
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -110,6 +140,7 @@
    "azurpromilia",
    "unity"
   ],
+<<<<<<< HEAD
   "stars": 154,
   "forks": 59,
   "age_days": 6,
@@ -117,6 +148,15 @@
   "created": "2026-11-26",
   "relevance": 5.0,
   "score": 128.35
+=======
+  "stars": 160,
+  "forks": 59,
+  "age_days": 6,
+  "velocity": 26.67,
+  "created": "2026-11-26",
+  "relevance": 5.0,
+  "score": 133.35
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -182,6 +222,7 @@
    "vulkan",
    "windows"
   ],
+<<<<<<< HEAD
   "stars": 340,
   "forks": 14,
   "age_days": 10,
@@ -189,6 +230,15 @@
   "created": "2026-11-22",
   "relevance": 3.5,
   "score": 119.0
+=======
+  "stars": 351,
+  "forks": 14,
+  "age_days": 10,
+  "velocity": 35.1,
+  "created": "2026-11-22",
+  "relevance": 3.5,
+  "score": 122.85
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -210,6 +260,7 @@
    "shaders",
    "vfx"
   ],
+<<<<<<< HEAD
   "stars": 47,
   "forks": 7,
   "age_days": 3,
@@ -217,6 +268,15 @@
   "created": "2026-11-29",
   "relevance": 7.5,
   "score": 117.53
+=======
+  "stars": 48,
+  "forks": 7,
+  "age_days": 3,
+  "velocity": 16.0,
+  "created": "2026-11-29",
+  "relevance": 7.5,
+  "score": 120.0
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -278,6 +338,7 @@
    "webgl",
    "wuxia"
   ],
+<<<<<<< HEAD
   "stars": 546,
   "forks": 87,
   "age_days": 21,
@@ -285,6 +346,15 @@
   "created": "2026-11-11",
   "relevance": 3.5,
   "score": 91.0
+=======
+  "stars": 547,
+  "forks": 87,
+  "age_days": 21,
+  "velocity": 26.05,
+  "created": "2026-11-11",
+  "relevance": 3.5,
+  "score": 91.17
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -302,6 +372,7 @@
    "unity2d",
    "urp"
   ],
+<<<<<<< HEAD
   "stars": 21,
   "forks": 7,
   "age_days": 2,
@@ -309,6 +380,15 @@
   "created": "2026-11-30",
   "relevance": 8.0,
   "score": 84.0
+=======
+  "stars": 22,
+  "forks": 7,
+  "age_days": 2,
+  "velocity": 11.0,
+  "created": "2026-11-30",
+  "relevance": 8.0,
+  "score": 88.0
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -318,7 +398,11 @@
   "lang": "C#",
   "topics": [],
   "stars": 379,
+<<<<<<< HEAD
   "forks": 98,
+=======
+  "forks": 99,
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
   "age_days": 34,
   "velocity": 11.15,
   "created": "2026-10-29",
@@ -464,6 +548,24 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "gityuanbao/liuxiaoyan-action",
+  "url": "https://github.com/gityuanbao/liuxiaoyan-action",
+  "desc": "刘晓艳行动｜把背单词变成闯关战斗：四级、六级、考研词库，拼写与选择题训练，Godot 背单词游戏。",
+  "lang": "TypeScript",
+  "topics": [],
+  "stars": 410,
+  "forks": 58,
+  "age_days": 14,
+  "velocity": 29.29,
+  "created": "2026-11-18",
+  "relevance": 1.5,
+  "score": 43.94
+ },
+ {
+  "source": "github",
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
   "title": "Wendystar0628/AI-All-Round-Bench",
   "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
   "desc": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition math, CUDA/CPU optimization, game AI, 3D/web apps, nested OS), 60–100 min each, no human help. Coming: AI Aesthetics.",
@@ -495,6 +597,7 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
   "title": "gityuanbao/liuxiaoyan-action",
   "url": "https://github.com/gityuanbao/liuxiaoyan-action",
   "desc": "刘晓艳行动｜把背单词变成闯关战斗：四级、六级、考研词库，拼写与选择题训练，Godot 背单词游戏。",
@@ -510,6 +613,8 @@
  },
  {
   "source": "github",
+=======
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
   "title": "owoevan-dev/sfx-skill",
   "url": "https://github.com/owoevan-dev/sfx-skill",
   "desc": "An Agent Skill that designs original sound effects for games and apps as editable layers of synthesis and CC0 field recordings, then renders variants, levels the set and exports for game engines. No audio-generation model.",
@@ -584,6 +689,7 @@
    "zelda-pc",
    "zelda-totk"
   ],
+<<<<<<< HEAD
   "stars": 349,
   "forks": 17,
   "age_days": 32,
@@ -591,6 +697,15 @@
   "created": "2026-10-30",
   "relevance": 3.0,
   "score": 32.73
+=======
+  "stars": 350,
+  "forks": 17,
+  "age_days": 33,
+  "velocity": 10.61,
+  "created": "2026-10-30",
+  "relevance": 3.0,
+  "score": 31.83
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "github",
@@ -648,6 +763,24 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "gameautoresearch/gameautoresearch.github.io",
+  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 79,
+  "forks": 9,
+  "age_days": 10,
+  "velocity": 7.9,
+  "created": "2026-11-22",
+  "relevance": 3.0,
+  "score": 23.7
+ },
+ {
+  "source": "github",
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
   "title": "FrogCosmonaut/cosmo_tree_gen",
   "url": "https://github.com/FrogCosmonaut/cosmo_tree_gen",
   "desc": "Procedural tree generator addon for Godot 4",
@@ -657,6 +790,7 @@
    "godot4",
    "procedural-generation"
   ],
+<<<<<<< HEAD
   "stars": 226,
   "forks": 21,
   "age_days": 36,
@@ -664,6 +798,15 @@
   "created": "2026-10-27",
   "relevance": 3.5,
   "score": 21.98
+=======
+  "stars": 227,
+  "forks": 21,
+  "age_days": 37,
+  "velocity": 6.14,
+  "created": "2026-10-27",
+  "relevance": 3.5,
+  "score": 21.49
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  },
  {
   "source": "Unity Blog",
@@ -682,6 +825,34 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "stripesvr/Gilla-Open-Source",
+  "url": "https://github.com/stripesvr/Gilla-Open-Source",
+  "desc": "I Reverse Engineered Gilla, And Now It's Open Sourced As A Unity Project...",
+  "lang": "C#",
+  "topics": [
+   "game",
+   "meta-quest",
+   "multiplayer",
+   "oculus-quest",
+   "photon-fusion",
+   "reverse-enginnering",
+   "unity",
+   "urp",
+   "vr"
+  ],
+  "stars": 28,
+  "forks": 16,
+  "age_days": 8,
+  "velocity": 3.5,
+  "created": "2026-11-24",
+  "relevance": 5.0,
+  "score": 17.5
+ },
+ {
+  "source": "github",
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
   "title": "twehrbein/ExMR",
   "url": "https://github.com/twehrbein/ExMR",
   "desc": "3D body, hand and foot motion (SMPL-X) from a single monocular video: world-grounded, with export for Blender, Unity, Unreal and humanoid robots. Official code of ExMR (arXiv 2610.26213).",
@@ -709,6 +880,7 @@
   "score": 17.05
  },
  {
+<<<<<<< HEAD
   "source": "github",
   "title": "stripesvr/Gilla-Open-Source",
   "url": "https://github.com/stripesvr/Gilla-Open-Source",
@@ -734,6 +906,8 @@
   "score": 16.9
  },
  {
+=======
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
   "source": "Unity Blog",
   "title": "Where 3D meets the real world: highlights from Unity Industry Summit Munich 2026",
   "url": "https://unity.com/blog/unity-industry-summit-munich-2026-recap",
@@ -1112,6 +1286,7 @@
   "created": "Fri, 27 Nov 2026",
   "relevance": 3.0,
   "score": 9.0
+<<<<<<< HEAD
  },
  {
   "source": "Unity Blog",
@@ -1127,5 +1302,7 @@
   "created": "Tue, 24 Nov 2026",
   "relevance": 3.0,
   "score": 9.0
+=======
+>>>>>>> f05c5c2 (radar: LLM commented edition 2026-12-03)
  }
 ]
