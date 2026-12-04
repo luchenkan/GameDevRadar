@@ -27,6 +27,7 @@
    "vibe-coding",
    "wechat-minigame"
   ],
+<<<<<<< HEAD
   "stars": 5217,
   "forks": 792,
   "age_days": 8,
@@ -34,6 +35,15 @@
   "created": "2026-11-25",
   "relevance": 12.0,
   "score": 7825.44
+=======
+  "stars": 5229,
+  "forks": 794,
+  "age_days": 8,
+  "velocity": 653.62,
+  "created": "2026-11-25",
+  "relevance": 12.0,
+  "score": 7843.44
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
  },
  {
   "source": "github",
@@ -46,6 +56,7 @@
    "azurpromilia",
    "unity"
   ],
+<<<<<<< HEAD
   "stars": 91,
   "forks": 22,
   "age_days": 1,
@@ -53,6 +64,15 @@
   "created": "2026-12-03",
   "relevance": 5.0,
   "score": 455.0
+=======
+  "stars": 92,
+  "forks": 23,
+  "age_days": 1,
+  "velocity": 92.0,
+  "created": "2026-12-03",
+  "relevance": 5.0,
+  "score": 460.0
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
  },
  {
   "source": "github",
@@ -110,6 +130,7 @@
    "reproducible-research",
    "survival-game"
   ],
+<<<<<<< HEAD
   "stars": 515,
   "forks": 91,
   "age_days": 9,
@@ -117,6 +138,15 @@
   "created": "2026-11-24",
   "relevance": 3.5,
   "score": 200.27
+=======
+  "stars": 516,
+  "forks": 92,
+  "age_days": 9,
+  "velocity": 57.33,
+  "created": "2026-11-24",
+  "relevance": 3.5,
+  "score": 200.66
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
  },
  {
   "source": "github",
@@ -165,6 +195,7 @@
    "vulkan",
    "windows"
   ],
+<<<<<<< HEAD
   "stars": 373,
   "forks": 14,
   "age_days": 11,
@@ -172,6 +203,15 @@
   "created": "2026-11-22",
   "relevance": 3.5,
   "score": 118.68
+=======
+  "stars": 374,
+  "forks": 14,
+  "age_days": 11,
+  "velocity": 34.0,
+  "created": "2026-11-22",
+  "relevance": 3.5,
+  "score": 119.0
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
  },
  {
   "source": "github",
@@ -239,6 +279,24 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "gameautoresearch/gameautoresearch.github.io",
+  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 353,
+  "forks": 24,
+  "age_days": 11,
+  "velocity": 32.09,
+  "created": "2026-11-22",
+  "relevance": 3.0,
+  "score": 96.27
+ },
+ {
+  "source": "github",
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
   "title": "eduardortizinijosa/gflfc-decryption-tool",
   "url": "https://github.com/eduardortizinijosa/gflfc-decryption-tool",
   "desc": "GFLFC Media Tool: Visual Workflow for UnityFS XOR, FlatBuffers, and CDN Subpackages",
@@ -274,6 +332,7 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
   "title": "gameautoresearch/gameautoresearch.github.io",
   "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
   "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
@@ -289,6 +348,8 @@
  },
  {
   "source": "github",
+=======
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
   "title": "op7418/guizang-game-skill",
   "url": "https://github.com/op7418/guizang-game-skill",
   "desc": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.",
@@ -328,7 +389,11 @@
   "lang": "C#",
   "topics": [],
   "stars": 380,
+<<<<<<< HEAD
   "forks": 98,
+=======
+  "forks": 99,
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
   "age_days": 35,
   "velocity": 10.86,
   "created": "2026-10-29",
@@ -438,6 +503,7 @@
   "desc": "刘晓艳行动｜把背单词变成闯关战斗：四级、六级、考研词库，拼写与选择题训练，Godot 背单词游戏。",
   "lang": "TypeScript",
   "topics": [],
+<<<<<<< HEAD
   "stars": 518,
   "forks": 73,
   "age_days": 15,
@@ -445,6 +511,15 @@
   "created": "2026-11-18",
   "relevance": 1.5,
   "score": 51.8
+=======
+  "stars": 524,
+  "forks": 74,
+  "age_days": 15,
+  "velocity": 34.93,
+  "created": "2026-11-18",
+  "relevance": 1.5,
+  "score": 52.39
+>>>>>>> 7c46d82 (radar: LLM commented edition 2026-12-04)
  },
  {
   "source": "github",
