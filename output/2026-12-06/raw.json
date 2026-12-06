@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 5647,
-  "forks": 868,
+  "stars": 5702,
+  "forks": 875,
   "age_days": 10,
-  "velocity": 564.7,
+  "velocity": 570.2,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 6776.4
+  "score": 6842.4
  },
  {
   "source": "github",
@@ -46,13 +46,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 247,
-  "forks": 61,
+  "stars": 272,
+  "forks": 67,
   "age_days": 3,
-  "velocity": 82.33,
+  "velocity": 90.67,
   "created": "2026-12-03",
   "relevance": 5.0,
-  "score": 411.65
+  "score": 453.35
  },
  {
   "source": "github",
@@ -82,13 +82,13 @@
    "rust",
    "testing"
   ],
-  "stars": 688,
-  "forks": 144,
-  "age_days": 10,
-  "velocity": 68.8,
+  "stars": 694,
+  "forks": 146,
+  "age_days": 11,
+  "velocity": 63.09,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 240.8
+  "score": 220.81
  },
  {
   "source": "github",
@@ -110,13 +110,13 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 626,
-  "forks": 109,
-  "age_days": 11,
-  "velocity": 56.91,
+  "stars": 640,
+  "forks": 112,
+  "age_days": 12,
+  "velocity": 53.33,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 199.19
+  "score": 186.66
  },
  {
   "source": "github",
@@ -129,13 +129,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 264,
-  "forks": 81,
+  "stars": 282,
+  "forks": 84,
   "age_days": 9,
-  "velocity": 29.33,
+  "velocity": 31.33,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 146.65
+  "score": 156.65
  },
  {
   "source": "github",
@@ -144,28 +144,13 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
-  "stars": 20,
+  "stars": 22,
   "forks": 2,
   "age_days": 1,
-  "velocity": 20.0,
+  "velocity": 22.0,
   "created": "2026-12-04",
   "relevance": 7.0,
-  "score": 140.0
- },
- {
-  "source": "github",
-  "title": "gameautoresearch/gameautoresearch.github.io",
-  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
-  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
-  "lang": "Python",
-  "topics": [],
-  "stars": 463,
-  "forks": 30,
-  "age_days": 13,
-  "velocity": 35.62,
-  "created": "2026-11-22",
-  "relevance": 3.0,
-  "score": 106.86
+  "score": 154.0
  },
  {
   "source": "github",
@@ -195,38 +180,28 @@
    "vulkan",
    "windows"
   ],
-  "stars": 387,
+  "stars": 388,
   "forks": 14,
   "age_days": 13,
-  "velocity": 29.77,
+  "velocity": 29.85,
   "created": "2026-11-22",
   "relevance": 3.5,
-  "score": 104.19
+  "score": 104.48
  },
  {
   "source": "github",
-  "title": "Haoo-7/BD2VoiceRestore",
-  "url": "https://github.com/Haoo-7/BD2VoiceRestore",
-  "desc": "Brown Dust 2 (3.5th Anniversary PC Client) BepInEx 5 plugin to restore original voices while keeping R18 visuals, with native in-game Settings UI switcher.",
-  "lang": "C#",
-  "topics": [
-   "bepinex",
-   "bepinex-plugin",
-   "brown-dust-2",
-   "browndust2",
-   "game-mod",
-   "harmony",
-   "unity",
-   "voice-restore",
-   "windows"
-  ],
-  "stars": 58,
-  "forks": 3,
-  "age_days": 2,
-  "velocity": 29.0,
-  "created": "2026-12-03",
+  "title": "gameautoresearch/gameautoresearch.github.io",
+  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 467,
+  "forks": 31,
+  "age_days": 14,
+  "velocity": 33.36,
+  "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 87.0
+  "score": 100.08
  },
  {
   "source": "github",
@@ -368,12 +343,52 @@
   "lang": "C#",
   "topics": [],
   "stars": 384,
-  "forks": 101,
+  "forks": 102,
   "age_days": 37,
   "velocity": 10.38,
   "created": "2026-10-29",
   "relevance": 7.0,
   "score": 72.66
+ },
+ {
+  "source": "github",
+  "title": "Haoo-7/BD2VoiceRestore",
+  "url": "https://github.com/Haoo-7/BD2VoiceRestore",
+  "desc": "Brown Dust 2 (3.5th Anniversary PC Client) BepInEx 5 plugin to restore original voices while keeping R18 visuals, with native in-game Settings UI switcher.",
+  "lang": "C#",
+  "topics": [
+   "bepinex",
+   "bepinex-plugin",
+   "brown-dust-2",
+   "browndust2",
+   "game-mod",
+   "harmony",
+   "unity",
+   "voice-restore",
+   "windows"
+  ],
+  "stars": 60,
+  "forks": 3,
+  "age_days": 3,
+  "velocity": 20.0,
+  "created": "2026-12-03",
+  "relevance": 3.0,
+  "score": 60.0
+ },
+ {
+  "source": "github",
+  "title": "gityuanbao/liuxiaoyan-action",
+  "url": "https://github.com/gityuanbao/liuxiaoyan-action",
+  "desc": "刘晓艳行动｜把背单词变成闯关战斗：四级、六级、考研词库，拼写与选择题训练，Godot 背单词游戏。",
+  "lang": "TypeScript",
+  "topics": [],
+  "stars": 639,
+  "forks": 90,
+  "age_days": 17,
+  "velocity": 37.59,
+  "created": "2026-11-18",
+  "relevance": 1.5,
+  "score": 56.39
  },
  {
   "source": "github",
@@ -405,50 +420,11 @@
   ],
   "stars": 189,
   "forks": 18,
-  "age_days": 42,
-  "velocity": 4.5,
+  "age_days": 43,
+  "velocity": 4.4,
   "created": "2026-10-24",
   "relevance": 12.5,
-  "score": 56.25
- },
- {
-  "source": "github",
-  "title": "gityuanbao/liuxiaoyan-action",
-  "url": "https://github.com/gityuanbao/liuxiaoyan-action",
-  "desc": "刘晓艳行动｜把背单词变成闯关战斗：四级、六级、考研词库，拼写与选择题训练，Godot 背单词游戏。",
-  "lang": "TypeScript",
-  "topics": [],
-  "stars": 632,
-  "forks": 90,
-  "age_days": 17,
-  "velocity": 37.18,
-  "created": "2026-11-18",
-  "relevance": 1.5,
-  "score": 55.77
- },
- {
-  "source": "github",
-  "title": "ASMALLSHELL/Scallop-OpenSource",
-  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
-  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
-  "lang": "C#",
-  "topics": [
-   "gamedev",
-   "hlsl",
-   "pixel-art",
-   "shader",
-   "tilemap",
-   "unity",
-   "unity2d",
-   "urp"
-  ],
-  "stars": 31,
-  "forks": 10,
-  "age_days": 5,
-  "velocity": 6.2,
-  "created": "2026-11-30",
-  "relevance": 8.0,
-  "score": 49.6
+  "score": 55.0
  },
  {
   "source": "github",
@@ -473,13 +449,13 @@
    "threejs",
    "webgpu"
   ],
-  "stars": 258,
+  "stars": 266,
   "forks": 11,
   "age_days": 42,
-  "velocity": 6.14,
+  "velocity": 6.33,
   "created": "2026-10-24",
   "relevance": 7.5,
-  "score": 46.05
+  "score": 47.48
  },
  {
   "source": "github",
@@ -516,6 +492,30 @@
   "created": "2026-11-27",
   "relevance": 2.0,
   "score": 43.76
+ },
+ {
+  "source": "github",
+  "title": "ASMALLSHELL/Scallop-OpenSource",
+  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
+  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
+  "lang": "C#",
+  "topics": [
+   "gamedev",
+   "hlsl",
+   "pixel-art",
+   "shader",
+   "tilemap",
+   "unity",
+   "unity2d",
+   "urp"
+  ],
+  "stars": 31,
+  "forks": 10,
+  "age_days": 6,
+  "velocity": 5.17,
+  "created": "2026-11-30",
+  "relevance": 8.0,
+  "score": 41.36
  },
  {
   "source": "github",
@@ -570,11 +570,39 @@
   ],
   "stars": 261,
   "forks": 41,
-  "age_days": 40,
-  "velocity": 6.53,
+  "age_days": 41,
+  "velocity": 6.37,
   "created": "2026-10-26",
   "relevance": 5.5,
-  "score": 35.91
+  "score": 35.04
+ },
+ {
+  "source": "github",
+  "title": "888wing/pixel-vfx-codex",
+  "url": "https://github.com/888wing/pixel-vfx-codex",
+  "desc": "138 pixel-art VFX: 64 game effects, 28 original ultimates, 10 mass spells, 12 scale-ladder spells (10 → 10,000 enemies), 12 spells with a twist, 12 summoned and enchanted weapons. Honest hit areas, kill counter, guide paths. Three cameras (3D / 2.5D / 2D), tunable knobs, prompts for Godot, Unity, Three.js, Canvas. MIT.",
+  "lang": "JavaScript",
+  "topics": [
+   "canvas",
+   "dithering",
+   "game-development",
+   "gamedev",
+   "godot",
+   "isometric",
+   "pixel-art",
+   "prompt",
+   "sprite-sheet",
+   "threejs",
+   "unity",
+   "vfx"
+  ],
+  "stars": 145,
+  "forks": 20,
+  "age_days": 32,
+  "velocity": 4.53,
+  "created": "2026-11-03",
+  "relevance": 7.0,
+  "score": 31.71
  },
  {
   "source": "github",
@@ -597,41 +625,13 @@
    "sound-effects",
    "unity"
   ],
-  "stars": 79,
+  "stars": 80,
   "forks": 9,
-  "age_days": 13,
-  "velocity": 6.08,
+  "age_days": 14,
+  "velocity": 5.71,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 33.44
- },
- {
-  "source": "github",
-  "title": "888wing/pixel-vfx-codex",
-  "url": "https://github.com/888wing/pixel-vfx-codex",
-  "desc": "138 pixel-art VFX: 64 game effects, 28 original ultimates, 10 mass spells, 12 scale-ladder spells (10 → 10,000 enemies), 12 spells with a twist, 12 summoned and enchanted weapons. Honest hit areas, kill counter, guide paths. Three cameras (3D / 2.5D / 2D), tunable knobs, prompts for Godot, Unity, Three.js, Canvas. MIT.",
-  "lang": "JavaScript",
-  "topics": [
-   "canvas",
-   "dithering",
-   "game-development",
-   "gamedev",
-   "godot",
-   "isometric",
-   "pixel-art",
-   "prompt",
-   "sprite-sheet",
-   "threejs",
-   "unity",
-   "vfx"
-  ],
-  "stars": 144,
-  "forks": 20,
-  "age_days": 32,
-  "velocity": 4.5,
-  "created": "2026-11-03",
-  "relevance": 7.0,
-  "score": 31.5
+  "score": 31.41
  },
  {
   "source": "github",
@@ -682,11 +682,11 @@
   ],
   "stars": 70,
   "forks": 2,
-  "age_days": 31,
-  "velocity": 2.26,
+  "age_days": 32,
+  "velocity": 2.19,
   "created": "2026-11-04",
   "relevance": 11.0,
-  "score": 24.86
+  "score": 24.09
  },
  {
   "source": "github",
@@ -823,13 +823,13 @@
    "xbox",
    "xbox-series-x"
   ],
-  "stars": 107,
+  "stars": 109,
   "forks": 6,
   "age_days": 20,
-  "velocity": 5.35,
+  "velocity": 5.45,
   "created": "2026-11-15",
   "relevance": 3.0,
-  "score": 16.05
+  "score": 16.35
  },
  {
   "source": "github",
@@ -948,21 +948,6 @@
  },
  {
   "source": "github",
-  "title": "pgszz/-Cultivation-in-the-Gu-Realm",
-  "url": "https://github.com/pgszz/-Cultivation-in-the-Gu-Realm",
-  "desc": "《蛊道修仙：青茅山》：以《蛊真人》为背景的 Godot 2D 单机自由探索游戏，包含 120 种蛊虫的用养炼、空窍修行、三寨与地下探索、地形破坏、元素反应及 NPC 交流交易。持续开发中。 QQ 交流群：568395119。",
-  "lang": "GDScript",
-  "topics": [],
-  "stars": 107,
-  "forks": 8,
-  "age_days": 17,
-  "velocity": 6.29,
-  "created": "2026-11-18",
-  "relevance": 2.0,
-  "score": 12.58
- },
- {
-  "source": "github",
   "title": "kukemc/gandi3",
   "url": "https://github.com/kukemc/gandi3",
   "desc": "Scratch, turned into a visual 2D game engine: dockable editor, physics, 2D lighting, particles, tilemaps, animation state machines, a debugger, and a CLI for AI coding agents.",
@@ -979,13 +964,13 @@
    "visual-programming",
    "webgl"
   ],
-  "stars": 12,
+  "stars": 13,
   "forks": 3,
   "age_days": 4,
-  "velocity": 3.0,
+  "velocity": 3.25,
   "created": "2026-12-01",
   "relevance": 4.0,
-  "score": 12.0
+  "score": 13.0
  },
  {
   "source": "Unity Blog",
@@ -1016,6 +1001,21 @@
   "created": "Mon, 30 Nov 2026",
   "relevance": 4.0,
   "score": 12.0
+ },
+ {
+  "source": "github",
+  "title": "pgszz/-Cultivation-in-the-Gu-Realm",
+  "url": "https://github.com/pgszz/-Cultivation-in-the-Gu-Realm",
+  "desc": "《蛊道修仙：青茅山》：以《蛊真人》为背景的 Godot 2D 单机自由探索游戏，包含 120 种蛊虫的用养炼、空窍修行、三寨与地下探索、地形破坏、元素反应及 NPC 交流交易。持续开发中。 QQ 交流群：568395119。",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 107,
+  "forks": 9,
+  "age_days": 18,
+  "velocity": 5.94,
+  "created": "2026-11-18",
+  "relevance": 2.0,
+  "score": 11.88
  },
  {
   "source": "github",
