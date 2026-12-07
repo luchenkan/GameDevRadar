@@ -1,26 +1,28 @@
-# 游戏开发技术雷达 · 2026-12-06（LLM 点评版）
+# 游戏开发技术雷达 · 2026-12-07（LLM 点评版）
 
-> 采集于 2026-12-06 10:23 (UTC+8)。reddit/Unity 论坛照常 403，已跳过，不影响主榜；今日原始候选 317 条。
+> 采集于 2026-12-07 10:23 (UTC+8)。reddit/Unity 论坛照常 403，已跳过，不影响主榜；今日原始候选 317 条。
 
 **今日看点**
 
-1. **新上 wrong-nebula/bonedry**：纯 Rust（Native+WASM）无头骨骼绑定/运动学/程序化动画引擎，面向 AI agent 与游戏引擎——今日唯一真新货，TA/程序化动画管线值得翻。
-2. **opengame 十日 5647★**、日增不足 200 持续退烧；gameautoresearch 463★、AI-All-Round-Bench 258★ 测评双雄缓涨。
-3. **棕色尘埃2 语音恢复 mod（BD2VoiceRestore）上榜即剔**；Cabbird/Kibo 等灰色家族继续全剔（今日共 11 条）。
+1. **今日两条真新货**：unity-led-gi（URP 下 LED 视频面板轻量 GI，虚拟制片对口）与 GeoMeshy（AI agent 纯代码写 game-ready 3D 模型，无 GPU 无 Blender）——"代码即资产"路线再添一员。
+2. **bonedry 两日 47★ 翻倍以上**——程序化动画新玩具起量；AI-All-Round-Bench 284★、gameautoresearch 478★ 测评双雄继续涨。
+3. **opengame 十一日 5845★**、日增约 200 平稳退烧；灰色/SEO 家族今日剔 9 条，部分老面孔开始掉榜。
 
 ![候选评分 Top10](chart-score.png)
 
 | 评分 | 项目 / 话题 | 来源 | 信号 | 简介 | 点评 |
 |---|---|---|---|---|---|
-| 6776.4 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | github | 5647★ / 10天 | The Super Game Agent — ship your first $100K game with AI. U | 把 20+ coding agent 编成"AI 游戏工作室"，直发微信/抖音小游戏；十日 5647★、日增持续退烧，方向对口但先看代码再下结论。 |
-| 140.0 | [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) | github | 20★ / 1天 | Pure-Rust (Native + WASM) headless rigging, kinematics & pro | 纯 Rust 无头骨骼绑定/运动学/程序化动画引擎，Native+WASM 双端、面向 AI agent 与游戏引擎；做程序化动画/TA 管线的值得翻，Unity 侧需自桥接。 |
-| 106.86 | [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io) | github | 463★ / 13天 | Game Autoresearch Bench measures how well AI agents train ga | 测 AI agent 在算力预算内训练游戏策略的基准；偏研究向，但作为游戏 AI agent 能力标尺值得扫一眼，趋势级。 |
-| 81.23 | [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | github | 557★ / 24天 | 歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent sk | 歸藏出品的 agent skill：three.js 单 HTML + AI 素材直出可玩 3D 动作游戏；"从零到可玩"的 skill 编排是 AI 工作流最强样板，必拆。 |
-| 73.72 | [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx) | github | 59★ / 6天 | Game VFX for Godot 4, written as JSON that compiles to GLSL. | Godot 4 特效即 JSON、编译出 GLSL 的新玩具；"特效即数据"的 DSL 思路对 Unity 侧特效管线也有启发，趋势级。 |
-| 72.66 | [brenpoly/CardboardXR](https://github.com/brenpoly/CardboardXR) | github | 384★ / 37天 | Mobile VR with 6DoF head tracking, passthrough and hand trac | 用 ARCore/ARKit 给手机 VR 补 6DoF/透视/手势的 Unity 插件；做 XR 玩法验证不用再等 Quest，移动端原型利器。 |
-| 56.25 | [rtmandreyev/construct](https://github.com/rtmandreyev/construct) | github | 189★ / 42天 | Persistent, editable objects for AI agents: researched part  | 给 AI agent 的持久可编辑对象系统：逐部件研究、来源溯源，可带入游戏/影视/CAD；agent 基础设施新思路，TA/程序化管线值得看。 |
-| 49.6 | [ASMALLSHELL/Scallop-OpenSource](https://github.com/ASMALLSHELL/Scallop-OpenSource) | github | 31★ / 5天 | 扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光  | Unity 2D/URP 2D 渲染与性能优化源码合集：双网格铺图、地板过渡、法线受光等实战技巧；小众但正中 URP/性能画像，值得翻。 |
-| 46.05 | [Wendystar0628/AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench) | github | 258★ / 42天 | AI全能测评 \| AI All-Round Bench: timed challenge benchmarks for | AI coding agent 限时挑战基准（含游戏 AI、3D/web 应用等 10 类任务）；非游戏工具，但评估手头 agent 实战能力时值得对照，趋势级。 |
+| 6376.32 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | github | 5845★ / 11天 | The Super Game Agent — ship your first $100K game with AI. U | 把 20+ coding agent 编成"AI 游戏工作室"，直发微信/抖音小游戏；十一日 5845★、日增平稳，方向对口但先看代码再下结论。 |
+| 164.5 | [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) | github | 47★ / 2天 | Pure-Rust (Native + WASM) headless rigging, kinematics & pro | 纯 Rust 无头骨骼绑定/运动学/程序化动画引擎，Native+WASM 双端、面向 AI agent；两日星数翻倍，TA/程序化动画管线值得翻，Unity 侧需自桥接。 |
+| 102.42 | [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io) | github | 478★ / 14天 | Game Autoresearch Bench measures how well AI agents train ga | 测 AI agent 在算力预算内训练游戏策略的基准；偏研究向，但作为游戏 AI agent 能力标尺值得扫一眼，趋势级。 |
+| 78.54 | [op7418/guizang-game-skill](https://github.com/op7418/guizang-game-skill) | github | 561★ / 25天 | 歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent sk | 歸藏出品的 agent skill：three.js 单 HTML + AI 素材直出可玩 3D 动作游戏；"从零到可玩"的 skill 编排是 AI 工作流最强样板，必拆。 |
+| 70.91 | [brenpoly/CardboardXR](https://github.com/brenpoly/CardboardXR) | github | 385★ / 38天 | Mobile VR with 6DoF head tracking, passthrough and hand trac | 用 ARCore/ARKit 给手机 VR 补 6DoF/透视/手势的 Unity 插件；做 XR 玩法验证不用再等 Quest，移动端原型利器。 |
+| 63.22 | [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx) | github | 59★ / 7天 | Game VFX for Godot 4, written as JSON that compiles to GLSL. | Godot 4 特效即 JSON、编译出 GLSL 的新玩具；"特效即数据"的 DSL 思路对 Unity 侧特效管线也有启发，趋势级。 |
+| 56.38 | [rtmandreyev/construct](https://github.com/rtmandreyev/construct) | github | 194★ / 43天 | Persistent, editable objects for AI agents: researched part  | 给 AI agent 的持久可编辑对象系统：逐部件研究、来源溯源，可带入游戏/影视/CAD；agent 基础设施新思路，TA/程序化管线值得看。 |
+| 49.5 | [Wendystar0628/AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench) | github | 284★ / 43天 | AI全能测评 \| AI All-Round Bench: timed challenge benchmarks for | AI coding agent 限时挑战基准（含游戏 AI、3D/web 应用等 10 类任务）；非游戏工具，但评估手头 agent 实战能力时值得对照，趋势级。 |
+| 48.0 | [LucasLuchetta/GeoMeshy](https://github.com/LucasLuchetta/GeoMeshy) | github | 12★ / 1天 | Game-ready 3D models written as code by AI agents. No image  | AI agent 纯代码写 game-ready 3D 模型：无图像/3D 生成器、无 Blender、无 GPU；与 spritekiln/construct 同思路的"代码即资产"路线，资产管线 AI 化新样本。 |
+| 45.36 | [ASMALLSHELL/Scallop-OpenSource](https://github.com/ASMALLSHELL/Scallop-OpenSource) | github | 34★ / 6天 | 扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光  | Unity 2D/URP 2D 渲染与性能优化源码合集：双网格铺图、地板过渡、法线受光等实战技巧；小众但正中 URP/性能画像，值得翻。 |
+| 45.0 | [Yothuba3/unity-led-gi](https://github.com/Yothuba3/unity-led-gi) | github | 9★ / 1天 | Lightweight GI from LED video panels for Unity URP: tile ave | URP 下 LED 视频面板轻量 GI：tile 均值×烘焙权重→L1 SH volume，含 per-panel 阴影与屏幕空间 shadow mask/雾；虚拟制片/LED 场景打光正中 URP 画像，9★ 新仓值得抢先看。 |
 
 ![候选来源构成](chart-sources.png)
 
