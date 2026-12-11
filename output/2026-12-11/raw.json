@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 6616,
-  "forks": 997,
-  "age_days": 15,
-  "velocity": 441.07,
+  "stars": 6690,
+  "forks": 1007,
+  "age_days": 16,
+  "velocity": 418.12,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 5292.84
+  "score": 5017.44
  },
  {
   "source": "github",
@@ -60,39 +60,41 @@
  },
  {
   "source": "github",
-  "title": "sejalchy2003-png/hollow-knight-silksong-rosary-silk-crest-save-fakalan",
-  "url": "https://github.com/sejalchy2003-png/hollow-knight-silksong-rosary-silk-crest-save-fakalan",
-  "desc": "Edit rosaries, silk, and crests in a Silksong save before loading.",
-  "lang": "HTML",
+  "title": "CabbirdAP/Kibo",
+  "url": "https://github.com/CabbirdAP/Kibo",
+  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+  "lang": "C++",
   "topics": [
-   "bepinex",
-   "crest",
-   "debug-mod",
-   "editor",
-   "file",
-   "hollow-crest",
-   "hollow-editor",
-   "hollow-file",
-   "hollow-knight-silksong",
-   "hollow-rosary",
-   "hollow-save",
-   "hollow-silk",
-   "rosary",
-   "save",
-   "save-editor",
-   "silk",
-   "silksong",
-   "unity",
-   "windows-10",
-   "windows-11"
+   "azur-promilia",
+   "azurpromilia",
+   "unity"
   ],
-  "stars": 108,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 108.0,
-  "created": "2026-12-09",
-  "relevance": 3.5,
-  "score": 378.0
+  "stars": 384,
+  "forks": 84,
+  "age_days": 8,
+  "velocity": 48.0,
+  "created": "2026-12-03",
+  "relevance": 5.0,
+  "score": 240.0
+ },
+ {
+  "source": "github",
+  "title": "CabbirdAP/Cabbird",
+  "url": "https://github.com/CabbirdAP/Cabbird",
+  "desc": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+  "lang": "C++",
+  "topics": [
+   "azur-promilia",
+   "azurpromilia",
+   "unity"
+  ],
+  "stars": 710,
+  "forks": 124,
+  "age_days": 15,
+  "velocity": 47.33,
+  "created": "2026-11-26",
+  "relevance": 5.0,
+  "score": 236.65
  },
  {
   "source": "github",
@@ -124,49 +126,47 @@
   ],
   "stars": 161,
   "forks": 4,
-  "age_days": 5,
-  "velocity": 32.2,
+  "age_days": 6,
+  "velocity": 26.83,
   "created": "2026-12-05",
   "relevance": 7.5,
-  "score": 241.5
+  "score": 201.22
  },
  {
   "source": "github",
-  "title": "CabbirdAP/Kibo",
-  "url": "https://github.com/CabbirdAP/Kibo",
-  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
-  "lang": "C++",
+  "title": "sejalchy2003-png/hollow-knight-silksong-rosary-silk-crest-save-fakalan",
+  "url": "https://github.com/sejalchy2003-png/hollow-knight-silksong-rosary-silk-crest-save-fakalan",
+  "desc": "Edit rosaries, silk, and crests in a Silksong save before loading.",
+  "lang": "HTML",
   "topics": [
-   "azur-promilia",
-   "azurpromilia",
-   "unity"
+   "bepinex",
+   "crest",
+   "debug-mod",
+   "editor",
+   "file",
+   "hollow-crest",
+   "hollow-editor",
+   "hollow-file",
+   "hollow-knight-silksong",
+   "hollow-rosary",
+   "hollow-save",
+   "hollow-silk",
+   "rosary",
+   "save",
+   "save-editor",
+   "silk",
+   "silksong",
+   "unity",
+   "windows-10",
+   "windows-11"
   ],
-  "stars": 377,
-  "forks": 84,
-  "age_days": 8,
-  "velocity": 47.12,
-  "created": "2026-12-03",
-  "relevance": 5.0,
-  "score": 235.6
- },
- {
-  "source": "github",
-  "title": "CabbirdAP/Cabbird",
-  "url": "https://github.com/CabbirdAP/Cabbird",
-  "desc": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
-  "lang": "C++",
-  "topics": [
-   "azur-promilia",
-   "azurpromilia",
-   "unity"
-  ],
-  "stars": 651,
-  "forks": 116,
-  "age_days": 14,
-  "velocity": 46.5,
-  "created": "2026-11-26",
-  "relevance": 5.0,
-  "score": 232.5
+  "stars": 108,
+  "forks": 0,
+  "age_days": 2,
+  "velocity": 54.0,
+  "created": "2026-12-09",
+  "relevance": 3.5,
+  "score": 189.0
  },
  {
   "source": "github",
@@ -190,13 +190,13 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 835,
-  "forks": 148,
-  "age_days": 16,
-  "velocity": 52.19,
+  "stars": 841,
+  "forks": 149,
+  "age_days": 17,
+  "velocity": 49.47,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 182.66
+  "score": 173.14
  },
  {
   "source": "github",
@@ -226,13 +226,72 @@
    "rust",
    "testing"
   ],
-  "stars": 782,
-  "forks": 163,
-  "age_days": 15,
-  "velocity": 52.13,
+  "stars": 791,
+  "forks": 165,
+  "age_days": 16,
+  "velocity": 49.44,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 182.46
+  "score": 173.04
+ },
+ {
+  "source": "github",
+  "title": "PHUMWIWAT/3d-inflate",
+  "url": "https://github.com/PHUMWIWAT/3d-inflate",
+  "desc": "AI agent skill (SKILL.md) that turns PNG images and procedural or AI-generated models into low-poly, game-ready FiveM / GTA V props: Blender + Sollumz export, animation, PBR materials and particle effects.",
+  "lang": "Python",
+  "topics": [
+   "3d-modeling",
+   "agent-skills",
+   "ai-agents",
+   "blender",
+   "blender-python",
+   "claude-code",
+   "claude-skills",
+   "codewalker",
+   "fivem",
+   "game-assets",
+   "gta5",
+   "image-to-3d",
+   "low-poly",
+   "mesh-generation",
+   "pbr-materials",
+   "png-to-3d",
+   "procedural-generation",
+   "redm",
+   "skill-md",
+   "sollumz"
+  ],
+  "stars": 68,
+  "forks": 4,
+  "age_days": 4,
+  "velocity": 17.0,
+  "created": "2026-12-07",
+  "relevance": 10.0,
+  "score": 170.0
+ },
+ {
+  "source": "github",
+  "title": "csdjk/LcL-SilkAndShade",
+  "url": "https://github.com/csdjk/LcL-SilkAndShade",
+  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
+  "lang": "C#",
+  "topics": [
+   "cloth-simulation",
+   "hlsl",
+   "technical-art",
+   "toon-shader",
+   "unity",
+   "urp",
+   "webgl"
+  ],
+  "stars": 20,
+  "forks": 6,
+  "age_days": 1,
+  "velocity": 20.0,
+  "created": "2026-12-10",
+  "relevance": 7.0,
+  "score": 140.0
  },
  {
   "source": "github",
@@ -241,13 +300,13 @@
   "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
   "lang": "Rust",
   "topics": [],
-  "stars": 155,
+  "stars": 161,
   "forks": 17,
-  "age_days": 4,
-  "velocity": 38.75,
+  "age_days": 5,
+  "velocity": 32.2,
   "created": "2026-12-06",
   "relevance": 4.0,
-  "score": 155.0
+  "score": 128.8
  },
  {
   "source": "github",
@@ -266,13 +325,28 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 308,
-  "forks": 40,
-  "age_days": 18,
-  "velocity": 17.11,
+  "stars": 317,
+  "forks": 44,
+  "age_days": 19,
+  "velocity": 16.68,
   "created": "2026-11-22",
   "relevance": 7.0,
-  "score": 119.77
+  "score": 116.76
+ },
+ {
+  "source": "github",
+  "title": "wrong-nebula/bonedry",
+  "url": "https://github.com/wrong-nebula/bonedry",
+  "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
+  "lang": "Rust",
+  "topics": [],
+  "stars": 98,
+  "forks": 14,
+  "age_days": 6,
+  "velocity": 16.33,
+  "created": "2026-12-04",
+  "relevance": 7.0,
+  "score": 114.31
  },
  {
   "source": "github",
@@ -302,43 +376,13 @@
    "unity",
    "unreal-engine"
   ],
-  "stars": 320,
+  "stars": 326,
   "forks": 32,
-  "age_days": 31,
-  "velocity": 10.32,
+  "age_days": 32,
+  "velocity": 10.19,
   "created": "2026-11-09",
   "relevance": 11.0,
-  "score": 113.52
- },
- {
-  "source": "github",
-  "title": "wrong-nebula/bonedry",
-  "url": "https://github.com/wrong-nebula/bonedry",
-  "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
-  "lang": "Rust",
-  "topics": [],
-  "stars": 94,
-  "forks": 14,
-  "age_days": 6,
-  "velocity": 15.67,
-  "created": "2026-12-04",
-  "relevance": 7.0,
-  "score": 109.69
- },
- {
-  "source": "github",
-  "title": "gameautoresearch/gameautoresearch.github.io",
-  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
-  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
-  "lang": "Python",
-  "topics": [],
-  "stars": 503,
-  "forks": 35,
-  "age_days": 18,
-  "velocity": 27.94,
-  "created": "2026-11-22",
-  "relevance": 3.0,
-  "score": 83.82
+  "score": 112.09
  },
  {
   "source": "github",
@@ -378,6 +422,21 @@
  },
  {
   "source": "github",
+  "title": "gameautoresearch/gameautoresearch.github.io",
+  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 502,
+  "forks": 35,
+  "age_days": 19,
+  "velocity": 26.42,
+  "created": "2026-11-22",
+  "relevance": 3.0,
+  "score": 79.26
+ },
+ {
+  "source": "github",
   "title": "francosae/maneki-vfx",
   "url": "https://github.com/francosae/maneki-vfx",
   "desc": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
@@ -396,13 +455,13 @@
    "shaders",
    "vfx"
   ],
-  "stars": 119,
+  "stars": 121,
   "forks": 10,
-  "age_days": 11,
-  "velocity": 10.82,
+  "age_days": 12,
+  "velocity": 10.08,
   "created": "2026-11-29",
   "relevance": 7.5,
-  "score": 81.15
+  "score": 75.6
  },
  {
   "source": "github",
@@ -429,13 +488,13 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 578,
-  "forks": 89,
+  "stars": 580,
+  "forks": 90,
   "age_days": 29,
-  "velocity": 19.93,
+  "velocity": 20.0,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 69.75
+  "score": 70.0
  },
  {
   "source": "github",
@@ -444,36 +503,13 @@
   "desc": "Mobile VR with 6DoF head tracking, passthrough and hand tracking, from ARCore and ARKit, in Unity",
   "lang": "C#",
   "topics": [],
-  "stars": 393,
+  "stars": 395,
   "forks": 107,
   "age_days": 42,
-  "velocity": 9.36,
+  "velocity": 9.4,
   "created": "2026-10-29",
   "relevance": 7.0,
-  "score": 65.52
- },
- {
-  "source": "github",
-  "title": "csdjk/LcL-SilkAndShade",
-  "url": "https://github.com/csdjk/LcL-SilkAndShade",
-  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
-  "lang": "C#",
-  "topics": [
-   "cloth-simulation",
-   "hlsl",
-   "technical-art",
-   "toon-shader",
-   "unity",
-   "urp",
-   "webgl"
-  ],
-  "stars": 9,
-  "forks": 2,
-  "age_days": 1,
-  "velocity": 9.0,
-  "created": "2026-12-10",
-  "relevance": 7.0,
-  "score": 63.0
+  "score": 65.8
  },
  {
   "source": "github",
@@ -482,13 +518,13 @@
   "desc": "Lightweight GI from LED video panels for Unity URP: tile averages x baked weights -> L1 SH volume, per-panel shadow maps, screen-space shadow mask and fog.",
   "lang": "C#",
   "topics": [],
-  "stars": 48,
+  "stars": 49,
   "forks": 4,
   "age_days": 4,
-  "velocity": 12.0,
+  "velocity": 12.25,
   "created": "2026-12-06",
   "relevance": 5.0,
-  "score": 60.0
+  "score": 61.25
  },
  {
   "source": "github",
@@ -553,13 +589,13 @@
    "windows-10",
    "windows-11"
   ],
-  "stars": 176,
+  "stars": 175,
   "forks": 0,
   "age_days": 13,
-  "velocity": 13.54,
+  "velocity": 13.46,
   "created": "2026-11-27",
   "relevance": 3.5,
-  "score": 47.39
+  "score": 47.11
  },
  {
   "source": "github",
@@ -581,13 +617,13 @@
    "unity",
    "vfx"
   ],
-  "stars": 184,
+  "stars": 188,
   "forks": 23,
   "age_days": 37,
-  "velocity": 4.97,
+  "velocity": 5.08,
   "created": "2026-11-03",
   "relevance": 7.0,
-  "score": 34.79
+  "score": 35.56
  },
  {
   "source": "github",
@@ -614,13 +650,13 @@
    "voice-generator",
    "web-audio"
   ],
-  "stars": 152,
+  "stars": 153,
   "forks": 9,
-  "age_days": 25,
-  "velocity": 6.08,
+  "age_days": 26,
+  "velocity": 5.88,
   "created": "2026-11-15",
   "relevance": 5.5,
-  "score": 33.44
+  "score": 32.34
  },
  {
   "source": "github",
@@ -640,46 +676,17 @@
   ],
   "stars": 38,
   "forks": 11,
-  "age_days": 10,
-  "velocity": 3.8,
+  "age_days": 11,
+  "velocity": 3.45,
   "created": "2026-11-30",
   "relevance": 8.0,
-  "score": 30.4
- },
- {
-  "source": "github",
-  "title": "owoevan-dev/sfx-skill",
-  "url": "https://github.com/owoevan-dev/sfx-skill",
-  "desc": "An Agent Skill that designs original sound effects for games and apps as editable layers of synthesis and CC0 field recordings, then renders variants, levels the set and exports for game engines. No audio-generation model.",
-  "lang": "Python",
-  "topics": [
-   "agent-skills",
-   "audio-synthesis",
-   "cc0",
-   "claude-code",
-   "claude-skills",
-   "codex",
-   "foley",
-   "game-audio",
-   "godot",
-   "sfx",
-   "sound-design",
-   "sound-effects",
-   "unity"
-  ],
-  "stars": 91,
-  "forks": 9,
-  "age_days": 18,
-  "velocity": 5.06,
-  "created": "2026-11-22",
-  "relevance": 5.5,
-  "score": 27.83
+  "score": 27.6
  },
  {
   "source": "github",
   "title": "Nanagokyuu/InFalsusPerfPatch",
   "url": "https://github.com/Nanagokyuu/InFalsusPerfPatch",
-  "desc": "Runtime performance patch (hid.dll proxy & BepInEx 6 / Thunderstore plugin) for In Falsus: fixes mouse/BongoCat FPS drops (L1–L5), audio thread & RenderTexture leaks (L6, L8), 2K VP8 Boss CGs (L7), Boss VFX keyword thrashing & URP scaling (L10–L11), and CrossOver/Wine audio (L9). 100% vanilla judgment.",
+  "desc": "Runtime performance patch (hid.dll proxy & BepInEx 6 / Thunderstore plugin) for In Falsus: fixes mouse/BongoCat FPS drops (L1–L5), audio thread & RenderTexture leaks (L6, L8), 2K VP8 Boss CGs (L7), Boss VFX keyword thrashing & URP scaling (L10–L11), and FMOD >192 kHz ASIO / CrossOver audio (L9). 100% vanilla judgment.",
   "lang": "C++",
   "topics": [
    "bepinex",
@@ -729,13 +736,42 @@
    "windows-11",
    "x64"
   ],
-  "stars": 175,
+  "stars": 174,
   "forks": 0,
   "age_days": 13,
-  "velocity": 13.46,
+  "velocity": 13.38,
   "created": "2026-11-27",
   "relevance": 2.0,
-  "score": 26.92
+  "score": 26.76
+ },
+ {
+  "source": "github",
+  "title": "owoevan-dev/sfx-skill",
+  "url": "https://github.com/owoevan-dev/sfx-skill",
+  "desc": "An Agent Skill that designs original sound effects for games and apps as editable layers of synthesis and CC0 field recordings, then renders variants, levels the set and exports for game engines. No audio-generation model.",
+  "lang": "Python",
+  "topics": [
+   "agent-skills",
+   "audio-synthesis",
+   "cc0",
+   "claude-code",
+   "claude-skills",
+   "codex",
+   "foley",
+   "game-audio",
+   "godot",
+   "sfx",
+   "sound-design",
+   "sound-effects",
+   "unity"
+  ],
+  "stars": 92,
+  "forks": 9,
+  "age_days": 19,
+  "velocity": 4.84,
+  "created": "2026-11-22",
+  "relevance": 5.5,
+  "score": 26.62
  },
  {
   "source": "github",
@@ -761,13 +797,13 @@
    "zelda-pc",
    "zelda-totk"
   ],
-  "stars": 355,
+  "stars": 356,
   "forks": 17,
   "age_days": 41,
-  "velocity": 8.66,
+  "velocity": 8.68,
   "created": "2026-10-30",
   "relevance": 3.0,
-  "score": 25.98
+  "score": 26.04
  },
  {
   "source": "github",
@@ -807,27 +843,29 @@
  },
  {
   "source": "github",
-  "title": "madmanbros/godot-pixel-beach-water",
-  "url": "https://github.com/madmanbros/godot-pixel-beach-water",
-  "desc": "3D water physics in a pixel-art world, for Godot 4: waves that break into foam, a river, reflections, pourable water, and sand the water erodes and deposits. Free under MIT. Made by MadManBroz.",
-  "lang": "GDScript",
+  "title": "playopenz/OpenKKND3D",
+  "url": "https://github.com/playopenz/OpenKKND3D",
+  "desc": "OpenKKND3D: the faithful 3D fan remake of KKnD (1997) for its 30th anniversary. Free gift for KKnD owners. 2 vs 2 online, a new map every match.",
+  "lang": "",
   "topics": [
-   "gamedev",
-   "godot",
-   "godot4",
-   "mit-license",
-   "pixel-art",
-   "shader",
-   "shallow-water",
-   "water-simulation"
+   "fan-remake",
+   "kknd",
+   "multiplayer",
+   "real-time-strategy",
+   "remake",
+   "retro-gaming",
+   "rts",
+   "strategy-game",
+   "unity",
+   "unity6"
   ],
-  "stars": 57,
-  "forks": 8,
-  "age_days": 12,
-  "velocity": 4.75,
-  "created": "2026-11-28",
-  "relevance": 4.5,
-  "score": 21.38
+  "stars": 84,
+  "forks": 4,
+  "age_days": 13,
+  "velocity": 6.46,
+  "created": "2026-11-27",
+  "relevance": 3.5,
+  "score": 22.61
  },
  {
   "source": "Unity Blog",
@@ -867,28 +905,52 @@
    "godot4",
    "llm"
   ],
-  "stars": 78,
+  "stars": 80,
   "forks": 8,
-  "age_days": 21,
-  "velocity": 3.71,
+  "age_days": 22,
+  "velocity": 3.64,
   "created": "2026-11-19",
   "relevance": 5.5,
-  "score": 20.41
+  "score": 20.02
  },
  {
   "source": "github",
-  "title": "llapuras/UnityShallowWaterBakeTool",
-  "url": "https://github.com/llapuras/UnityShallowWaterBakeTool",
-  "desc": "Unity URP shallow water solver, river authoring and single-frame baking tools",
-  "lang": "C#",
+  "title": "madmanbros/godot-pixel-beach-water",
+  "url": "https://github.com/madmanbros/godot-pixel-beach-water",
+  "desc": "3D water physics in a pixel-art world, for Godot 4: waves that break into foam, a river, reflections, pourable water, and sand the water erodes and deposits. Free under MIT. Made by MadManBroz.",
+  "lang": "GDScript",
+  "topics": [
+   "gamedev",
+   "godot",
+   "godot4",
+   "mit-license",
+   "pixel-art",
+   "shader",
+   "shallow-water",
+   "water-simulation"
+  ],
+  "stars": 57,
+  "forks": 8,
+  "age_days": 13,
+  "velocity": 4.38,
+  "created": "2026-11-28",
+  "relevance": 4.5,
+  "score": 19.71
+ },
+ {
+  "source": "80.lv",
+  "title": "Tutorial: Animation In Blender For Complete Beginners",
+  "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
+  "desc": "Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.",
+  "lang": "",
   "topics": [],
-  "stars": 3,
-  "forks": 1,
+  "stars": 0,
+  "forks": 0,
   "age_days": 1,
   "velocity": 3.0,
-  "created": "2026-12-09",
-  "relevance": 5.5,
-  "score": 16.5
+  "created": "Fri, 11 Dec 2026",
+  "relevance": 6.0,
+  "score": 18.0
  },
  {
   "source": "Unity Blog",
@@ -919,6 +981,21 @@
   "created": "Tue, 10 Nov 2026",
   "relevance": 5.5,
   "score": 16.5
+ },
+ {
+  "source": "Unity Blog",
+  "title": "How Vespertales uses custom flood fill lighting in Unity",
+  "url": "https://unity.com/blog/vespertales-flood-fill-light",
+  "desc": "Nebli Games Studios on developing a custom flood fill lighting system for Vespertales, bringing dynamic lighting and soft shadows to a procedural world.",
+  "lang": "",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 3.0,
+  "created": "Fri, 11 Dec 2026",
+  "relevance": 5.0,
+  "score": 15.0
  },
  {
   "source": "Unity Blog",
@@ -981,6 +1058,21 @@
   "score": 15.0
  },
  {
+  "source": "GamesIndustry.biz",
+  "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+  "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+  "desc": "Grand Theft Auto 6 unsurprisingly swept The Game Awards last night, winning eight of its nine nominations, including Game of the Year and Best Performance for Manni L. Perez as Lucia Caminos. Read mo",
+  "lang": "",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 3.0,
+  "created": "Fri, 11 Dec 2026",
+  "relevance": 5.0,
+  "score": 15.0
+ },
+ {
   "source": "github",
   "title": "xanstomper/Tiramisu",
   "url": "https://github.com/xanstomper/Tiramisu",
@@ -998,13 +1090,13 @@
    "xbox",
    "xbox-series-x"
   ],
-  "stars": 120,
+  "stars": 121,
   "forks": 9,
   "age_days": 25,
-  "velocity": 4.8,
+  "velocity": 4.84,
   "created": "2026-11-15",
   "relevance": 3.0,
-  "score": 14.4
+  "score": 14.52
  },
  {
   "source": "github",
@@ -1037,13 +1129,13 @@
    "multi-platform",
    "open-source"
   ],
-  "stars": 83,
+  "stars": 86,
   "forks": 5,
   "age_days": 10,
-  "velocity": 8.3,
+  "velocity": 8.6,
   "created": "2026-11-30",
   "relevance": 1.5,
-  "score": 12.45
+  "score": 12.9
  },
  {
   "source": "Unity Blog",
@@ -1061,6 +1153,36 @@
   "score": 12.0
  },
  {
+  "source": "80.lv",
+  "title": "Ultimate Stylized Shader & LookDev Toolkit For Blender",
+  "url": "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/",
+  "desc": "Create unique anime, toon, comic, manga, and painterly styles with MANI NPR.",
+  "lang": "",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 3.0,
+  "created": "Fri, 11 Dec 2026",
+  "relevance": 4.0,
+  "score": 12.0
+ },
+ {
+  "source": "github",
+  "title": "llapuras/UnityShallowWaterBakeTool",
+  "url": "https://github.com/llapuras/UnityShallowWaterBakeTool",
+  "desc": "Unity URP shallow water solver, river authoring and single-frame baking tools",
+  "lang": "C#",
+  "topics": [],
+  "stars": 4,
+  "forks": 1,
+  "age_days": 2,
+  "velocity": 2.0,
+  "created": "2026-12-09",
+  "relevance": 5.5,
+  "score": 11.0
+ },
+ {
   "source": "github",
   "title": "PigCanFly1001/unitytool-agent-radar",
   "url": "https://github.com/PigCanFly1001/unitytool-agent-radar",
@@ -1069,100 +1191,10 @@
   "topics": [],
   "stars": 116,
   "forks": 37,
-  "age_days": 36,
-  "velocity": 3.22,
+  "age_days": 37,
+  "velocity": 3.14,
   "created": "2026-11-04",
   "relevance": 3.5,
-  "score": 11.27
- },
- {
-  "source": "Unity Blog",
-  "title": "Real-time 3D with Unity Industry: What to vibe code with Unity CLI and when to rely on the foundational infrastructure",
-  "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
-  "desc": "Where AI-assisted development helps on prototypes and UI, and where teams should buy managed Unity infrastructure for CAD, security, and scale.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Mon, 23 Nov 2026",
-  "relevance": 3.5,
-  "score": 10.5
- },
- {
-  "source": "Unity Blog",
-  "title": "Synty Studios Joins Unity, Bringing Artist-Made Assets to Unity Spark",
-  "url": "https://unity.com/blog/synty-studios-acquisition",
-  "desc": "Unity has acquired Synty Studios, maker of the POLYGON 3D asset packs. Synty’s library is coming to Unity Spark, and existing packs and licenses stay the same.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Mon, 16 Nov 2026",
-  "relevance": 3.5,
-  "score": 10.5
- },
- {
-  "source": "PocketGamer.biz",
-  "title": "Playrix reportedly cutting staff from 4,500 to under 900",
-  "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
-  "desc": "Playrix has reportedly been cutting its workforce from a peak of 4,500 staff to under 900 as the Gardenscapes and Township maker turns to AI tools to automate more of its work.\n\nAs reported by Mobileg",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Tue, 08 Dec 2026",
-  "relevance": 3.5,
-  "score": 10.5
- },
- {
-  "source": "PocketGamer.biz",
-  "title": "Mobile gaming's D2C revenue revealed and UGC's AI game creation play | Week in Mobile Games podcast",
-  "url": "https://www.pocketgamer.biz/mobile-gamings-d2c-revenue-revealed-and-ugcs-ai-game-creation-play-week-in-mobile-games-podcast/",
-  "desc": "PocketGamer.biz head of content Craig Chapple, deputy editor Paige Cook, editorial director for events Mariam Ahmad and data and features editor Aaron Astle talk through the latest games industry news",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Mon, 07 Dec 2026",
-  "relevance": 3.5,
-  "score": 10.5
- },
- {
-  "source": "PocketGamer.biz",
-  "title": "Cognition acquires Talofa Games with expansion into games industry",
-  "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
-  "desc": "Fitness mobile games developer Talofa Games has been acquired by Cognition, an AI tools-maker for software creation.\n\nAccording to GamesBeat, Talofa founder and CEO Jenny Xu is now running a new AI in",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Mon, 07 Dec 2026",
-  "relevance": 3.5,
-  "score": 10.5
- },
- {
-  "source": "80.lv",
-  "title": "Powerful Impact VFX With Destruction In Unreal Engine 5",
-  "url": "https://80.lv/articles/powerful-impact-vfx-with-destruction-in-unreal-engine-5/",
-  "desc": "Jenny Liu shared her approach to the Light Ground Slam project.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Thu, 10 Dec 2026",
-  "relevance": 3.5,
-  "score": 10.5
+  "score": 10.99
  }
 ]
