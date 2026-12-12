@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 6717,
-  "forks": 1009,
-  "age_days": 16,
-  "velocity": 419.81,
+  "stars": 6760,
+  "forks": 1014,
+  "age_days": 17,
+  "velocity": 397.65,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 5037.72
+  "score": 4771.8
  },
  {
   "source": "github",
@@ -69,13 +69,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 729,
-  "forks": 124,
-  "age_days": 15,
-  "velocity": 48.6,
+  "stars": 782,
+  "forks": 131,
+  "age_days": 16,
+  "velocity": 48.88,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 243.0
+  "score": 244.4
  },
  {
   "source": "github",
@@ -88,49 +88,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 384,
-  "forks": 84,
+  "stars": 388,
+  "forks": 83,
   "age_days": 9,
-  "velocity": 42.67,
+  "velocity": 43.11,
   "created": "2026-12-03",
   "relevance": 5.0,
-  "score": 213.35
- },
- {
-  "source": "github",
-  "title": "Garume/MeatMotion",
-  "url": "https://github.com/Garume/MeatMotion",
-  "desc": "Fast, seekable tweens and sequences for Unity 6.3+, with a LitMotion-compatible API. Open source, MIT.",
-  "lang": "C#",
-  "topics": [
-   "animation",
-   "burst",
-   "csharp",
-   "dotween",
-   "gamedev",
-   "jobs",
-   "litmotion",
-   "performance",
-   "primetween",
-   "sequence",
-   "tween",
-   "tween-library",
-   "tweening",
-   "ui-animation",
-   "unity",
-   "unity-package",
-   "unity3d",
-   "unity6",
-   "upm",
-   "upm-package"
-  ],
-  "stars": 161,
-  "forks": 4,
-  "age_days": 6,
-  "velocity": 26.83,
-  "created": "2026-12-05",
-  "relevance": 7.5,
-  "score": 201.22
+  "score": 215.55
  },
  {
   "source": "github",
@@ -170,6 +134,42 @@
  },
  {
   "source": "github",
+  "title": "Garume/MeatMotion",
+  "url": "https://github.com/Garume/MeatMotion",
+  "desc": "Fast, seekable tweens and sequences for Unity 6.3+, with a LitMotion-compatible API. Open source, MIT.",
+  "lang": "C#",
+  "topics": [
+   "animation",
+   "burst",
+   "csharp",
+   "dotween",
+   "gamedev",
+   "jobs",
+   "litmotion",
+   "performance",
+   "primetween",
+   "sequence",
+   "tween",
+   "tween-library",
+   "tweening",
+   "ui-animation",
+   "unity",
+   "unity-package",
+   "unity3d",
+   "unity6",
+   "upm",
+   "upm-package"
+  ],
+  "stars": 159,
+  "forks": 4,
+  "age_days": 7,
+  "velocity": 22.71,
+  "created": "2026-12-05",
+  "relevance": 7.5,
+  "score": 170.33
+ },
+ {
+  "source": "github",
   "title": "erkamyaman/rea-games",
   "url": "https://github.com/erkamyaman/rea-games",
   "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
@@ -196,13 +196,13 @@
    "rust",
    "testing"
   ],
-  "stars": 797,
-  "forks": 168,
-  "age_days": 16,
-  "velocity": 49.81,
+  "stars": 811,
+  "forks": 169,
+  "age_days": 17,
+  "velocity": 47.71,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 174.34
+  "score": 166.99
  },
  {
   "source": "github",
@@ -226,13 +226,13 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 845,
-  "forks": 149,
-  "age_days": 17,
-  "velocity": 49.71,
+  "stars": 854,
+  "forks": 153,
+  "age_days": 18,
+  "velocity": 47.44,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 173.99
+  "score": 166.04
  },
  {
   "source": "github",
@@ -262,51 +262,13 @@
    "skill-md",
    "sollumz"
   ],
-  "stars": 74,
+  "stars": 77,
   "forks": 5,
   "age_days": 5,
-  "velocity": 14.8,
+  "velocity": 15.4,
   "created": "2026-12-07",
   "relevance": 10.0,
-  "score": 148.0
- },
- {
-  "source": "github",
-  "title": "csdjk/LcL-SilkAndShade",
-  "url": "https://github.com/csdjk/LcL-SilkAndShade",
-  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
-  "lang": "C#",
-  "topics": [
-   "cloth-simulation",
-   "hlsl",
-   "technical-art",
-   "toon-shader",
-   "unity",
-   "urp",
-   "webgl"
-  ],
-  "stars": 21,
-  "forks": 6,
-  "age_days": 1,
-  "velocity": 21.0,
-  "created": "2026-12-10",
-  "relevance": 7.0,
-  "score": 147.0
- },
- {
-  "source": "github",
-  "title": "LucasLuchetta/GeoMeshy",
-  "url": "https://github.com/LucasLuchetta/GeoMeshy",
-  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
-  "lang": "Rust",
-  "topics": [],
-  "stars": 165,
-  "forks": 18,
-  "age_days": 5,
-  "velocity": 33.0,
-  "created": "2026-12-06",
-  "relevance": 4.0,
-  "score": 132.0
+  "score": 154.0
  },
  {
   "source": "github",
@@ -325,13 +287,28 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 333,
-  "forks": 47,
-  "age_days": 19,
-  "velocity": 17.53,
+  "stars": 369,
+  "forks": 48,
+  "age_days": 20,
+  "velocity": 18.45,
   "created": "2026-11-22",
   "relevance": 7.0,
-  "score": 122.71
+  "score": 129.15
+ },
+ {
+  "source": "github",
+  "title": "LucasLuchetta/GeoMeshy",
+  "url": "https://github.com/LucasLuchetta/GeoMeshy",
+  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+  "lang": "Rust",
+  "topics": [],
+  "stars": 173,
+  "forks": 18,
+  "age_days": 6,
+  "velocity": 28.83,
+  "created": "2026-12-06",
+  "relevance": 4.0,
+  "score": 115.32
  },
  {
   "source": "github",
@@ -361,13 +338,13 @@
    "unity",
    "unreal-engine"
   ],
-  "stars": 331,
+  "stars": 335,
   "forks": 32,
   "age_days": 32,
-  "velocity": 10.34,
+  "velocity": 10.47,
   "created": "2026-11-09",
   "relevance": 11.0,
-  "score": 113.74
+  "score": 115.17
  },
  {
   "source": "github",
@@ -377,12 +354,35 @@
   "lang": "Rust",
   "topics": [],
   "stars": 98,
-  "forks": 15,
+  "forks": 16,
   "age_days": 7,
   "velocity": 14.0,
   "created": "2026-12-04",
   "relevance": 7.0,
   "score": 98.0
+ },
+ {
+  "source": "github",
+  "title": "csdjk/LcL-SilkAndShade",
+  "url": "https://github.com/csdjk/LcL-SilkAndShade",
+  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
+  "lang": "C#",
+  "topics": [
+   "cloth-simulation",
+   "hlsl",
+   "technical-art",
+   "toon-shader",
+   "unity",
+   "urp",
+   "webgl"
+  ],
+  "stars": 25,
+  "forks": 9,
+  "age_days": 2,
+  "velocity": 12.5,
+  "created": "2026-12-10",
+  "relevance": 7.0,
+  "score": 87.5
  },
  {
   "source": "github",
@@ -412,13 +412,13 @@
    "vulkan",
    "windows"
   ],
-  "stars": 432,
+  "stars": 433,
   "forks": 15,
   "age_days": 19,
-  "velocity": 22.74,
+  "velocity": 22.79,
   "created": "2026-11-22",
   "relevance": 3.5,
-  "score": 79.59
+  "score": 79.77
  },
  {
   "source": "github",
@@ -427,13 +427,13 @@
   "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
   "lang": "Python",
   "topics": [],
-  "stars": 502,
+  "stars": 504,
   "forks": 35,
-  "age_days": 19,
-  "velocity": 26.42,
+  "age_days": 20,
+  "velocity": 25.2,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 79.26
+  "score": 75.6
  },
  {
   "source": "github",
@@ -455,13 +455,13 @@
    "shaders",
    "vfx"
   ],
-  "stars": 122,
+  "stars": 123,
   "forks": 10,
-  "age_days": 12,
-  "velocity": 10.17,
+  "age_days": 13,
+  "velocity": 9.46,
   "created": "2026-11-29",
   "relevance": 7.5,
-  "score": 76.28
+  "score": 70.95
  },
  {
   "source": "github",
@@ -488,13 +488,13 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 581,
-  "forks": 90,
+  "stars": 582,
+  "forks": 91,
   "age_days": 30,
-  "velocity": 19.37,
+  "velocity": 19.4,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 67.8
+  "score": 67.9
  },
  {
   "source": "github",
@@ -617,13 +617,13 @@
    "unity",
    "vfx"
   ],
-  "stars": 190,
+  "stars": 191,
   "forks": 23,
   "age_days": 38,
-  "velocity": 5.0,
+  "velocity": 5.03,
   "created": "2026-11-03",
   "relevance": 7.0,
-  "score": 35.0
+  "score": 35.21
  },
  {
   "source": "github",
@@ -650,13 +650,13 @@
    "voice-generator",
    "web-audio"
   ],
-  "stars": 154,
+  "stars": 159,
   "forks": 9,
-  "age_days": 26,
-  "velocity": 5.92,
+  "age_days": 27,
+  "velocity": 5.89,
   "created": "2026-11-15",
   "relevance": 5.5,
-  "score": 32.56
+  "score": 32.39
  },
  {
   "source": "github",
@@ -674,13 +674,13 @@
    "unity2d",
    "urp"
   ],
-  "stars": 38,
-  "forks": 11,
-  "age_days": 11,
-  "velocity": 3.45,
+  "stars": 39,
+  "forks": 12,
+  "age_days": 12,
+  "velocity": 3.25,
   "created": "2026-11-30",
   "relevance": 8.0,
-  "score": 27.6
+  "score": 26.0
  },
  {
   "source": "github",
@@ -705,11 +705,11 @@
   ],
   "stars": 93,
   "forks": 9,
-  "age_days": 19,
-  "velocity": 4.89,
+  "age_days": 20,
+  "velocity": 4.65,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 26.89
+  "score": 25.58
  },
  {
   "source": "github",
@@ -735,13 +735,13 @@
    "zelda-pc",
    "zelda-totk"
   ],
-  "stars": 356,
+  "stars": 355,
   "forks": 17,
   "age_days": 42,
-  "velocity": 8.48,
+  "velocity": 8.45,
   "created": "2026-10-30",
   "relevance": 3.0,
-  "score": 25.44
+  "score": 25.35
  },
  {
   "source": "github",
@@ -833,13 +833,13 @@
    "unity",
    "unity6"
   ],
-  "stars": 84,
+  "stars": 87,
   "forks": 4,
   "age_days": 14,
-  "velocity": 6.0,
+  "velocity": 6.21,
   "created": "2026-11-27",
   "relevance": 3.5,
-  "score": 21.0
+  "score": 21.73
  },
  {
   "source": "Unity Blog",
@@ -886,7 +886,7 @@
   "source": "github",
   "title": "EL4CTEO/godot-skills",
   "url": "https://github.com/EL4CTEO/godot-skills",
-  "desc": "Godot 4.7 Agent Skills for AI coding agents, based on Godot 4.7.2: GDScript and C#/.NET, exact API lookup, safe scene editing, compile checks.",
+  "desc": "Godot 4.8 Agent Skills for AI coding agents: GDScript and C#/.NET, exact API lookup, safe scene editing, compile checks.",
   "lang": "Python",
   "topics": [
    "agent-skills",
@@ -907,11 +907,11 @@
   ],
   "stars": 81,
   "forks": 8,
-  "age_days": 22,
-  "velocity": 3.68,
+  "age_days": 23,
+  "velocity": 3.52,
   "created": "2026-11-19",
   "relevance": 5.5,
-  "score": 20.24
+  "score": 19.36
  },
  {
   "source": "github",
@@ -931,11 +931,11 @@
   ],
   "stars": 57,
   "forks": 8,
-  "age_days": 13,
-  "velocity": 4.38,
+  "age_days": 14,
+  "velocity": 4.07,
   "created": "2026-11-28",
   "relevance": 4.5,
-  "score": 19.71
+  "score": 18.32
  },
  {
   "source": "80.lv",
@@ -1105,13 +1105,13 @@
    "xbox",
    "xbox-series-x"
   ],
-  "stars": 122,
+  "stars": 124,
   "forks": 9,
   "age_days": 26,
-  "velocity": 4.69,
+  "velocity": 4.77,
   "created": "2026-11-15",
   "relevance": 3.0,
-  "score": 14.07
+  "score": 14.31
  },
  {
   "source": "github",
@@ -1129,13 +1129,13 @@
    "multi-platform",
    "open-source"
   ],
-  "stars": 88,
+  "stars": 90,
   "forks": 5,
   "age_days": 11,
-  "velocity": 8.0,
+  "velocity": 8.18,
   "created": "2026-11-30",
   "relevance": 1.5,
-  "score": 12.0
+  "score": 12.27
  },
  {
   "source": "Unity Blog",
@@ -1191,10 +1191,10 @@
   "topics": [],
   "stars": 116,
   "forks": 37,
-  "age_days": 37,
-  "velocity": 3.14,
+  "age_days": 38,
+  "velocity": 3.05,
   "created": "2026-11-04",
   "relevance": 3.5,
-  "score": 10.99
+  "score": 10.67
  }
 ]
