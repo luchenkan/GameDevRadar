@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 6839,
-  "forks": 1030,
-  "age_days": 18,
-  "velocity": 379.94,
+  "stars": 6888,
+  "forks": 1032,
+  "age_days": 19,
+  "velocity": 362.53,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 4559.28
+  "score": 4350.36
  },
  {
   "source": "github",
@@ -53,13 +53,13 @@
    "sprite-sheet",
    "top-down"
   ],
-  "stars": 241,
-  "forks": 26,
+  "stars": 548,
+  "forks": 66,
   "age_days": 1,
-  "velocity": 241.0,
+  "velocity": 548.0,
   "created": "2026-12-13",
   "relevance": 2.5,
-  "score": 602.5
+  "score": 1370.0
  },
  {
   "source": "github",
@@ -95,13 +95,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 862,
-  "forks": 135,
-  "age_days": 17,
-  "velocity": 50.71,
+  "stars": 895,
+  "forks": 138,
+  "age_days": 18,
+  "velocity": 49.72,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 253.55
+  "score": 248.6
  },
  {
   "source": "github",
@@ -114,13 +114,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 398,
-  "forks": 83,
+  "stars": 400,
+  "forks": 84,
   "age_days": 11,
-  "velocity": 36.18,
+  "velocity": 36.36,
   "created": "2026-12-03",
   "relevance": 5.0,
-  "score": 180.9
+  "score": 181.8
  },
  {
   "source": "github",
@@ -139,43 +139,13 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 389,
-  "forks": 54,
-  "age_days": 21,
-  "velocity": 18.52,
+  "stars": 401,
+  "forks": 57,
+  "age_days": 22,
+  "velocity": 18.23,
   "created": "2026-11-22",
   "relevance": 9.0,
-  "score": 166.68
- },
- {
-  "source": "github",
-  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-  "lang": "Python",
-  "topics": [
-   "biorxiv",
-   "biosignals",
-   "electrophysiology",
-   "godot",
-   "language-models",
-   "llm",
-   "llm-agents",
-   "microelectrode-arrays",
-   "neural-signals",
-   "organoid",
-   "preprint",
-   "reinforcement-learning",
-   "reproducible-research",
-   "survival-game"
-  ],
-  "stars": 878,
-  "forks": 162,
-  "age_days": 19,
-  "velocity": 46.21,
-  "created": "2026-11-24",
-  "relevance": 3.5,
-  "score": 161.74
+  "score": 164.07
  },
  {
   "source": "github",
@@ -205,13 +175,43 @@
    "rust",
    "testing"
   ],
-  "stars": 830,
-  "forks": 180,
-  "age_days": 18,
-  "velocity": 46.11,
+  "stars": 837,
+  "forks": 184,
+  "age_days": 19,
+  "velocity": 44.05,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 161.38
+  "score": 154.17
+ },
+ {
+  "source": "github",
+  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+  "lang": "Python",
+  "topics": [
+   "biorxiv",
+   "biosignals",
+   "electrophysiology",
+   "godot",
+   "language-models",
+   "llm",
+   "llm-agents",
+   "microelectrode-arrays",
+   "neural-signals",
+   "organoid",
+   "preprint",
+   "reinforcement-learning",
+   "reproducible-research",
+   "survival-game"
+  ],
+  "stars": 878,
+  "forks": 166,
+  "age_days": 20,
+  "velocity": 43.9,
+  "created": "2026-11-24",
+  "relevance": 3.5,
+  "score": 153.65
  },
  {
   "source": "github",
@@ -243,11 +243,11 @@
   ],
   "stars": 159,
   "forks": 4,
-  "age_days": 8,
-  "velocity": 19.88,
+  "age_days": 9,
+  "velocity": 17.67,
   "created": "2026-12-05",
   "relevance": 7.5,
-  "score": 149.1
+  "score": 132.53
  },
  {
   "source": "github",
@@ -277,28 +277,13 @@
    "unity",
    "unreal-engine"
   ],
-  "stars": 356,
-  "forks": 33,
+  "stars": 361,
+  "forks": 34,
   "age_days": 34,
-  "velocity": 10.47,
+  "velocity": 10.62,
   "created": "2026-11-09",
   "relevance": 11.0,
-  "score": 115.17
- },
- {
-  "source": "github",
-  "title": "LucasLuchetta/GeoMeshy",
-  "url": "https://github.com/LucasLuchetta/GeoMeshy",
-  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
-  "lang": "Rust",
-  "topics": [],
-  "stars": 200,
-  "forks": 25,
-  "age_days": 7,
-  "velocity": 28.57,
-  "created": "2026-12-06",
-  "relevance": 4.0,
-  "score": 114.28
+  "score": 116.82
  },
  {
   "source": "github",
@@ -338,6 +323,21 @@
  },
  {
   "source": "github",
+  "title": "LucasLuchetta/GeoMeshy",
+  "url": "https://github.com/LucasLuchetta/GeoMeshy",
+  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+  "lang": "Rust",
+  "topics": [],
+  "stars": 206,
+  "forks": 26,
+  "age_days": 8,
+  "velocity": 25.75,
+  "created": "2026-12-06",
+  "relevance": 4.0,
+  "score": 103.0
+ },
+ {
+  "source": "github",
   "title": "sejalchy2003-png/hollow-knight-silksong-rosary-silk-crest-save-fakalan",
   "url": "https://github.com/sejalchy2003-png/hollow-knight-silksong-rosary-silk-crest-save-fakalan",
   "desc": "Edit rosaries, silk, and crests in a Silksong save before loading.",
@@ -364,13 +364,13 @@
    "windows-10",
    "windows-11"
   ],
-  "stars": 108,
+  "stars": 109,
   "forks": 0,
   "age_days": 4,
-  "velocity": 27.0,
+  "velocity": 27.25,
   "created": "2026-12-09",
   "relevance": 3.5,
-  "score": 94.5
+  "score": 95.38
  },
  {
   "source": "github",
@@ -379,13 +379,13 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
-  "stars": 107,
-  "forks": 17,
+  "stars": 114,
+  "forks": 16,
   "age_days": 9,
-  "velocity": 11.89,
+  "velocity": 12.67,
   "created": "2026-12-04",
   "relevance": 7.0,
-  "score": 83.23
+  "score": 88.69
  },
  {
   "source": "github",
@@ -415,13 +415,13 @@
    "vulkan",
    "windows"
   ],
-  "stars": 436,
+  "stars": 438,
   "forks": 15,
   "age_days": 21,
-  "velocity": 20.76,
+  "velocity": 20.86,
   "created": "2026-11-22",
   "relevance": 3.5,
-  "score": 72.66
+  "score": 73.01
  },
  {
   "source": "github",
@@ -432,62 +432,11 @@
   "topics": [],
   "stars": 507,
   "forks": 35,
-  "age_days": 21,
-  "velocity": 24.14,
+  "age_days": 22,
+  "velocity": 23.05,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 72.42
- },
- {
-  "source": "github",
-  "title": "francosae/maneki-vfx",
-  "url": "https://github.com/francosae/maneki-vfx",
-  "desc": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
-  "lang": "GDScript",
-  "topics": [
-   "agent-skills",
-   "claude-code",
-   "codex",
-   "gamedev",
-   "gemini-cli-extension",
-   "glsl",
-   "godot",
-   "godot-addon",
-   "godot4",
-   "particles",
-   "shaders",
-   "vfx"
-  ],
-  "stars": 124,
-  "forks": 10,
-  "age_days": 14,
-  "velocity": 8.86,
-  "created": "2026-11-29",
-  "relevance": 7.5,
-  "score": 66.45
- },
- {
-  "source": "github",
-  "title": "csdjk/LcL-SilkAndShade",
-  "url": "https://github.com/csdjk/LcL-SilkAndShade",
-  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
-  "lang": "C#",
-  "topics": [
-   "cloth-simulation",
-   "hlsl",
-   "technical-art",
-   "toon-shader",
-   "unity",
-   "urp",
-   "webgl"
-  ],
-  "stars": 28,
-  "forks": 10,
-  "age_days": 3,
-  "velocity": 9.33,
-  "created": "2026-12-10",
-  "relevance": 7.0,
-  "score": 65.31
+  "score": 69.15
  },
  {
   "source": "github",
@@ -514,13 +463,64 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 583,
-  "forks": 92,
+  "stars": 585,
+  "forks": 93,
   "age_days": 32,
-  "velocity": 18.22,
+  "velocity": 18.28,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 63.77
+  "score": 63.98
+ },
+ {
+  "source": "github",
+  "title": "francosae/maneki-vfx",
+  "url": "https://github.com/francosae/maneki-vfx",
+  "desc": "Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.",
+  "lang": "GDScript",
+  "topics": [
+   "agent-skills",
+   "claude-code",
+   "codex",
+   "gamedev",
+   "gemini-cli-extension",
+   "glsl",
+   "godot",
+   "godot-addon",
+   "godot4",
+   "particles",
+   "shaders",
+   "vfx"
+  ],
+  "stars": 124,
+  "forks": 10,
+  "age_days": 15,
+  "velocity": 8.27,
+  "created": "2026-11-29",
+  "relevance": 7.5,
+  "score": 62.02
+ },
+ {
+  "source": "github",
+  "title": "csdjk/LcL-SilkAndShade",
+  "url": "https://github.com/csdjk/LcL-SilkAndShade",
+  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
+  "lang": "C#",
+  "topics": [
+   "cloth-simulation",
+   "hlsl",
+   "technical-art",
+   "toon-shader",
+   "unity",
+   "urp",
+   "webgl"
+  ],
+  "stars": 30,
+  "forks": 10,
+  "age_days": 4,
+  "velocity": 7.5,
+  "created": "2026-12-10",
+  "relevance": 7.0,
+  "score": 52.5
  },
  {
   "source": "github",
@@ -529,13 +529,13 @@
   "desc": "面向高频实时数据的开源 Unity uGUI 图表库，兼容 Unity 2019.4 及以上版本，提供折线图、柱状图、饼图、热力图及多系列组合图。",
   "lang": "C#",
   "topics": [],
-  "stars": 101,
+  "stars": 103,
   "forks": 2,
-  "age_days": 5,
-  "velocity": 20.2,
+  "age_days": 6,
+  "velocity": 17.17,
   "created": "2026-12-08",
   "relevance": 3.0,
-  "score": 60.6
+  "score": 51.51
  },
  {
   "source": "github",
@@ -661,6 +661,42 @@
  },
  {
   "source": "github",
+  "title": "Suturobery/pixelforge-ai",
+  "url": "https://github.com/Suturobery/pixelforge-ai",
+  "desc": "PixelForge AI — Local-first pixel art studio with 244 built-in pixelfx procedural VFX, MCP AI pairing, and Unity/Godot 4/Phaser/Aseprite exports",
+  "lang": "TypeScript",
+  "topics": [
+   "ai-agents",
+   "ai-tools",
+   "animation",
+   "aseprite",
+   "claude-code",
+   "codex",
+   "cursor",
+   "desktop-app",
+   "gamedev",
+   "godot",
+   "indiedev",
+   "local-first",
+   "mcp",
+   "mcp-server",
+   "pixel-art",
+   "pixel-art-editor",
+   "sprite-editor",
+   "unity",
+   "vfx",
+   "windsurf"
+  ],
+  "stars": 47,
+  "forks": 7,
+  "age_days": 19,
+  "velocity": 2.47,
+  "created": "2026-11-25",
+  "relevance": 15.0,
+  "score": 37.05
+ },
+ {
+  "source": "github",
   "title": "888wing/pixel-vfx-codex",
   "url": "https://github.com/888wing/pixel-vfx-codex",
   "desc": "138 pixel-art VFX: 64 game effects, 28 original ultimates, 10 mass spells, 12 scale-ladder spells (10 → 10,000 enemies), 12 spells with a twist, 12 summoned and enchanted weapons. Honest hit areas, kill counter, guide paths. Three cameras (3D / 2.5D / 2D), tunable knobs, prompts for Godot, Unity, Three.js, Canvas. MIT.",
@@ -689,6 +725,21 @@
  },
  {
   "source": "github",
+  "title": "infamousssss/urp-retro-stylized-postfx",
+  "url": "https://github.com/infamousssss/urp-retro-stylized-postfx",
+  "desc": "Unity 6 / URP 17 Render Graph retro stylized post-processing: pre-pixelation Depth+Normals Outline, Pixelation, and Oklab Retro Palette with Bayer 4x4 Ordered Dithering.  基于 Unity 6 / URP 17 Render Graph 的复古像素风格化后处理插件：像素化前深度法线描边 + 像素化 + Oklab 复古色板与 Bayer 4x4 有序抖动。",
+  "lang": "C#",
+  "topics": [],
+  "stars": 6,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 6.0,
+  "created": "2026-12-13",
+  "relevance": 5.5,
+  "score": 33.0
+ },
+ {
+  "source": "github",
   "title": "hakihakii/bibibobo",
   "url": "https://github.com/hakihakii/bibibobo",
   "desc": "角色说话音效生成器：把一句话变成动森 / Undertale 那样的「哔哔啵啵」小人说话声。独立游戏对话框、视频配音、表情包、桌宠可用，免费可商用，零依赖。",
@@ -712,13 +763,13 @@
    "voice-generator",
    "web-audio"
   ],
-  "stars": 162,
+  "stars": 164,
   "forks": 10,
-  "age_days": 28,
-  "velocity": 5.79,
+  "age_days": 29,
+  "velocity": 5.66,
   "created": "2026-11-15",
   "relevance": 5.5,
-  "score": 31.84
+  "score": 31.13
  },
  {
   "source": "github",
@@ -741,13 +792,13 @@
    "sound-effects",
    "unity"
   ],
-  "stars": 93,
+  "stars": 94,
   "forks": 9,
-  "age_days": 21,
-  "velocity": 4.43,
+  "age_days": 22,
+  "velocity": 4.27,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 24.36
+  "score": 23.48
  },
  {
   "source": "github",
@@ -765,28 +816,13 @@
    "unity2d",
    "urp"
   ],
-  "stars": 39,
+  "stars": 41,
   "forks": 12,
-  "age_days": 13,
-  "velocity": 3.0,
+  "age_days": 14,
+  "velocity": 2.93,
   "created": "2026-11-30",
   "relevance": 8.0,
-  "score": 24.0
- },
- {
-  "source": "github",
-  "title": "infamousssss/urp-retro-stylized-postfx",
-  "url": "https://github.com/infamousssss/urp-retro-stylized-postfx",
-  "desc": "Unity 6 / URP 17 Render Graph retro stylized post-processing: pre-pixelation Depth+Normals Outline, Pixelation, and Oklab Retro Palette with Bayer 4x4 Ordered Dithering.  基于 Unity 6 / URP 17 Render Graph 的复古像素风格化后处理插件：像素化前深度法线描边 + 像素化 + Oklab 复古色板与 Bayer 4x4 有序抖动。",
-  "lang": "C#",
-  "topics": [],
-  "stars": 4,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 4.0,
-  "created": "2026-12-13",
-  "relevance": 5.5,
-  "score": 22.0
+  "score": 23.44
  },
  {
   "source": "github",
@@ -862,13 +898,13 @@
    "godot4",
    "llm"
   ],
-  "stars": 88,
+  "stars": 90,
   "forks": 8,
-  "age_days": 24,
-  "velocity": 3.67,
+  "age_days": 25,
+  "velocity": 3.6,
   "created": "2026-11-19",
   "relevance": 5.5,
-  "score": 20.18
+  "score": 19.8
  },
  {
   "source": "github",
@@ -907,21 +943,6 @@
   "score": 19.42
  },
  {
-  "source": "80.lv",
-  "title": "Tutorial: Animation In Blender For Complete Beginners",
-  "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
-  "desc": "Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Fri, 11 Dec 2026",
-  "relevance": 6.0,
-  "score": 18.0
- },
- {
   "source": "github",
   "title": "madmanbros/godot-pixel-beach-water",
   "url": "https://github.com/madmanbros/godot-pixel-beach-water",
@@ -937,13 +958,13 @@
    "shallow-water",
    "water-simulation"
   ],
-  "stars": 58,
+  "stars": 59,
   "forks": 8,
-  "age_days": 15,
-  "velocity": 3.87,
+  "age_days": 16,
+  "velocity": 3.69,
   "created": "2026-11-28",
   "relevance": 4.5,
-  "score": 17.41
+  "score": 16.61
  },
  {
   "source": "Unity Blog",
@@ -1108,8 +1129,32 @@
  },
  {
   "source": "github",
-  "title": "Nanagokyuu/InFalsusPerfPatch",
-  "url": "https://github.com/Nanagokyuu/InFalsusPerfPatch",
+  "title": "anomaleigh/gdnc",
+  "url": "https://github.com/anomaleigh/gdnc",
+  "desc": "A native compiler for Godot's GDScript language, available as a drop-in extension.",
+  "lang": "C++",
+  "topics": [
+   "compiler",
+   "game-development",
+   "gamedev",
+   "gdscript",
+   "godot",
+   "godotengine",
+   "multi-platform",
+   "open-source"
+  ],
+  "stars": 113,
+  "forks": 6,
+  "age_days": 13,
+  "velocity": 8.69,
+  "created": "2026-11-30",
+  "relevance": 1.5,
+  "score": 13.04
+ },
+ {
+  "source": "github",
+  "title": "nanagokyuu/InFalsusPerfPatch",
+  "url": "https://github.com/nanagokyuu/InFalsusPerfPatch",
   "desc": "Runtime performance patch (hid.dll proxy & BepInEx 6 / Thunderstore plugin) for In Falsus: fixes mouse/BongoCat FPS drops (L1–L5), audio thread & RenderTexture leaks (L6, L8), 2K VP8 Boss CGs (L7), Boss VFX keyword thrashing & URP scaling (L10–L11), and FMOD >192 kHz ASIO / CrossOver audio (L9). 100% vanilla judgment.",
   "lang": "C++",
   "topics": [
@@ -1148,43 +1193,30 @@
   "score": 12.0
  },
  {
-  "source": "80.lv",
-  "title": "Ultimate Stylized Shader & LookDev Toolkit For Blender",
-  "url": "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/",
-  "desc": "Create unique anime, toon, comic, manga, and painterly styles with MANI NPR.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Fri, 11 Dec 2026",
-  "relevance": 4.0,
-  "score": 12.0
- },
- {
   "source": "github",
-  "title": "anomaleigh/gdnc",
-  "url": "https://github.com/anomaleigh/gdnc",
-  "desc": "A native compiler for Godot's GDScript language, available as a drop-in extension.",
-  "lang": "C++",
+  "title": "kukemc/gandi3",
+  "url": "https://github.com/kukemc/gandi3",
+  "desc": "Scratch, turned into a visual 2D game engine: dockable editor, physics, 2D lighting, particles, tilemaps, animation state machines, a debugger, and a CLI for AI coding agents.",
+  "lang": "JavaScript",
   "topics": [
-   "compiler",
-   "game-development",
+   "2d-game-engine",
+   "blockly",
+   "blocks",
+   "education",
+   "game-engine",
    "gamedev",
-   "gdscript",
-   "godot",
-   "godotengine",
-   "multi-platform",
-   "open-source"
+   "scratch",
+   "scratch3",
+   "visual-programming",
+   "webgl"
   ],
-  "stars": 95,
-  "forks": 5,
-  "age_days": 13,
-  "velocity": 7.31,
-  "created": "2026-11-30",
-  "relevance": 1.5,
-  "score": 10.96
+  "stars": 32,
+  "forks": 6,
+  "age_days": 12,
+  "velocity": 2.67,
+  "created": "2026-12-01",
+  "relevance": 4.0,
+  "score": 10.68
  },
  {
   "source": "Unity Blog",
