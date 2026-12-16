@@ -27,6 +27,7 @@
    "vibe-coding",
    "wechat-minigame"
   ],
+<<<<<<< HEAD
   "stars": 6980,
   "forks": 1041,
   "age_days": 20,
@@ -34,6 +35,15 @@
   "created": "2026-11-25",
   "relevance": 12.0,
   "score": 4188.0
+=======
+  "stars": 6994,
+  "forks": 1042,
+  "age_days": 20,
+  "velocity": 349.7,
+  "created": "2026-11-25",
+  "relevance": 12.0,
+  "score": 4196.4
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -53,6 +63,7 @@
    "sprite-sheet",
    "top-down"
   ],
+<<<<<<< HEAD
   "stars": 808,
   "forks": 93,
   "age_days": 2,
@@ -60,6 +71,15 @@
   "created": "2026-12-13",
   "relevance": 2.5,
   "score": 1010.0
+=======
+  "stars": 840,
+  "forks": 96,
+  "age_days": 2,
+  "velocity": 420.0,
+  "created": "2026-12-13",
+  "relevance": 2.5,
+  "score": 1050.0
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -78,11 +98,19 @@
   ],
   "stars": 470,
   "forks": 47,
+<<<<<<< HEAD
   "age_days": 4,
   "velocity": 117.5,
   "created": "2026-12-10",
   "relevance": 3.0,
   "score": 352.5
+=======
+  "age_days": 5,
+  "velocity": 94.0,
+  "created": "2026-12-10",
+  "relevance": 3.0,
+  "score": 282.0
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -95,6 +123,7 @@
    "azurpromilia",
    "unity"
   ],
+<<<<<<< HEAD
   "stars": 950,
   "forks": 144,
   "age_days": 19,
@@ -121,6 +150,51 @@
   "created": "2026-12-03",
   "relevance": 5.0,
   "score": 167.1
+=======
+  "stars": 956,
+  "forks": 145,
+  "age_days": 19,
+  "velocity": 50.32,
+  "created": "2026-11-26",
+  "relevance": 5.0,
+  "score": 251.6
+ },
+ {
+  "source": "github",
+  "title": "Alexanderpolat09/polybrush",
+  "url": "https://github.com/Alexanderpolat09/polybrush",
+  "desc": "Polybrush is a 3D modeling and sculpting tool for Unity that lets developers blend textures, blend colors, and sculpt meshes directly inside the editor.",
+  "lang": "Rust",
+  "topics": [
+   "3d-modeling",
+   "cad",
+   "polybrush",
+   "polybrush-2026",
+   "polybrush-cad",
+   "polybrush-cfd",
+   "polybrush-demo",
+   "polybrush-desktop",
+   "polybrush-fea",
+   "polybrush-mesher",
+   "polybrush-modeling",
+   "polybrush-pc",
+   "polybrush-pro",
+   "polybrush-rendering",
+   "polybrush-review",
+   "polybrush-simulation",
+   "polybrush-solver",
+   "polybrush-tutorial",
+   "polybrush-windows",
+   "portable"
+  ],
+  "stars": 109,
+  "forks": 0,
+  "age_days": 2,
+  "velocity": 54.5,
+  "created": "2026-12-13",
+  "relevance": 4.5,
+  "score": 245.25
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -139,6 +213,7 @@
    "pixel-art",
    "sprite-animation"
   ],
+<<<<<<< HEAD
   "stars": 423,
   "forks": 60,
   "age_days": 23,
@@ -146,6 +221,34 @@
   "created": "2026-11-22",
   "relevance": 9.0,
   "score": 165.51
+=======
+  "stars": 424,
+  "forks": 60,
+  "age_days": 23,
+  "velocity": 18.43,
+  "created": "2026-11-22",
+  "relevance": 9.0,
+  "score": 165.87
+ },
+ {
+  "source": "github",
+  "title": "CabbirdAP/Kibo",
+  "url": "https://github.com/CabbirdAP/Kibo",
+  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+  "lang": "C++",
+  "topics": [
+   "azur-promilia",
+   "azurpromilia",
+   "unity"
+  ],
+  "stars": 401,
+  "forks": 85,
+  "age_days": 13,
+  "velocity": 30.85,
+  "created": "2026-12-03",
+  "relevance": 5.0,
+  "score": 154.25
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -241,6 +344,7 @@
    "upm",
    "upm-package"
   ],
+<<<<<<< HEAD
   "stars": 157,
   "forks": 4,
   "age_days": 10,
@@ -248,6 +352,15 @@
   "created": "2026-12-05",
   "relevance": 7.5,
   "score": 117.75
+=======
+  "stars": 156,
+  "forks": 4,
+  "age_days": 10,
+  "velocity": 15.6,
+  "created": "2026-12-05",
+  "relevance": 7.5,
+  "score": 117.0
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -277,6 +390,7 @@
    "unity",
    "unreal-engine"
   ],
+<<<<<<< HEAD
   "stars": 368,
   "forks": 37,
   "age_days": 36,
@@ -284,6 +398,53 @@
   "created": "2026-11-09",
   "relevance": 11.0,
   "score": 112.42
+=======
+  "stars": 370,
+  "forks": 38,
+  "age_days": 36,
+  "velocity": 10.28,
+  "created": "2026-11-09",
+  "relevance": 11.0,
+  "score": 113.08
+ },
+ {
+  "source": "github",
+  "title": "LucasLuchetta/GeoMeshy",
+  "url": "https://github.com/LucasLuchetta/GeoMeshy",
+  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+  "lang": "Rust",
+  "topics": [],
+  "stars": 208,
+  "forks": 26,
+  "age_days": 9,
+  "velocity": 23.11,
+  "created": "2026-12-06",
+  "relevance": 4.0,
+  "score": 92.44
+ },
+ {
+  "source": "github",
+  "title": "csdjk/LcL-SilkAndShade",
+  "url": "https://github.com/csdjk/LcL-SilkAndShade",
+  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
+  "lang": "C#",
+  "topics": [
+   "cloth-simulation",
+   "hlsl",
+   "technical-art",
+   "toon-shader",
+   "unity",
+   "urp",
+   "webgl"
+  ],
+  "stars": 63,
+  "forks": 18,
+  "age_days": 5,
+  "velocity": 12.6,
+  "created": "2026-12-10",
+  "relevance": 7.0,
+  "score": 88.2
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -315,6 +476,7 @@
   ],
   "stars": 77,
   "forks": 5,
+<<<<<<< HEAD
   "age_days": 8,
   "velocity": 9.62,
   "created": "2026-12-07",
@@ -335,6 +497,13 @@
   "created": "2026-12-06",
   "relevance": 4.0,
   "score": 92.44
+=======
+  "age_days": 9,
+  "velocity": 8.56,
+  "created": "2026-12-07",
+  "relevance": 10.0,
+  "score": 85.6
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -343,6 +512,7 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
+<<<<<<< HEAD
   "stars": 130,
   "forks": 21,
   "age_days": 10,
@@ -373,6 +543,15 @@
   "created": "2026-12-10",
   "relevance": 7.0,
   "score": 86.8
+=======
+  "stars": 134,
+  "forks": 23,
+  "age_days": 11,
+  "velocity": 12.18,
+  "created": "2026-12-04",
+  "relevance": 7.0,
+  "score": 85.26
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -402,6 +581,7 @@
    "vulkan",
    "windows"
   ],
+<<<<<<< HEAD
   "stars": 440,
   "forks": 15,
   "age_days": 23,
@@ -409,6 +589,15 @@
   "created": "2026-11-22",
   "relevance": 3.5,
   "score": 66.95
+=======
+  "stars": 444,
+  "forks": 15,
+  "age_days": 23,
+  "velocity": 19.3,
+  "created": "2026-11-22",
+  "relevance": 3.5,
+  "score": 67.55
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -486,6 +675,7 @@
    "webgl",
    "wuxia"
   ],
+<<<<<<< HEAD
   "stars": 598,
   "forks": 93,
   "age_days": 34,
@@ -493,6 +683,15 @@
   "created": "2026-11-11",
   "relevance": 3.5,
   "score": 61.56
+=======
+  "stars": 597,
+  "forks": 93,
+  "age_days": 34,
+  "velocity": 17.56,
+  "created": "2026-11-11",
+  "relevance": 3.5,
+  "score": 61.46
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -524,6 +723,37 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "momozi1996/awesome-gpt-6.3-astra-games",
+  "url": "https://github.com/momozi1996/awesome-gpt-6.3-astra-games",
+  "desc": "GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt",
+  "lang": "",
+  "topics": [
+   "agent",
+   "agents",
+   "ai-games",
+   "awesome",
+   "browser-games",
+   "game-collection",
+   "games",
+   "gpt",
+   "indie-games",
+   "prompt",
+   "prompt-engineering",
+   "prompts"
+  ],
+  "stars": 112,
+  "forks": 17,
+  "age_days": 2,
+  "velocity": 56.0,
+  "created": "2026-12-13",
+  "relevance": 1.0,
+  "score": 56.0
+ },
+ {
+  "source": "github",
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "title": "huangzhuzhu75-bit/game-release-guard",
   "url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
   "desc": "Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and protect game code & assets from unpacking.",
@@ -558,6 +788,7 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
   "title": "momozi1996/awesome-gpt-6.3-astra-games",
   "url": "https://github.com/momozi1996/awesome-gpt-6.3-astra-games",
   "desc": "GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt",
@@ -621,6 +852,8 @@
  },
  {
   "source": "github",
+=======
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "title": "Suturobery/pixelforge-ai",
   "url": "https://github.com/Suturobery/pixelforge-ai",
   "desc": "PixelForge AI — Local-first pixel art studio with 244 built-in pixelfx procedural VFX, MCP AI pairing, and Unity/Godot 4/Phaser/Aseprite exports",
@@ -657,6 +890,44 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "eduardortizinijosa/gflfc-decryption-tool",
+  "url": "https://github.com/eduardortizinijosa/gflfc-decryption-tool",
+  "desc": "GFLFC Media Tool: Visual Workflow for UnityFS XOR, FlatBuffers, and CDN Subpackages",
+  "lang": "HTML",
+  "topics": [
+   "apk",
+   "app",
+   "application",
+   "archive-extraction",
+   "archive-extractor",
+   "asset-extractor",
+   "blazingly-fast",
+   "decrypter",
+   "encrypter",
+   "fltk",
+   "fltk-rs",
+   "game-assets",
+   "orzmic",
+   "rhythm-game",
+   "unity",
+   "unity-assets",
+   "unity3d",
+   "unitypy",
+   "xor"
+  ],
+  "stars": 166,
+  "forks": 0,
+  "age_days": 19,
+  "velocity": 8.74,
+  "created": "2026-11-26",
+  "relevance": 4.0,
+  "score": 34.96
+ },
+ {
+  "source": "github",
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "title": "ahmedhazem10/hollow-knight-silksong-rosary-silk-crest-save-cefalan",
   "url": "https://github.com/ahmedhazem10/hollow-knight-silksong-rosary-silk-crest-save-cefalan",
   "desc": "Explore, mod, and shape your journey with Hollow Knight Silksong Rosary Silk Crest Save Cefalan.",
@@ -711,6 +982,7 @@
    "unity",
    "vfx"
   ],
+<<<<<<< HEAD
   "stars": 196,
   "forks": 24,
   "age_days": 41,
@@ -718,6 +990,15 @@
   "created": "2026-11-03",
   "relevance": 7.0,
   "score": 33.46
+=======
+  "stars": 197,
+  "forks": 24,
+  "age_days": 42,
+  "velocity": 4.69,
+  "created": "2026-11-03",
+  "relevance": 7.0,
+  "score": 32.83
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -769,6 +1050,24 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "gonutyun-sketch/Stylized-Game-VFX",
+  "url": "https://github.com/gonutyun-sketch/Stylized-Game-VFX",
+  "desc": "Stylized real-time visual effects, Blender source scenes, shaders, and Unity URP assets.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 3,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 3.0,
+  "created": "2026-12-14",
+  "relevance": 9.5,
+  "score": 28.5
+ },
+ {
+  "source": "github",
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "title": "wrong-nebula/rootcause",
   "url": "https://github.com/wrong-nebula/rootcause",
   "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
@@ -785,6 +1084,7 @@
    "unreal-engine",
    "wasm"
   ],
+<<<<<<< HEAD
   "stars": 18,
   "forks": 2,
   "age_days": 6,
@@ -828,6 +1128,15 @@
   "created": "2026-12-11",
   "relevance": 5.0,
   "score": 25.0
+=======
+  "stars": 19,
+  "forks": 2,
+  "age_days": 6,
+  "velocity": 3.17,
+  "created": "2026-12-09",
+  "relevance": 8.5,
+  "score": 26.95
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -899,6 +1208,40 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
+=======
+  "title": "EL4CTEO/godot-skills",
+  "url": "https://github.com/EL4CTEO/godot-skills",
+  "desc": "Godot 4.8 Agent Skills for AI coding agents: GDScript and C#/.NET, exact API lookup, safe scene editing, compile checks.",
+  "lang": "Python",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "csharp",
+   "cursor",
+   "dotnet",
+   "gamedev",
+   "gdscript",
+   "gemini-cli",
+   "github-copilot",
+   "godot",
+   "godot-engine",
+   "godot4",
+   "llm"
+  ],
+  "stars": 93,
+  "forks": 8,
+  "age_days": 26,
+  "velocity": 3.58,
+  "created": "2026-11-19",
+  "relevance": 5.5,
+  "score": 19.69
+ },
+ {
+  "source": "github",
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "title": "Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven",
   "url": "https://github.com/Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven",
   "desc": "Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.",
@@ -935,6 +1278,7 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
   "title": "EL4CTEO/godot-skills",
   "url": "https://github.com/EL4CTEO/godot-skills",
   "desc": "Godot 4.8 Agent Skills for AI coding agents: GDScript and C#/.NET, exact API lookup, safe scene editing, compile checks.",
@@ -963,6 +1307,41 @@
   "created": "2026-11-19",
   "relevance": 5.5,
   "score": 19.25
+=======
+  "title": "DragonKingIO/ai-game-dev-assistant",
+  "url": "https://github.com/DragonKingIO/ai-game-dev-assistant",
+  "desc": "AI 游戏开发助手 · Multi-engine game development for AI coding agents. Build and test with Unreal Engine 5, Godot, Cocos, LayaAir, Three.js, Babylon.js and Phaser. Blender, 3D assets, rigging, game audio and Google Colab GPU workflows in one Agent Skill + Python CLI.",
+  "lang": "Python",
+  "topics": [
+   "agent-skills",
+   "antigravity",
+   "babylonjs",
+   "blender",
+   "claude-code",
+   "cocos-creator",
+   "codex",
+   "game-audio",
+   "game-development",
+   "gltf",
+   "godot",
+   "google-colab",
+   "layaair",
+   "opencode",
+   "phaser",
+   "python",
+   "retargeting",
+   "rigging",
+   "threejs",
+   "unreal-engine"
+  ],
+  "stars": 15,
+  "forks": 0,
+  "age_days": 4,
+  "velocity": 3.75,
+  "created": "2026-12-11",
+  "relevance": 5.0,
+  "score": 18.75
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -994,6 +1373,7 @@
   ],
   "stars": 165,
   "forks": 1,
+<<<<<<< HEAD
   "age_days": 18,
   "velocity": 9.17,
   "created": "2026-11-26",
@@ -1025,6 +1405,13 @@
   "created": "2026-11-27",
   "relevance": 3.5,
   "score": 17.71
+=======
+  "age_days": 19,
+  "velocity": 8.68,
+  "created": "2026-11-26",
+  "relevance": 2.0,
+  "score": 17.36
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "github",
@@ -1088,6 +1475,7 @@
  },
  {
   "source": "github",
+<<<<<<< HEAD
   "title": "anomaleigh/gdnc",
   "url": "https://github.com/anomaleigh/gdnc",
   "desc": "A native compiler for Godot's GDScript language, available as a drop-in extension.",
@@ -1112,6 +1500,8 @@
  },
  {
   "source": "github",
+=======
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "title": "madmanbros/godot-pixel-beach-water",
   "url": "https://github.com/madmanbros/godot-pixel-beach-water",
   "desc": "3D water physics in a pixel-art world, for Godot 4: waves that break into foam, a river, reflections, pourable water, and sand the water erodes and deposits. Free under MIT. Made by MadManBroz.",
@@ -1135,6 +1525,33 @@
   "score": 15.62
  },
  {
+<<<<<<< HEAD
+=======
+  "source": "github",
+  "title": "anomaleigh/gdnc",
+  "url": "https://github.com/anomaleigh/gdnc",
+  "desc": "A native compiler for Godot's GDScript language, available as a drop-in extension.",
+  "lang": "C++",
+  "topics": [
+   "compiler",
+   "game-development",
+   "gamedev",
+   "gdscript",
+   "godot",
+   "godotengine",
+   "multi-platform",
+   "open-source"
+  ],
+  "stars": 156,
+  "forks": 7,
+  "age_days": 15,
+  "velocity": 10.4,
+  "created": "2026-11-30",
+  "relevance": 1.5,
+  "score": 15.6
+ },
+ {
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "source": "Unity Blog",
   "title": "How Vespertales uses custom flood fill lighting in Unity",
   "url": "https://unity.com/blog/vespertales-flood-fill-light",
@@ -1210,6 +1627,7 @@
   "score": 15.0
  },
  {
+<<<<<<< HEAD
   "source": "GamesIndustry.biz",
   "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
   "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
@@ -1225,6 +1643,8 @@
   "score": 15.0
  },
  {
+=======
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
   "source": "github",
   "title": "xanstomper/Tiramisu",
   "url": "https://github.com/xanstomper/Tiramisu",
@@ -1242,6 +1662,7 @@
    "xbox",
    "xbox-series-x"
   ],
+<<<<<<< HEAD
   "stars": 127,
   "forks": 9,
   "age_days": 30,
@@ -1249,6 +1670,15 @@
   "created": "2026-11-15",
   "relevance": 3.0,
   "score": 12.69
+=======
+  "stars": 129,
+  "forks": 9,
+  "age_days": 30,
+  "velocity": 4.3,
+  "created": "2026-11-15",
+  "relevance": 3.0,
+  "score": 12.9
+>>>>>>> 225843d (radar: LLM commented edition 2026-12-16)
  },
  {
   "source": "Unity Blog",
