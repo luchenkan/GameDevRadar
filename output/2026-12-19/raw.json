@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 7206,
-  "forks": 1086,
+  "stars": 7216,
+  "forks": 1087,
   "age_days": 23,
-  "velocity": 313.3,
+  "velocity": 313.74,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 3759.6
+  "score": 3764.88
  },
  {
   "source": "github",
@@ -55,13 +55,13 @@
    "indie-games",
    "playtesting"
   ],
-  "stars": 184,
+  "stars": 187,
   "forks": 20,
   "age_days": 1,
-  "velocity": 184.0,
+  "velocity": 187.0,
   "created": "2026-12-17",
   "relevance": 7.0,
-  "score": 1288.0
+  "score": 1309.0
  },
  {
   "source": "github",
@@ -82,13 +82,13 @@
    "pixel-art",
    "spritesheet"
   ],
-  "stars": 120,
+  "stars": 123,
   "forks": 9,
   "age_days": 1,
-  "velocity": 120.0,
+  "velocity": 123.0,
   "created": "2026-12-17",
   "relevance": 8.5,
-  "score": 1020.0
+  "score": 1045.5
  },
  {
   "source": "github",
@@ -118,13 +118,13 @@
    "urp",
    "workflow-automation"
   ],
-  "stars": 277,
+  "stars": 295,
   "forks": 0,
   "age_days": 3,
-  "velocity": 92.33,
+  "velocity": 98.33,
   "created": "2026-12-15",
   "relevance": 10.5,
-  "score": 969.47
+  "score": 1032.46
  },
  {
   "source": "github",
@@ -154,13 +154,13 @@
    "rendering",
    "windows-app"
   ],
-  "stars": 274,
+  "stars": 297,
   "forks": 0,
   "age_days": 3,
-  "velocity": 91.33,
+  "velocity": 99.0,
   "created": "2026-12-15",
   "relevance": 8.0,
-  "score": 730.64
+  "score": 792.0
  },
  {
   "source": "github",
@@ -190,39 +190,44 @@
    "unity",
    "voxel"
   ],
-  "stars": 2813,
+  "stars": 2821,
   "forks": 227,
   "age_days": 28,
-  "velocity": 100.46,
+  "velocity": 100.75,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 703.22
+  "score": 705.25
  },
  {
   "source": "github",
-  "title": "cayden970207/nb3-pixel-character-craft",
-  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-  "lang": "Python",
+  "title": "HarukiExplorer/tsubunova",
+  "url": "https://github.com/HarukiExplorer/tsubunova",
+  "desc": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through MCP.",
+  "lang": "JavaScript",
   "topics": [
-   "agent-skill",
-   "cc0",
-   "gamedev",
+   "flipbook",
+   "game-development",
    "godot",
-   "indie-game",
-   "isometric",
-   "nano-banana-3",
-   "pixel-art",
-   "sprite-sheet",
-   "top-down"
+   "mcp-server",
+   "model-context-protocol",
+   "particle-system",
+   "procedural-generation",
+   "shaders",
+   "unity",
+   "unreal-engine",
+   "vfx",
+   "visual-effects",
+   "webassembly",
+   "webgl",
+   "webgpu"
   ],
-  "stars": 1190,
-  "forks": 140,
-  "age_days": 5,
-  "velocity": 238.0,
-  "created": "2026-12-13",
-  "relevance": 2.5,
-  "score": 595.0
+  "stars": 145,
+  "forks": 13,
+  "age_days": 3,
+  "velocity": 48.33,
+  "created": "2026-12-15",
+  "relevance": 13.0,
+  "score": 628.29
  },
  {
   "source": "github",
@@ -252,13 +257,49 @@
    "virtual-reality",
    "vr"
   ],
-  "stars": 277,
+  "stars": 301,
   "forks": 0,
   "age_days": 3,
-  "velocity": 92.33,
+  "velocity": 100.33,
   "created": "2026-12-15",
   "relevance": 6.0,
-  "score": 553.98
+  "score": 601.98
+ },
+ {
+  "source": "github",
+  "title": "kofij91/unity-industrial-collection",
+  "url": "https://github.com/kofij91/unity-industrial-collection",
+  "desc": "Unity Industrial Collection packages the company's real-time 3D engine for Windows plant and factory teams, with digital twin workflows and IoT data integration for equipment monitoring.",
+  "lang": "Rust",
+  "topics": [
+   "beginner-unity-industrial",
+   "digital-twin",
+   "game-development",
+   "il2cpp",
+   "industrial",
+   "industry-40",
+   "linux",
+   "macos",
+   "plc",
+   "robotics",
+   "shader",
+   "unity",
+   "unity-3d",
+   "unity-industrial",
+   "unity-industrial-collection",
+   "unity-industrial-collection-desktop",
+   "unity-industrial-collection-review",
+   "unity-industrial-collection-tutorial",
+   "unity-industrial-ultimate",
+   "unity-tutorial"
+  ],
+  "stars": 293,
+  "forks": 0,
+  "age_days": 3,
+  "velocity": 97.67,
+  "created": "2026-12-15",
+  "relevance": 5.5,
+  "score": 537.19
  },
  {
   "source": "github",
@@ -298,70 +339,29 @@
  },
  {
   "source": "github",
-  "title": "HarukiExplorer/tsubunova",
-  "url": "https://github.com/HarukiExplorer/tsubunova",
-  "desc": "An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG flipbooks, and use AI optionally through MCP.",
-  "lang": "JavaScript",
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "lang": "Python",
   "topics": [
-   "flipbook",
-   "game-development",
+   "agent-skill",
+   "cc0",
+   "gamedev",
    "godot",
-   "mcp-server",
-   "model-context-protocol",
-   "particle-system",
-   "procedural-generation",
-   "shaders",
-   "unity",
-   "unreal-engine",
-   "vfx",
-   "visual-effects",
-   "webassembly",
-   "webgl",
-   "webgpu"
+   "indie-game",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "sprite-sheet",
+   "top-down"
   ],
-  "stars": 122,
-  "forks": 11,
-  "age_days": 3,
-  "velocity": 40.67,
-  "created": "2026-12-15",
-  "relevance": 13.0,
-  "score": 528.71
- },
- {
-  "source": "github",
-  "title": "kofij91/unity-industrial-collection",
-  "url": "https://github.com/kofij91/unity-industrial-collection",
-  "desc": "Unity Industrial Collection packages the company's real-time 3D engine for Windows plant and factory teams, with digital twin workflows and IoT data integration for equipment monitoring.",
-  "lang": "Rust",
-  "topics": [
-   "beginner-unity-industrial",
-   "digital-twin",
-   "game-development",
-   "il2cpp",
-   "industrial",
-   "industry-40",
-   "linux",
-   "macos",
-   "plc",
-   "robotics",
-   "shader",
-   "unity",
-   "unity-3d",
-   "unity-industrial",
-   "unity-industrial-collection",
-   "unity-industrial-collection-desktop",
-   "unity-industrial-collection-review",
-   "unity-industrial-collection-tutorial",
-   "unity-industrial-ultimate",
-   "unity-tutorial"
-  ],
-  "stars": 272,
-  "forks": 0,
-  "age_days": 3,
-  "velocity": 90.67,
-  "created": "2026-12-15",
-  "relevance": 5.5,
-  "score": 498.69
+  "stars": 1202,
+  "forks": 141,
+  "age_days": 6,
+  "velocity": 200.33,
+  "created": "2026-12-13",
+  "relevance": 2.5,
+  "score": 500.83
  },
  {
   "source": "github",
@@ -391,13 +391,13 @@
    "unity-tutorial",
    "unity2d"
   ],
-  "stars": 273,
+  "stars": 301,
   "forks": 0,
   "age_days": 3,
-  "velocity": 91.0,
+  "velocity": 100.33,
   "created": "2026-12-15",
   "relevance": 4.0,
-  "score": 364.0
+  "score": 401.32
  },
  {
   "source": "github",
@@ -427,13 +427,13 @@
    "unity-tutorial",
    "unity2d"
   ],
-  "stars": 272,
+  "stars": 293,
   "forks": 0,
   "age_days": 3,
-  "velocity": 90.67,
+  "velocity": 97.67,
   "created": "2026-12-15",
   "relevance": 4.0,
-  "score": 362.68
+  "score": 390.68
  },
  {
   "source": "github",
@@ -463,13 +463,13 @@
    "ugc",
    "windows"
   ],
-  "stars": 274,
+  "stars": 292,
   "forks": 0,
   "age_days": 3,
-  "velocity": 91.33,
+  "velocity": 97.33,
   "created": "2026-12-15",
   "relevance": 3.5,
-  "score": 319.65
+  "score": 340.65
  },
  {
   "source": "github",
@@ -482,13 +482,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 1089,
-  "forks": 160,
+  "stars": 1097,
+  "forks": 161,
   "age_days": 22,
-  "velocity": 49.5,
+  "velocity": 49.86,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 247.5
+  "score": 249.3
  },
  {
   "source": "github",
@@ -518,13 +518,13 @@
    "rendering",
    "visual-novel"
   ],
-  "stars": 274,
+  "stars": 289,
   "forks": 0,
   "age_days": 3,
-  "velocity": 91.33,
+  "velocity": 96.33,
   "created": "2026-12-15",
   "relevance": 2.0,
-  "score": 182.66
+  "score": 192.66
  },
  {
   "source": "github",
@@ -566,13 +566,13 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 474,
+  "stars": 488,
   "forks": 67,
   "age_days": 26,
-  "velocity": 18.23,
+  "velocity": 18.77,
   "created": "2026-11-22",
   "relevance": 9.0,
-  "score": 164.07
+  "score": 168.93
  },
  {
   "source": "github",
@@ -602,32 +602,13 @@
    "rust",
    "testing"
   ],
-  "stars": 880,
+  "stars": 882,
   "forks": 193,
   "age_days": 23,
-  "velocity": 38.26,
+  "velocity": 38.35,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 133.91
- },
- {
-  "source": "github",
-  "title": "CabbirdAP/Kibo",
-  "url": "https://github.com/CabbirdAP/Kibo",
-  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
-  "lang": "C++",
-  "topics": [
-   "azur-promilia",
-   "azurpromilia",
-   "unity"
-  ],
-  "stars": 401,
-  "forks": 84,
-  "age_days": 16,
-  "velocity": 25.06,
-  "created": "2026-12-03",
-  "relevance": 5.0,
-  "score": 125.3
+  "score": 134.22
  },
  {
   "source": "github",
@@ -644,43 +625,32 @@
    "urp",
    "webgl"
   ],
-  "stars": 141,
+  "stars": 145,
   "forks": 37,
   "age_days": 8,
-  "velocity": 17.62,
+  "velocity": 18.12,
   "created": "2026-12-10",
   "relevance": 7.0,
-  "score": 123.34
+  "score": 126.84
  },
  {
   "source": "github",
-  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-  "lang": "Python",
+  "title": "CabbirdAP/Kibo",
+  "url": "https://github.com/CabbirdAP/Kibo",
+  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+  "lang": "C++",
   "topics": [
-   "biorxiv",
-   "biosignals",
-   "electrophysiology",
-   "godot",
-   "language-models",
-   "llm",
-   "llm-agents",
-   "microelectrode-arrays",
-   "neural-signals",
-   "organoid",
-   "preprint",
-   "reinforcement-learning",
-   "reproducible-research",
-   "survival-game"
+   "azur-promilia",
+   "azurpromilia",
+   "unity"
   ],
-  "stars": 759,
-  "forks": 160,
-  "age_days": 24,
-  "velocity": 31.62,
-  "created": "2026-11-24",
-  "relevance": 3.5,
-  "score": 110.67
+  "stars": 402,
+  "forks": 84,
+  "age_days": 16,
+  "velocity": 25.12,
+  "created": "2026-12-03",
+  "relevance": 5.0,
+  "score": 125.6
  },
  {
   "source": "github",
@@ -720,13 +690,43 @@
  },
  {
   "source": "github",
+  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+  "lang": "Python",
+  "topics": [
+   "biorxiv",
+   "biosignals",
+   "electrophysiology",
+   "godot",
+   "language-models",
+   "llm",
+   "llm-agents",
+   "microelectrode-arrays",
+   "neural-signals",
+   "organoid",
+   "preprint",
+   "reinforcement-learning",
+   "reproducible-research",
+   "survival-game"
+  ],
+  "stars": 755,
+  "forks": 154,
+  "age_days": 25,
+  "velocity": 30.2,
+  "created": "2026-11-24",
+  "relevance": 3.5,
+  "score": 105.7
+ },
+ {
+  "source": "github",
   "title": "wrong-nebula/bonedry",
   "url": "https://github.com/wrong-nebula/bonedry",
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
   "stars": 172,
-  "forks": 28,
+  "forks": 29,
   "age_days": 14,
   "velocity": 12.29,
   "created": "2026-12-04",
@@ -812,13 +812,13 @@
    "vulkan",
    "windows"
   ],
-  "stars": 446,
+  "stars": 447,
   "forks": 16,
   "age_days": 26,
-  "velocity": 17.15,
+  "velocity": 17.19,
   "created": "2026-11-22",
   "relevance": 3.5,
-  "score": 60.02
+  "score": 60.17
  },
  {
   "source": "github",
@@ -834,21 +834,6 @@
   "created": "2026-12-16",
   "relevance": 3.5,
   "score": 59.5
- },
- {
-  "source": "github",
-  "title": "gameautoresearch/gameautoresearch.github.io",
-  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
-  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
-  "lang": "Python",
-  "topics": [],
-  "stars": 512,
-  "forks": 35,
-  "age_days": 26,
-  "velocity": 19.69,
-  "created": "2026-11-22",
-  "relevance": 3.0,
-  "score": 59.07
  },
  {
   "source": "github",
@@ -875,13 +860,28 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 605,
+  "stars": 606,
   "forks": 96,
   "age_days": 37,
-  "velocity": 16.35,
+  "velocity": 16.38,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 57.23
+  "score": 57.33
+ },
+ {
+  "source": "github",
+  "title": "gameautoresearch/gameautoresearch.github.io",
+  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 512,
+  "forks": 35,
+  "age_days": 27,
+  "velocity": 18.96,
+  "created": "2026-11-22",
+  "relevance": 3.0,
+  "score": 56.88
  },
  {
   "source": "github",
@@ -965,13 +965,13 @@
    "prompt-engineering",
    "prompts"
   ],
-  "stars": 210,
-  "forks": 32,
+  "stars": 217,
+  "forks": 33,
   "age_days": 5,
-  "velocity": 42.0,
+  "velocity": 43.4,
   "created": "2026-12-13",
   "relevance": 1.0,
-  "score": 42.0
+  "score": 43.4
  },
  {
   "source": "github",
@@ -1008,6 +1008,36 @@
  },
  {
   "source": "github",
+  "title": "RosanaL/TokenGotchi",
+  "url": "https://github.com/RosanaL/TokenGotchi",
+  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+  "lang": "JavaScript",
+  "topics": [],
+  "stars": 69,
+  "forks": 1,
+  "age_days": 3,
+  "velocity": 23.0,
+  "created": "2026-12-16",
+  "relevance": 1.0,
+  "score": 23.0
+ },
+ {
+  "source": "github",
+  "title": "Yothuba3/unity-led-gi",
+  "url": "https://github.com/Yothuba3/unity-led-gi",
+  "desc": "Lightweight GI from LED video panels for Unity URP: tile averages x baked weights -> L1 SH volume, per-panel shadow maps, screen-space shadow mask and fog.",
+  "lang": "C#",
+  "topics": [],
+  "stars": 54,
+  "forks": 5,
+  "age_days": 12,
+  "velocity": 4.5,
+  "created": "2026-12-06",
+  "relevance": 5.0,
+  "score": 22.5
+ },
+ {
+  "source": "github",
   "title": "wrong-nebula/rootcause",
   "url": "https://github.com/wrong-nebula/rootcause",
   "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
@@ -1026,41 +1056,11 @@
   ],
   "stars": 25,
   "forks": 4,
-  "age_days": 9,
-  "velocity": 2.78,
+  "age_days": 10,
+  "velocity": 2.5,
   "created": "2026-12-09",
   "relevance": 8.5,
-  "score": 23.63
- },
- {
-  "source": "github",
-  "title": "RosanaL/TokenGotchi",
-  "url": "https://github.com/RosanaL/TokenGotchi",
-  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
-  "lang": "JavaScript",
-  "topics": [],
-  "stars": 68,
-  "forks": 1,
-  "age_days": 3,
-  "velocity": 22.67,
-  "created": "2026-12-16",
-  "relevance": 1.0,
-  "score": 22.67
- },
- {
-  "source": "github",
-  "title": "Yothuba3/unity-led-gi",
-  "url": "https://github.com/Yothuba3/unity-led-gi",
-  "desc": "Lightweight GI from LED video panels for Unity URP: tile averages x baked weights -> L1 SH volume, per-panel shadow maps, screen-space shadow mask and fog.",
-  "lang": "C#",
-  "topics": [],
-  "stars": 54,
-  "forks": 5,
-  "age_days": 12,
-  "velocity": 4.5,
-  "created": "2026-12-06",
-  "relevance": 5.0,
-  "score": 22.5
+  "score": 21.25
  },
  {
   "source": "Unity Blog",
@@ -1108,30 +1108,6 @@
  },
  {
   "source": "github",
-  "title": "ASMALLSHELL/Scallop-OpenSource",
-  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
-  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
-  "lang": "C#",
-  "topics": [
-   "gamedev",
-   "hlsl",
-   "pixel-art",
-   "shader",
-   "tilemap",
-   "unity",
-   "unity2d",
-   "urp"
-  ],
-  "stars": 43,
-  "forks": 14,
-  "age_days": 18,
-  "velocity": 2.39,
-  "created": "2026-11-30",
-  "relevance": 8.0,
-  "score": 19.12
- },
- {
-  "source": "github",
   "title": "EL4CTEO/godot-skills",
   "url": "https://github.com/EL4CTEO/godot-skills",
   "desc": "Godot 4.8 Agent Skills for AI coding agents: GDScript and C#/.NET, exact API lookup, safe scene editing, compile checks.",
@@ -1160,6 +1136,30 @@
   "created": "2026-11-19",
   "relevance": 5.5,
   "score": 18.21
+ },
+ {
+  "source": "github",
+  "title": "ASMALLSHELL/Scallop-OpenSource",
+  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
+  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
+  "lang": "C#",
+  "topics": [
+   "gamedev",
+   "hlsl",
+   "pixel-art",
+   "shader",
+   "tilemap",
+   "unity",
+   "unity2d",
+   "urp"
+  ],
+  "stars": 43,
+  "forks": 14,
+  "age_days": 19,
+  "velocity": 2.26,
+  "created": "2026-11-30",
+  "relevance": 8.0,
+  "score": 18.08
  },
  {
   "source": "github",
