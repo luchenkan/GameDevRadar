@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 7334,
-  "forks": 1107,
+  "stars": 7345,
+  "forks": 1108,
   "age_days": 25,
-  "velocity": 293.36,
+  "velocity": 293.8,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 3520.32
+  "score": 3525.6
  },
  {
   "source": "github",
@@ -99,13 +99,41 @@
    "unity",
    "voxel"
   ],
-  "stars": 2959,
+  "stars": 2970,
   "forks": 234,
   "age_days": 30,
-  "velocity": 98.63,
+  "velocity": 99.0,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 690.41
+  "score": 693.0
+ },
+ {
+  "source": "github",
+  "title": "ndragun92/gamedev-craft",
+  "url": "https://github.com/ndragun92/gamedev-craft",
+  "desc": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+  "lang": "Python",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "coding-agents",
+   "game-design",
+   "game-development",
+   "game-feel",
+   "game-performance",
+   "gamedev",
+   "indie-games",
+   "playtesting"
+  ],
+  "stars": 272,
+  "forks": 27,
+  "age_days": 3,
+  "velocity": 90.67,
+  "created": "2026-12-17",
+  "relevance": 7.0,
+  "score": 634.69
  },
  {
   "source": "github",
@@ -145,34 +173,6 @@
  },
  {
   "source": "github",
-  "title": "ndragun92/gamedev-craft",
-  "url": "https://github.com/ndragun92/gamedev-craft",
-  "desc": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
-  "lang": "Python",
-  "topics": [
-   "agent-skills",
-   "ai-agents",
-   "claude-code",
-   "codex",
-   "coding-agents",
-   "game-design",
-   "game-development",
-   "game-feel",
-   "game-performance",
-   "gamedev",
-   "indie-games",
-   "playtesting"
-  ],
-  "stars": 267,
-  "forks": 27,
-  "age_days": 3,
-  "velocity": 89.0,
-  "created": "2026-12-17",
-  "relevance": 7.0,
-  "score": 623.0
- },
- {
-  "source": "github",
   "title": "cayden970207/pixel-barista",
   "url": "https://github.com/cayden970207/pixel-barista",
   "desc": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
@@ -190,13 +190,13 @@
    "pixel-art",
    "spritesheet"
   ],
-  "stars": 179,
+  "stars": 186,
   "forks": 11,
   "age_days": 3,
-  "velocity": 59.67,
+  "velocity": 62.0,
   "created": "2026-12-17",
   "relevance": 8.5,
-  "score": 507.19
+  "score": 527.0
  },
  {
   "source": "github",
@@ -221,13 +221,13 @@
    "webgl",
    "webgpu"
   ],
-  "stars": 184,
-  "forks": 18,
+  "stars": 190,
+  "forks": 19,
   "age_days": 5,
-  "velocity": 36.8,
+  "velocity": 38.0,
   "created": "2026-12-15",
   "relevance": 13.0,
-  "score": 478.4
+  "score": 494.0
  },
  {
   "source": "github",
@@ -303,32 +303,6 @@
  },
  {
   "source": "github",
-  "title": "cayden970207/nb3-pixel-character-craft",
-  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-  "lang": "Python",
-  "topics": [
-   "agent-skill",
-   "cc0",
-   "gamedev",
-   "godot",
-   "indie-game",
-   "isometric",
-   "nano-banana-3",
-   "pixel-art",
-   "sprite-sheet",
-   "top-down"
-  ],
-  "stars": 1306,
-  "forks": 147,
-  "age_days": 7,
-  "velocity": 186.57,
-  "created": "2026-12-13",
-  "relevance": 2.5,
-  "score": 466.42
- },
- {
-  "source": "github",
   "title": "kofij91/unity-industrial-collection",
   "url": "https://github.com/kofij91/unity-industrial-collection",
   "desc": "Unity Industrial Collection packages the company's real-time 3D engine for Windows plant and factory teams, with digital twin workflows and IoT data integration for equipment monitoring.",
@@ -362,6 +336,32 @@
   "created": "2026-12-15",
   "relevance": 5.5,
   "score": 431.2
+ },
+ {
+  "source": "github",
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "lang": "Python",
+  "topics": [
+   "agent-skill",
+   "cc0",
+   "gamedev",
+   "godot",
+   "indie-game",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "sprite-sheet",
+   "top-down"
+  ],
+  "stars": 1315,
+  "forks": 148,
+  "age_days": 8,
+  "velocity": 164.38,
+  "created": "2026-12-13",
+  "relevance": 2.5,
+  "score": 410.95
  },
  {
   "source": "github",
@@ -482,13 +482,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 1168,
-  "forks": 169,
+  "stars": 1174,
+  "forks": 170,
   "age_days": 24,
-  "velocity": 48.67,
+  "velocity": 48.92,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 243.35
+  "score": 244.6
  },
  {
   "source": "github",
@@ -507,13 +507,13 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 545,
+  "stars": 546,
   "forks": 77,
   "age_days": 28,
-  "velocity": 19.46,
+  "velocity": 19.5,
   "created": "2026-11-22",
   "relevance": 9.0,
-  "score": 175.14
+  "score": 175.5
  },
  {
   "source": "github",
@@ -596,13 +596,13 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 964,
+  "stars": 1007,
   "forks": 171,
-  "age_days": 26,
-  "velocity": 37.08,
+  "age_days": 27,
+  "velocity": 37.3,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 129.78
+  "score": 130.55
  },
  {
   "source": "github",
@@ -632,13 +632,13 @@
    "rust",
    "testing"
   ],
-  "stars": 897,
+  "stars": 898,
   "forks": 193,
   "age_days": 25,
-  "velocity": 35.88,
+  "velocity": 35.92,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 125.58
+  "score": 125.72
  },
  {
   "source": "github",
@@ -651,13 +651,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 402,
+  "stars": 401,
   "forks": 83,
   "age_days": 18,
-  "velocity": 22.33,
+  "velocity": 22.28,
   "created": "2026-12-03",
   "relevance": 5.0,
-  "score": 111.65
+  "score": 111.4
  },
  {
   "source": "github",
@@ -674,13 +674,13 @@
    "urp",
    "webgl"
   ],
-  "stars": 152,
-  "forks": 39,
+  "stars": 153,
+  "forks": 40,
   "age_days": 10,
-  "velocity": 15.2,
+  "velocity": 15.3,
   "created": "2026-12-10",
   "relevance": 7.0,
-  "score": 106.4
+  "score": 107.1
  },
  {
   "source": "github",
@@ -734,7 +734,7 @@
    "python"
   ],
   "stars": 24,
-  "forks": 5,
+  "forks": 6,
   "age_days": 2,
   "velocity": 12.0,
   "created": "2026-12-18",
@@ -868,13 +868,13 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 614,
+  "stars": 619,
   "forks": 97,
   "age_days": 39,
-  "velocity": 15.74,
+  "velocity": 15.87,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 55.09
+  "score": 55.54
  },
  {
   "source": "github",
@@ -885,11 +885,11 @@
   "topics": [],
   "stars": 513,
   "forks": 35,
-  "age_days": 28,
-  "velocity": 18.32,
+  "age_days": 29,
+  "velocity": 17.69,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 54.96
+  "score": 53.07
  },
  {
   "source": "github",
@@ -988,13 +988,13 @@
    "prompt-engineering",
    "prompts"
   ],
-  "stars": 239,
-  "forks": 37,
+  "stars": 244,
+  "forks": 38,
   "age_days": 7,
-  "velocity": 34.14,
+  "velocity": 34.86,
   "created": "2026-12-13",
   "relevance": 1.0,
-  "score": 34.14
+  "score": 34.86
  },
  {
   "source": "github",
@@ -1022,7 +1022,7 @@
    "web-audio"
   ],
   "stars": 175,
-  "forks": 11,
+  "forks": 10,
   "age_days": 35,
   "velocity": 5.0,
   "created": "2026-11-15",
@@ -1075,32 +1075,6 @@
  },
  {
   "source": "github",
-  "title": "wrong-nebula/rootcause",
-  "url": "https://github.com/wrong-nebula/rootcause",
-  "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
-  "lang": "Rust",
-  "topics": [
-   "3d",
-   "ai-agents",
-   "godot",
-   "mcp",
-   "pbr",
-   "procedural-generation",
-   "rust",
-   "threejs",
-   "unreal-engine",
-   "wasm"
-  ],
-  "stars": 26,
-  "forks": 4,
-  "age_days": 11,
-  "velocity": 2.36,
-  "created": "2026-12-09",
-  "relevance": 8.5,
-  "score": 20.06
- },
- {
-  "source": "github",
   "title": "Yothuba3/unity-led-gi",
   "url": "https://github.com/Yothuba3/unity-led-gi",
   "desc": "Lightweight GI from LED video panels for Unity URP: tile averages x baked weights -> L1 SH volume, per-panel shadow maps, screen-space shadow mask and fog.",
@@ -1121,13 +1095,54 @@
   "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
   "lang": "JavaScript",
   "topics": [],
-  "stars": 97,
+  "stars": 98,
   "forks": 1,
   "age_days": 5,
-  "velocity": 19.4,
+  "velocity": 19.6,
   "created": "2026-12-16",
   "relevance": 1.0,
-  "score": 19.4
+  "score": 19.6
+ },
+ {
+  "source": "github",
+  "title": "wrong-nebula/rootcause",
+  "url": "https://github.com/wrong-nebula/rootcause",
+  "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "ai-agents",
+   "godot",
+   "mcp",
+   "pbr",
+   "procedural-generation",
+   "rust",
+   "threejs",
+   "unreal-engine",
+   "wasm"
+  ],
+  "stars": 26,
+  "forks": 4,
+  "age_days": 12,
+  "velocity": 2.17,
+  "created": "2026-12-09",
+  "relevance": 8.5,
+  "score": 18.45
+ },
+ {
+  "source": "github",
+  "title": "Quantum-Links/TunShiTianDi.Godot",
+  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
+  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 64,
+  "forks": 14,
+  "age_days": 7,
+  "velocity": 9.14,
+  "created": "2026-12-13",
+  "relevance": 2.0,
+  "score": 18.28
  },
  {
   "source": "github",
@@ -1147,26 +1162,11 @@
   ],
   "stars": 47,
   "forks": 14,
-  "age_days": 20,
-  "velocity": 2.35,
+  "age_days": 21,
+  "velocity": 2.24,
   "created": "2026-11-30",
   "relevance": 8.0,
-  "score": 18.8
- },
- {
-  "source": "github",
-  "title": "Quantum-Links/TunShiTianDi.Godot",
-  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
-  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
-  "lang": "GDScript",
-  "topics": [],
-  "stars": 61,
-  "forks": 14,
-  "age_days": 7,
-  "velocity": 8.71,
-  "created": "2026-12-13",
-  "relevance": 2.0,
-  "score": 17.42
+  "score": 17.92
  },
  {
   "source": "github",
