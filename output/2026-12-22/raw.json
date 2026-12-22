@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 7399,
-  "forks": 1117,
+  "stars": 7427,
+  "forks": 1122,
   "age_days": 26,
-  "velocity": 284.58,
+  "velocity": 285.65,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 3414.96
+  "score": 3427.8
  },
  {
   "source": "github",
@@ -99,13 +99,13 @@
    "unity",
    "voxel"
   ],
-  "stars": 2999,
-  "forks": 236,
+  "stars": 3003,
+  "forks": 238,
   "age_days": 31,
-  "velocity": 96.74,
+  "velocity": 96.87,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 677.18
+  "score": 678.09
  },
  {
   "source": "github",
@@ -163,13 +163,13 @@
    "indie-games",
    "playtesting"
   ],
-  "stars": 296,
-  "forks": 29,
+  "stars": 300,
+  "forks": 31,
   "age_days": 4,
-  "velocity": 74.0,
+  "velocity": 75.0,
   "created": "2026-12-17",
   "relevance": 7.0,
-  "score": 518.0
+  "score": 525.0
  },
  {
   "source": "github",
@@ -194,13 +194,13 @@
    "webgl",
    "webgpu"
   ],
-  "stars": 222,
-  "forks": 25,
+  "stars": 226,
+  "forks": 26,
   "age_days": 6,
-  "velocity": 37.0,
+  "velocity": 37.67,
   "created": "2026-12-15",
   "relevance": 13.0,
-  "score": 481.0
+  "score": 489.71
  },
  {
   "source": "github",
@@ -230,13 +230,13 @@
    "mcp-server",
    "static-analysis"
   ],
-  "stars": 1349,
+  "stars": 1348,
   "forks": 22,
   "age_days": 18,
-  "velocity": 74.94,
+  "velocity": 74.89,
   "created": "2026-12-03",
   "relevance": 6.0,
-  "score": 449.64
+  "score": 449.34
  },
  {
   "source": "github",
@@ -257,39 +257,13 @@
    "pixel-art",
    "spritesheet"
   ],
-  "stars": 203,
-  "forks": 14,
+  "stars": 205,
+  "forks": 15,
   "age_days": 4,
-  "velocity": 50.75,
+  "velocity": 51.25,
   "created": "2026-12-17",
   "relevance": 8.5,
-  "score": 431.38
- },
- {
-  "source": "github",
-  "title": "cayden970207/nb3-pixel-character-craft",
-  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-  "lang": "Python",
-  "topics": [
-   "agent-skill",
-   "cc0",
-   "gamedev",
-   "godot",
-   "indie-game",
-   "isometric",
-   "nano-banana-3",
-   "pixel-art",
-   "sprite-sheet",
-   "top-down"
-  ],
-  "stars": 1366,
-  "forks": 150,
-  "age_days": 8,
-  "velocity": 170.75,
-  "created": "2026-12-13",
-  "relevance": 2.5,
-  "score": 426.88
+  "score": 435.62
  },
  {
   "source": "github",
@@ -326,6 +300,32 @@
   "created": "2026-12-15",
   "relevance": 6.0,
   "score": 394.02
+ },
+ {
+  "source": "github",
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "lang": "Python",
+  "topics": [
+   "agent-skill",
+   "cc0",
+   "gamedev",
+   "godot",
+   "indie-game",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "sprite-sheet",
+   "top-down"
+  ],
+  "stars": 1374,
+  "forks": 151,
+  "age_days": 9,
+  "velocity": 152.67,
+  "created": "2026-12-13",
+  "relevance": 2.5,
+  "score": 381.67
  },
  {
   "source": "github",
@@ -446,13 +446,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 1200,
-  "forks": 175,
+  "stars": 1212,
+  "forks": 176,
   "age_days": 25,
-  "velocity": 48.0,
+  "velocity": 48.48,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 240.0
+  "score": 242.4
  },
  {
   "source": "github",
@@ -537,13 +537,13 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 1123,
+  "stars": 1178,
   "forks": 174,
-  "age_days": 27,
-  "velocity": 41.59,
+  "age_days": 28,
+  "velocity": 42.07,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 145.56
+  "score": 147.25
  },
  {
   "source": "github",
@@ -609,13 +609,13 @@
    "rust",
    "testing"
   ],
-  "stars": 902,
+  "stars": 907,
   "forks": 196,
-  "age_days": 26,
-  "velocity": 34.69,
+  "age_days": 27,
+  "velocity": 33.59,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 121.41
+  "score": 117.57
  },
  {
   "source": "github",
@@ -655,13 +655,13 @@
    "urp",
    "webgl"
   ],
-  "stars": 166,
+  "stars": 168,
   "forks": 41,
   "age_days": 11,
-  "velocity": 15.09,
+  "velocity": 15.27,
   "created": "2026-12-10",
   "relevance": 7.0,
-  "score": 105.63
+  "score": 106.89
  },
  {
   "source": "github",
@@ -725,13 +725,13 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
-  "stars": 205,
+  "stars": 208,
   "forks": 31,
   "age_days": 17,
-  "velocity": 12.06,
+  "velocity": 12.24,
   "created": "2026-12-04",
   "relevance": 7.0,
-  "score": 84.42
+  "score": 85.68
  },
  {
   "source": "github",
@@ -763,13 +763,13 @@
   "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
   "lang": "Rust",
   "topics": [],
-  "stars": 239,
+  "stars": 242,
   "forks": 31,
   "age_days": 15,
-  "velocity": 15.93,
+  "velocity": 16.13,
   "created": "2026-12-06",
   "relevance": 4.0,
-  "score": 63.72
+  "score": 64.52
  },
  {
   "source": "github",
@@ -796,13 +796,13 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 647,
-  "forks": 102,
+  "stars": 653,
+  "forks": 103,
   "age_days": 40,
-  "velocity": 16.18,
+  "velocity": 16.32,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 56.63
+  "score": 57.12
  },
  {
   "source": "github",
@@ -885,11 +885,11 @@
   "topics": [],
   "stars": 513,
   "forks": 35,
-  "age_days": 29,
-  "velocity": 17.69,
+  "age_days": 30,
+  "velocity": 17.1,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 53.07
+  "score": 51.3
  },
  {
   "source": "github",
@@ -911,13 +911,13 @@
    "shaders",
    "vfx"
   ],
-  "stars": 132,
+  "stars": 133,
   "forks": 10,
   "age_days": 22,
-  "velocity": 6.0,
+  "velocity": 6.05,
   "created": "2026-11-29",
   "relevance": 7.5,
-  "score": 45.0
+  "score": 45.38
  },
  {
   "source": "github",
@@ -945,28 +945,13 @@
    "unity",
    "unreal-engine"
   ],
-  "stars": 184,
+  "stars": 185,
   "forks": 13,
   "age_days": 26,
-  "velocity": 7.08,
+  "velocity": 7.12,
   "created": "2026-11-25",
   "relevance": 6.0,
-  "score": 42.48
- },
- {
-  "source": "github",
-  "title": "suhasaraos/local-ai-agent-team-game",
-  "url": "https://github.com/suhasaraos/local-ai-agent-team-game",
-  "desc": "A 3D kayak game built by a team of local AI agents (Swift Qwen4-35B-A3B on one RTX 5070 Ti, OpenCode, Basalt, 512K context): prompts, agent configs, benchmarks, source",
-  "lang": "JavaScript",
-  "topics": [],
-  "stars": 45,
-  "forks": 9,
-  "age_days": 5,
-  "velocity": 9.0,
-  "created": "2026-12-16",
-  "relevance": 3.5,
-  "score": 31.5
+  "score": 42.72
  },
  {
   "source": "github",
@@ -988,13 +973,28 @@
    "prompt-engineering",
    "prompts"
   ],
-  "stars": 251,
-  "forks": 39,
+  "stars": 258,
+  "forks": 40,
   "age_days": 8,
-  "velocity": 31.38,
+  "velocity": 32.25,
   "created": "2026-12-13",
   "relevance": 1.0,
-  "score": 31.38
+  "score": 32.25
+ },
+ {
+  "source": "github",
+  "title": "suhasaraos/local-ai-agent-team-game",
+  "url": "https://github.com/suhasaraos/local-ai-agent-team-game",
+  "desc": "A 3D kayak game built by a team of local AI agents (Swift Qwen4-35B-A3B on one RTX 5070 Ti, OpenCode, Basalt, 512K context): prompts, agent configs, benchmarks, source",
+  "lang": "JavaScript",
+  "topics": [],
+  "stars": 45,
+  "forks": 9,
+  "age_days": 5,
+  "velocity": 9.0,
+  "created": "2026-12-16",
+  "relevance": 3.5,
+  "score": 31.5
  },
  {
   "source": "github",
@@ -1021,13 +1021,13 @@
    "voice-generator",
    "web-audio"
   ],
-  "stars": 175,
-  "forks": 10,
+  "stars": 176,
+  "forks": 12,
   "age_days": 36,
-  "velocity": 4.86,
+  "velocity": 4.89,
   "created": "2026-11-15",
   "relevance": 5.5,
-  "score": 26.73
+  "score": 26.89
  },
  {
   "source": "Unity Blog",
@@ -1043,6 +1043,21 @@
   "created": "Fri, 06 Nov 2026",
   "relevance": 7.0,
   "score": 21.0
+ },
+ {
+  "source": "github",
+  "title": "Quantum-Links/TunShiTianDi.Godot",
+  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
+  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 81,
+  "forks": 16,
+  "age_days": 8,
+  "velocity": 10.12,
+  "created": "2026-12-13",
+  "relevance": 2.0,
+  "score": 20.24
  },
  {
   "source": "github",
@@ -1065,28 +1080,43 @@
    "sound-effects",
    "unity"
   ],
-  "stars": 108,
+  "stars": 110,
   "forks": 10,
-  "age_days": 29,
-  "velocity": 3.72,
+  "age_days": 30,
+  "velocity": 3.67,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 20.46
+  "score": 20.18
  },
  {
   "source": "github",
-  "title": "Quantum-Links/TunShiTianDi.Godot",
-  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
-  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
-  "lang": "GDScript",
+  "title": "RosanaL/TokenGotchi",
+  "url": "https://github.com/RosanaL/TokenGotchi",
+  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+  "lang": "JavaScript",
   "topics": [],
-  "stars": 77,
-  "forks": 15,
-  "age_days": 8,
-  "velocity": 9.62,
-  "created": "2026-12-13",
-  "relevance": 2.0,
-  "score": 19.24
+  "stars": 114,
+  "forks": 1,
+  "age_days": 6,
+  "velocity": 19.0,
+  "created": "2026-12-16",
+  "relevance": 1.0,
+  "score": 19.0
+ },
+ {
+  "source": "github",
+  "title": "Yothuba3/unity-led-gi",
+  "url": "https://github.com/Yothuba3/unity-led-gi",
+  "desc": "Lightweight GI from LED video panels for Unity URP: tile averages x baked weights -> L1 SH volume, per-panel shadow maps, screen-space shadow mask and fog.",
+  "lang": "C#",
+  "topics": [],
+  "stars": 55,
+  "forks": 5,
+  "age_days": 15,
+  "velocity": 3.67,
+  "created": "2026-12-06",
+  "relevance": 5.0,
+  "score": 18.35
  },
  {
   "source": "github",
@@ -1108,26 +1138,11 @@
   ],
   "stars": 27,
   "forks": 4,
-  "age_days": 12,
-  "velocity": 2.25,
+  "age_days": 13,
+  "velocity": 2.08,
   "created": "2026-12-09",
   "relevance": 8.5,
-  "score": 19.12
- },
- {
-  "source": "github",
-  "title": "Yothuba3/unity-led-gi",
-  "url": "https://github.com/Yothuba3/unity-led-gi",
-  "desc": "Lightweight GI from LED video panels for Unity URP: tile averages x baked weights -> L1 SH volume, per-panel shadow maps, screen-space shadow mask and fog.",
-  "lang": "C#",
-  "topics": [],
-  "stars": 55,
-  "forks": 5,
-  "age_days": 15,
-  "velocity": 3.67,
-  "created": "2026-12-06",
-  "relevance": 5.0,
-  "score": 18.35
+  "score": 17.68
  },
  {
   "source": "github",
@@ -1147,26 +1162,11 @@
   ],
   "stars": 47,
   "forks": 15,
-  "age_days": 21,
-  "velocity": 2.24,
+  "age_days": 22,
+  "velocity": 2.14,
   "created": "2026-11-30",
   "relevance": 8.0,
-  "score": 17.92
- },
- {
-  "source": "github",
-  "title": "RosanaL/TokenGotchi",
-  "url": "https://github.com/RosanaL/TokenGotchi",
-  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
-  "lang": "JavaScript",
-  "topics": [],
-  "stars": 107,
-  "forks": 1,
-  "age_days": 6,
-  "velocity": 17.83,
-  "created": "2026-12-16",
-  "relevance": 1.0,
-  "score": 17.83
+  "score": 17.12
  },
  {
   "source": "github",
