@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 7481,
-  "forks": 1127,
+  "stars": 7499,
+  "forks": 1131,
   "age_days": 27,
-  "velocity": 277.07,
+  "velocity": 277.74,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 3324.84
+  "score": 3332.88
  },
  {
   "source": "github",
@@ -63,13 +63,13 @@
    "unity",
    "voxel"
   ],
-  "stars": 3045,
-  "forks": 241,
+  "stars": 3060,
+  "forks": 242,
   "age_days": 32,
-  "velocity": 95.16,
+  "velocity": 95.62,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 666.12
+  "score": 669.34
  },
  {
   "source": "github",
@@ -166,13 +166,13 @@
    "webgl",
    "webgpu"
   ],
-  "stars": 234,
+  "stars": 238,
   "forks": 28,
   "age_days": 7,
-  "velocity": 33.43,
+  "velocity": 34.0,
   "created": "2026-12-15",
   "relevance": 13.0,
-  "score": 434.59
+  "score": 442.0
  },
  {
   "source": "github",
@@ -194,13 +194,13 @@
    "indie-games",
    "playtesting"
   ],
-  "stars": 306,
+  "stars": 307,
   "forks": 32,
   "age_days": 5,
-  "velocity": 61.2,
+  "velocity": 61.4,
   "created": "2026-12-17",
   "relevance": 7.0,
-  "score": 428.4
+  "score": 429.8
  },
  {
   "source": "github",
@@ -256,13 +256,13 @@
    "sprite-sheet",
    "top-down"
   ],
-  "stars": 1469,
-  "forks": 164,
-  "age_days": 9,
-  "velocity": 163.22,
+  "stars": 1517,
+  "forks": 170,
+  "age_days": 10,
+  "velocity": 151.7,
   "created": "2026-12-13",
   "relevance": 2.5,
-  "score": 408.05
+  "score": 379.25
  },
  {
   "source": "github",
@@ -283,13 +283,13 @@
    "pixel-art",
    "spritesheet"
   ],
-  "stars": 215,
+  "stars": 217,
   "forks": 17,
   "age_days": 5,
-  "velocity": 43.0,
+  "velocity": 43.4,
   "created": "2026-12-17",
   "relevance": 8.5,
-  "score": 365.5
+  "score": 368.9
  },
  {
   "source": "github",
@@ -374,13 +374,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 1226,
+  "stars": 1235,
   "forks": 176,
   "age_days": 26,
-  "velocity": 47.15,
+  "velocity": 47.5,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 235.75
+  "score": 237.5
  },
  {
   "source": "github",
@@ -507,13 +507,13 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 551,
-  "forks": 80,
+  "stars": 553,
+  "forks": 81,
   "age_days": 30,
-  "velocity": 18.37,
+  "velocity": 18.43,
   "created": "2026-11-22",
   "relevance": 9.0,
-  "score": 165.33
+  "score": 165.87
  },
  {
   "source": "github",
@@ -537,13 +537,13 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 1286,
+  "stars": 1343,
   "forks": 174,
-  "age_days": 28,
-  "velocity": 45.93,
+  "age_days": 29,
+  "velocity": 46.31,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 160.75
+  "score": 162.09
  },
  {
   "source": "github",
@@ -573,13 +573,13 @@
    "rust",
    "testing"
   ],
-  "stars": 917,
-  "forks": 195,
+  "stars": 920,
+  "forks": 196,
   "age_days": 27,
-  "velocity": 33.96,
+  "velocity": 34.07,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 118.86
+  "score": 119.25
  },
  {
   "source": "github",
@@ -710,13 +710,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 401,
-  "forks": 83,
+  "stars": 402,
+  "forks": 82,
   "age_days": 20,
-  "velocity": 20.05,
+  "velocity": 20.1,
   "created": "2026-12-03",
   "relevance": 5.0,
-  "score": 100.25
+  "score": 100.5
  },
  {
   "source": "github",
@@ -725,13 +725,13 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
-  "stars": 212,
+  "stars": 213,
   "forks": 32,
   "age_days": 18,
-  "velocity": 11.78,
+  "velocity": 11.83,
   "created": "2026-12-04",
   "relevance": 7.0,
-  "score": 82.46
+  "score": 82.81
  },
  {
   "source": "github",
@@ -740,13 +740,13 @@
   "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
   "lang": "Rust",
   "topics": [],
-  "stars": 254,
-  "forks": 31,
+  "stars": 255,
+  "forks": 32,
   "age_days": 16,
-  "velocity": 15.88,
+  "velocity": 15.94,
   "created": "2026-12-06",
   "relevance": 4.0,
-  "score": 63.52
+  "score": 63.76
  },
  {
   "source": "github",
@@ -773,13 +773,13 @@
    "webgl",
    "wuxia"
   ],
-  "stars": 667,
+  "stars": 671,
   "forks": 105,
   "age_days": 41,
-  "velocity": 16.27,
+  "velocity": 16.37,
   "created": "2026-11-11",
   "relevance": 3.5,
-  "score": 56.95
+  "score": 57.3
  },
  {
   "source": "github",
@@ -809,13 +809,13 @@
    "vulkan",
    "windows"
   ],
-  "stars": 457,
+  "stars": 458,
   "forks": 16,
   "age_days": 30,
-  "velocity": 15.23,
+  "velocity": 15.27,
   "created": "2026-11-22",
   "relevance": 3.5,
-  "score": 53.3
+  "score": 53.45
  },
  {
   "source": "github",
@@ -833,7 +833,7 @@
    "python"
   ],
   "stars": 26,
-  "forks": 6,
+  "forks": 7,
   "age_days": 4,
   "velocity": 6.5,
   "created": "2026-12-18",
@@ -885,11 +885,11 @@
   "topics": [],
   "stars": 514,
   "forks": 35,
-  "age_days": 30,
-  "velocity": 17.13,
+  "age_days": 31,
+  "velocity": 16.58,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 51.39
+  "score": 49.74
  },
  {
   "source": "github",
@@ -973,13 +973,13 @@
    "prompt-engineering",
    "prompts"
   ],
-  "stars": 266,
+  "stars": 273,
   "forks": 43,
   "age_days": 9,
-  "velocity": 29.56,
+  "velocity": 30.33,
   "created": "2026-12-13",
   "relevance": 1.0,
-  "score": 29.56
+  "score": 30.33
  },
  {
   "source": "github",
@@ -1030,6 +1030,21 @@
   "score": 26.18
  },
  {
+  "source": "github",
+  "title": "Quantum-Links/TunShiTianDi.Godot",
+  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
+  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 97,
+  "forks": 20,
+  "age_days": 9,
+  "velocity": 10.78,
+  "created": "2026-12-13",
+  "relevance": 2.0,
+  "score": 21.56
+ },
+ {
   "source": "Unity Blog",
   "title": "How SEED renders a world players never stop building",
   "url": "https://unity.com/blog/seed-unity-rendering-performance",
@@ -1043,21 +1058,6 @@
   "created": "Fri, 06 Nov 2026",
   "relevance": 7.0,
   "score": 21.0
- },
- {
-  "source": "github",
-  "title": "Quantum-Links/TunShiTianDi.Godot",
-  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
-  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
-  "lang": "GDScript",
-  "topics": [],
-  "stars": 93,
-  "forks": 20,
-  "age_days": 9,
-  "velocity": 10.33,
-  "created": "2026-12-13",
-  "relevance": 2.0,
-  "score": 20.66
  },
  {
   "source": "github",
@@ -1080,39 +1080,28 @@
    "sound-effects",
    "unity"
   ],
-  "stars": 111,
+  "stars": 112,
   "forks": 10,
-  "age_days": 30,
-  "velocity": 3.7,
+  "age_days": 31,
+  "velocity": 3.61,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 20.35
+  "score": 19.86
  },
  {
   "source": "github",
-  "title": "wrong-nebula/rootcause",
-  "url": "https://github.com/wrong-nebula/rootcause",
-  "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
-  "lang": "Rust",
-  "topics": [
-   "3d",
-   "ai-agents",
-   "godot",
-   "mcp",
-   "pbr",
-   "procedural-generation",
-   "rust",
-   "threejs",
-   "unreal-engine",
-   "wasm"
-  ],
-  "stars": 27,
-  "forks": 4,
-  "age_days": 13,
-  "velocity": 2.08,
-  "created": "2026-12-09",
-  "relevance": 8.5,
-  "score": 17.68
+  "title": "RosanaL/TokenGotchi",
+  "url": "https://github.com/RosanaL/TokenGotchi",
+  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+  "lang": "JavaScript",
+  "topics": [],
+  "stars": 124,
+  "forks": 1,
+  "age_days": 7,
+  "velocity": 17.71,
+  "created": "2026-12-16",
+  "relevance": 1.0,
+  "score": 17.71
  },
  {
   "source": "github",
@@ -1128,45 +1117,6 @@
   "created": "2026-12-06",
   "relevance": 5.0,
   "score": 17.2
- },
- {
-  "source": "github",
-  "title": "ASMALLSHELL/Scallop-OpenSource",
-  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
-  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
-  "lang": "C#",
-  "topics": [
-   "gamedev",
-   "hlsl",
-   "pixel-art",
-   "shader",
-   "tilemap",
-   "unity",
-   "unity2d",
-   "urp"
-  ],
-  "stars": 47,
-  "forks": 15,
-  "age_days": 22,
-  "velocity": 2.14,
-  "created": "2026-11-30",
-  "relevance": 8.0,
-  "score": 17.12
- },
- {
-  "source": "github",
-  "title": "RosanaL/TokenGotchi",
-  "url": "https://github.com/RosanaL/TokenGotchi",
-  "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
-  "lang": "JavaScript",
-  "topics": [],
-  "stars": 119,
-  "forks": 1,
-  "age_days": 7,
-  "velocity": 17.0,
-  "created": "2026-12-16",
-  "relevance": 1.0,
-  "score": 17.0
  },
  {
   "source": "github",
@@ -1192,7 +1142,7 @@
    "llm"
   ],
   "stars": 99,
-  "forks": 8,
+  "forks": 9,
   "age_days": 33,
   "velocity": 3.0,
   "created": "2026-11-19",
@@ -1243,6 +1193,56 @@
   "created": "Tue, 10 Nov 2026",
   "relevance": 5.5,
   "score": 16.5
+ },
+ {
+  "source": "github",
+  "title": "wrong-nebula/rootcause",
+  "url": "https://github.com/wrong-nebula/rootcause",
+  "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "ai-agents",
+   "godot",
+   "mcp",
+   "pbr",
+   "procedural-generation",
+   "rust",
+   "threejs",
+   "unreal-engine",
+   "wasm"
+  ],
+  "stars": 27,
+  "forks": 4,
+  "age_days": 14,
+  "velocity": 1.93,
+  "created": "2026-12-09",
+  "relevance": 8.5,
+  "score": 16.41
+ },
+ {
+  "source": "github",
+  "title": "ASMALLSHELL/Scallop-OpenSource",
+  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
+  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
+  "lang": "C#",
+  "topics": [
+   "gamedev",
+   "hlsl",
+   "pixel-art",
+   "shader",
+   "tilemap",
+   "unity",
+   "unity2d",
+   "urp"
+  ],
+  "stars": 47,
+  "forks": 15,
+  "age_days": 23,
+  "velocity": 2.04,
+  "created": "2026-11-30",
+  "relevance": 8.0,
+  "score": 16.32
  },
  {
   "source": "Unity Blog",
