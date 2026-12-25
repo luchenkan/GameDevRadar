@@ -1,29 +1,29 @@
 # 游戏开发技术雷达 · 2026-12-25
 
-> 自动生成于 2026-12-25 10:23 (UTC+8)。评分 = 热度增速 × 个人画像相关度。仅供每日速览, 上榜与否不是质量背书。
+> 自动生成于 2026-12-25 14:58 (UTC+8)。评分 = 热度增速 × 个人画像相关度。仅供每日速览, 上榜与否不是质量背书。
 
 | # | 评分 | 项目 / 话题 | 来源 | 信号 | 简介 |
 |---|---|---|---|---|---|
-| 1 | 3166.32 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | github | 7652★ / 29天 | The Super Game Agent — ship your first $100K game with AI. U |
-| 2 | 645.26 | [danielwh2/ply2d](https://github.com/danielwh2/ply2d) | github | 3134★ / 34天 | ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), mode |
-| 3 | 518.57 | [HarukiExplorer/TsubuNova](https://github.com/HarukiExplorer/TsubuNova) | github | 359★ / 9天 | An open-source 3D VFX editor that runs offline in your brows |
-| 4 | 462.0 | [zhi-studio/toon-boom-storyboard-pro-24](https://github.com/zhi-studio/toon-boom-storyboard-pro-24) | github | 396★ / 9天 | Toon Boom Storyboard Pro 24 is a storyboarding and previz to |
-| 5 | 385.44 | [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) | github | 1349★ / 21天 | Find broken GDScript and scene connections in Godot 4. Test  |
-| 6 | 384.32 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | github | 1691★ / 11天 | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game |
-| 7 | 360.01 | [ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft) | github | 360★ / 7天 | Practical game development skills and guidelines for AI codi |
-| 8 | 350.24 | [trungru1z8/otoy-octanerender-for-unity](https://github.com/trungru1z8/otoy-octanerender-for-unity) | github | 394★ / 9天 | For Unity developers, Otoy OctaneRender for Unity renders sc |
-| 9 | 289.0 | [cayden970207/pixel-barista](https://github.com/cayden970207/pixel-barista) | github | 238★ / 7天 | ☕ Pixel Barista — Curated compilation of independent studio- |
-| 10 | 263.34 | [Tingsokolov/unity-muse](https://github.com/Tingsokolov/unity-muse) | github | 395★ / 9天 | Unity Muse is an AI assistant for Unity that generates textu |
-| 11 | 239.58 | [kofij91/unity-industrial-collection](https://github.com/kofij91/unity-industrial-collection) | github | 392★ / 9天 | Unity Industrial Collection packages the company's real-time |
-| 12 | 230.0 | [CabbirdAP/Cabbird](https://github.com/CabbirdAP/Cabbird) | github | 1288★ / 28天 | 《蓝色星原: 旅谣》插件平台 \| AzurPromilia plugin platform |
-| 13 | 206.15 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | github | 1767★ / 30天 | Biosignal-guided reinforcement learning for LLM agents: offl |
-| 14 | 173.76 | [patricia-alekseev/unity-sentis](https://github.com/patricia-alekseev/unity-sentis) | github | 391★ / 9天 | Unity Sentis runs neural network inference inside Unity proj |
-| 15 | 173.76 | [tendai-zhu7/unity-enterprise-2024-lts](https://github.com/tendai-zhu7/unity-enterprise-2024-lts) | github | 391★ / 9天 | Builds and deploys cross-platform 3D and 2D games with colla |
-| 16 | 167.0 | [yuankui/wordrush](https://github.com/yuankui/wordrush) | github | 167★ / 2天 | 单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需 |
-| 17 | 158.31 | [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio) | github | 563★ / 32天 | Spiffy Asset Studio (formerly Game Asset Studio): free, open |
-| 18 | 151.66 | [Blu3Plus87/godot-4-4](https://github.com/Blu3Plus87/godot-4-4) | github | 390★ / 9天 | Godot 4 4 is a free open source game engine for 2D and 3D pr |
-| 19 | 151.38 | [Alexanderpolat09/polybrush](https://github.com/Alexanderpolat09/polybrush) | github | 370★ / 11天 | Polybrush is a 3D modeling and sculpting tool for Unity that |
-| 20 | 113.09 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | github | 937★ / 29天 | Reverse-engineer any game, rebuild it in any engine (web, Ru |
+| 1 | 21.0 | [How SEED renders a world players never stop building](https://unity.com/blog/seed-unity-rendering-performance) | Unity Blog | 官方发布 | Unity rendering performance at scale: Klang Games profiles r |
+| 2 | 18.0 | [2026 Recap: The Biggest 3D Software Releases & New Tools](https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools/) | 80.lv | 官方发布 | From 3D modeling and animation to VFX and game engines, this |
+| 3 | 16.5 | [Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts](https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines) | Unity Blog | 官方发布 | Four AI-agent workflows to automate 3D data preparation with |
+| 4 | 16.5 | [Where 3D meets the real world: highlights from Unity Industry Summit Munich 2026](https://unity.com/blog/unity-industry-summit-munich-2026-recap) | Unity Blog | 官方发布 | Unity Industry Summit 2026 recap: customer sessions from Maz |
+| 5 | 16.5 | [10 teams, 3 programs, and 7 years: Efficiently managing 3D assets in defense training](https://unity.com/blog/3d-asset-management-defense-training) | Unity Blog | 官方发布 | i3 Corps maintains military digital twins for years. See how |
+| 6 | 15.0 | [Our commitment to meeting you where you work](https://unity.com/blog/unity-pipeline-meet-you-where-you-work) | Unity Blog | 官方发布 | See how Unity Pipeline, works with the Unity CLI, the Unity  |
+| 7 | 15.0 | [How Vespertales uses custom flood fill lighting in Unity](https://unity.com/blog/vespertales-flood-fill-light) | Unity Blog | 官方发布 | Nebli Games Studios on developing a custom flood fill lighti |
+| 8 | 15.0 | [How Hell Maiden uses Unity’s Timeline for roguelite levels](https://unity.com/blog/hell-maiden-unity-timeline-level-design) | Unity Blog | 官方发布 | AstralShift built custom Unity Timeline tracks and clips to  |
+| 9 | 15.0 | [Designing Greak 2: Alliance of the Storms for solo, local, and online co-op](https://unity.com/blog/greak-2-unity-solo-local-online-co-op) | Unity Blog | 官方发布 | Discover how Navegante uses Unity and Photon Fusion to build |
+| 10 | 15.0 | [The Unity CLI 1.0 is here!](https://unity.com/the-unity-cli-1.0-is-here) | Unity Blog | 官方发布 | Unity CLI 1.0 is out of beta. Connect Claude Code, Codex, Gr |
+| 11 | 15.0 | [The gods are dead. But not forever: Inside Azra Games’ UnGodly](https://unity.com/blog/ungodly-azra-games-mobile-rpg-unity) | Unity Blog | 官方发布 | UnGodly is a dark-fantasy action RPG built with Unity for iP |
+| 12 | 12.0 | [How Elm Park Labs used AI to put experts in charge of VR training](https://unity.com/blog/elm-park-labs-vr-training) | Unity Blog | 官方发布 | Elm Park Labs built Unity editor tools with AI so experts ca |
+| 13 | 12.0 | [Data is king: What energy & offshore leaders are saying about AI-driven opportunities in real-time 3D simulation](https://unity.com/blog/unity-u-day-houston-energy-digital-twins-ai) | Unity Blog | 官方发布 | Learn about how leading energy companies can use Unity Indus |
+| 14 | 10.5 | [Inside the Unity Spark internal game jam: 5 winners, 5 very different games](https://unity.com/blog/unity-spark-internal-game-jam-2026) | Unity Blog | 官方发布 | Five Unity employees won an internal game jam with Unity Spa |
+| 15 | 10.5 | [Real-time 3D with Unity Industry: What to vibe code with Unity CLI and when to rely on the foundational infrastructure](https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure) | Unity Blog | 官方发布 | Where AI-assisted development helps on prototypes and UI, an |
+| 16 | 10.5 | [Synty Studios Joins Unity, Bringing Artist-Made Assets to Unity Spark](https://unity.com/blog/synty-studios-acquisition) | Unity Blog | 官方发布 | Unity has acquired Synty Studios, maker of the POLYGON 3D as |
+| 17 | 10.5 | [The top mobile games industry trends of the year | Week in Mobile Games podcast](https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast/) | PocketGamer.biz | 官方发布 | PocketGamer.biz head of content Craig Chapple, deputy editor |
+| 18 | 9.0 | [How Boyoung turned a childhood memory into a game with Unity Spark](https://unity.com/blog/boyoung-movie-tribute-game-unity-spark) | Unity Blog | 官方发布 | Boyoung, Unity's head of APAC marketing, had never made a ga |
+| 19 | 9.0 | [Stefanie put her Italian-American family in a video game with Unity Spark](https://unity.com/blog/stefanie-family-game-unity-spark) | Unity Blog | 官方发布 | Stefanie used Unity Spark to turn her loud Italian-American  |
+| 20 | 9.0 | [Find your video game idea in 10 questions](https://unity.com/blog/game-idea-generator) | Unity Blog | 官方发布 | Stuck on what to make? This game idea generator is a set of  |
 
 ---
 *由 GameDevRadar 生成 · 画像配置见 profile.json · 觉得哪类多了/少了就改画像, 别忍着*
