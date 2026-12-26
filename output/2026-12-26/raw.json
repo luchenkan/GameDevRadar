@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 7745,
-  "forks": 1154,
+  "stars": 7760,
+  "forks": 1156,
   "age_days": 30,
-  "velocity": 258.17,
+  "velocity": 258.67,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 3098.04
+  "score": 3104.04
  },
  {
   "source": "github",
@@ -63,13 +63,13 @@
    "unity",
    "voxel"
   ],
-  "stars": 3153,
-  "forks": 247,
+  "stars": 3163,
+  "forks": 248,
   "age_days": 35,
-  "velocity": 90.09,
+  "velocity": 90.37,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 630.63
+  "score": 632.59
  },
  {
   "source": "github",
@@ -94,13 +94,13 @@
    "webgl",
    "webgpu"
   ],
-  "stars": 431,
-  "forks": 42,
+  "stars": 443,
+  "forks": 44,
   "age_days": 10,
-  "velocity": 43.1,
+  "velocity": 44.3,
   "created": "2026-12-15",
   "relevance": 13.0,
-  "score": 560.3
+  "score": 575.9
  },
  {
   "source": "github",
@@ -137,32 +137,6 @@
   "created": "2026-12-15",
   "relevance": 10.5,
   "score": 415.8
- },
- {
-  "source": "github",
-  "title": "cayden970207/nb3-pixel-character-craft",
-  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-  "lang": "Python",
-  "topics": [
-   "agent-skill",
-   "cc0",
-   "gamedev",
-   "godot",
-   "indie-game",
-   "isometric",
-   "nano-banana-3",
-   "pixel-art",
-   "sprite-sheet",
-   "top-down"
-  ],
-  "stars": 1785,
-  "forks": 209,
-  "age_days": 12,
-  "velocity": 148.75,
-  "created": "2026-12-13",
-  "relevance": 2.5,
-  "score": 371.88
  },
  {
   "source": "github",
@@ -220,13 +194,39 @@
    "indie-games",
    "playtesting"
   ],
-  "stars": 403,
+  "stars": 413,
   "forks": 41,
   "age_days": 8,
-  "velocity": 50.38,
+  "velocity": 51.62,
   "created": "2026-12-17",
   "relevance": 7.0,
-  "score": 352.66
+  "score": 361.34
+ },
+ {
+  "source": "github",
+  "title": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "lang": "Python",
+  "topics": [
+   "agent-skill",
+   "cc0",
+   "gamedev",
+   "godot",
+   "indie-game",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "sprite-sheet",
+   "top-down"
+  ],
+  "stars": 1812,
+  "forks": 212,
+  "age_days": 13,
+  "velocity": 139.38,
+  "created": "2026-12-13",
+  "relevance": 2.5,
+  "score": 348.45
  },
  {
   "source": "github",
@@ -338,13 +338,13 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 1308,
+  "stars": 1311,
   "forks": 179,
   "age_days": 29,
-  "velocity": 45.1,
+  "velocity": 45.21,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 225.5
+  "score": 226.05
  },
  {
   "source": "github",
@@ -404,13 +404,49 @@
    "reproducible-research",
    "survival-game"
   ],
-  "stars": 1798,
+  "stars": 1802,
   "forks": 183,
-  "age_days": 31,
-  "velocity": 58.0,
+  "age_days": 32,
+  "velocity": 56.31,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 203.0
+  "score": 197.09
+ },
+ {
+  "source": "github",
+  "title": "Alexanderpolat09/polybrush",
+  "url": "https://github.com/Alexanderpolat09/polybrush",
+  "desc": "Polybrush is a 3D modeling and sculpting tool for Unity that lets developers blend textures, blend colors, and sculpt meshes directly inside the editor.",
+  "lang": "Rust",
+  "topics": [
+   "3d-modeling",
+   "cad",
+   "polybrush",
+   "polybrush-2026",
+   "polybrush-cad",
+   "polybrush-cfd",
+   "polybrush-demo",
+   "polybrush-desktop",
+   "polybrush-fea",
+   "polybrush-mesher",
+   "polybrush-modeling",
+   "polybrush-pc",
+   "polybrush-pro",
+   "polybrush-rendering",
+   "polybrush-review",
+   "polybrush-simulation",
+   "polybrush-solver",
+   "polybrush-tutorial",
+   "polybrush-windows",
+   "portable"
+  ],
+  "stars": 425,
+  "forks": 0,
+  "age_days": 12,
+  "velocity": 35.42,
+  "created": "2026-12-13",
+  "relevance": 4.5,
+  "score": 159.39
  },
  {
   "source": "github",
@@ -501,49 +537,13 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 564,
+  "stars": 565,
   "forks": 83,
   "age_days": 33,
-  "velocity": 17.09,
+  "velocity": 17.12,
   "created": "2026-11-22",
   "relevance": 9.0,
-  "score": 153.81
- },
- {
-  "source": "github",
-  "title": "Alexanderpolat09/polybrush",
-  "url": "https://github.com/Alexanderpolat09/polybrush",
-  "desc": "Polybrush is a 3D modeling and sculpting tool for Unity that lets developers blend textures, blend colors, and sculpt meshes directly inside the editor.",
-  "lang": "Rust",
-  "topics": [
-   "3d-modeling",
-   "cad",
-   "polybrush",
-   "polybrush-2026",
-   "polybrush-cad",
-   "polybrush-cfd",
-   "polybrush-demo",
-   "polybrush-desktop",
-   "polybrush-fea",
-   "polybrush-mesher",
-   "polybrush-modeling",
-   "polybrush-pc",
-   "polybrush-pro",
-   "polybrush-rendering",
-   "polybrush-review",
-   "polybrush-simulation",
-   "polybrush-solver",
-   "polybrush-tutorial",
-   "polybrush-windows",
-   "portable"
-  ],
-  "stars": 403,
-  "forks": 0,
-  "age_days": 12,
-  "velocity": 33.58,
-  "created": "2026-12-13",
-  "relevance": 4.5,
-  "score": 151.11
+  "score": 154.08
  },
  {
   "source": "github",
@@ -583,29 +583,39 @@
  },
  {
   "source": "github",
-  "title": "yuankui/wordrush",
-  "url": "https://github.com/yuankui/wordrush",
-  "desc": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
-  "lang": "",
+  "title": "Rare-Works/game-assets",
+  "url": "https://github.com/Rare-Works/game-assets",
+  "desc": "MCP server: AI agents find free game art (CC0, and CC-BY with the credits written for you), preview it, check its license, and place it in your project or right in your open Unity, Godot, Unreal or Blender scene. No second tool or engine MCP needed.",
+  "lang": "Python",
   "topics": [
-   "educational-game",
-   "english-learning",
-   "godot",
-   "godot-4",
-   "japanese-learning",
-   "jlpt",
-   "language-learning",
-   "spaced-repetition",
-   "vocabulary",
-   "word-game"
+   "3d-models",
+   "ai-agents",
+   "cc-by",
+   "cc0",
+   "claude",
+   "claude-code-plugin",
+   "game-assets",
+   "game-development",
+   "gamedev",
+   "icons",
+   "low-poly",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "paintings",
+   "pixel-art",
+   "sound-effects",
+   "sprites",
+   "textures",
+   "tilesets"
   ],
-  "stars": 192,
-  "forks": 23,
-  "age_days": 3,
-  "velocity": 64.0,
-  "created": "2026-12-22",
-  "relevance": 2.0,
-  "score": 128.0
+  "stars": 62,
+  "forks": 7,
+  "age_days": 6,
+  "velocity": 10.33,
+  "created": "2026-12-19",
+  "relevance": 12.0,
+  "score": 123.96
  },
  {
   "source": "github",
@@ -635,49 +645,13 @@
    "rust",
    "testing"
   ],
-  "stars": 944,
+  "stars": 946,
   "forks": 199,
   "age_days": 30,
-  "velocity": 31.47,
+  "velocity": 31.53,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 110.14
- },
- {
-  "source": "github",
-  "title": "Rare-Works/game-assets",
-  "url": "https://github.com/Rare-Works/game-assets",
-  "desc": "MCP server: AI agents find free game art (CC0, and CC-BY with the credits written for you), preview it, check its license, and place it in your project or right in your open Unity, Godot, Unreal or Blender scene. No second tool or engine MCP needed.",
-  "lang": "Python",
-  "topics": [
-   "3d-models",
-   "ai-agents",
-   "cc-by",
-   "cc0",
-   "claude",
-   "claude-code-plugin",
-   "game-assets",
-   "game-development",
-   "gamedev",
-   "icons",
-   "low-poly",
-   "mcp",
-   "mcp-server",
-   "model-context-protocol",
-   "paintings",
-   "pixel-art",
-   "sound-effects",
-   "sprites",
-   "textures",
-   "tilesets"
-  ],
-  "stars": 54,
-  "forks": 7,
-  "age_days": 6,
-  "velocity": 9.0,
-  "created": "2026-12-19",
-  "relevance": 12.0,
-  "score": 108.0
+  "score": 110.36
  },
  {
   "source": "github",
@@ -694,13 +668,39 @@
    "urp",
    "webgl"
   ],
-  "stars": 220,
+  "stars": 225,
   "forks": 47,
   "age_days": 15,
-  "velocity": 14.67,
+  "velocity": 15.0,
   "created": "2026-12-10",
   "relevance": 7.0,
-  "score": 102.69
+  "score": 105.0
+ },
+ {
+  "source": "github",
+  "title": "yuankui/wordrush",
+  "url": "https://github.com/yuankui/wordrush",
+  "desc": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
+  "lang": "",
+  "topics": [
+   "educational-game",
+   "english-learning",
+   "godot",
+   "godot-4",
+   "japanese-learning",
+   "jlpt",
+   "language-learning",
+   "spaced-repetition",
+   "vocabulary",
+   "word-game"
+  ],
+  "stars": 203,
+  "forks": 24,
+  "age_days": 4,
+  "velocity": 50.75,
+  "created": "2026-12-22",
+  "relevance": 2.0,
+  "score": 101.5
  },
  {
   "source": "github",
@@ -730,13 +730,13 @@
    "web-crawler",
    "web-scraping"
   ],
-  "stars": 270,
+  "stars": 297,
   "forks": 0,
   "age_days": 3,
-  "velocity": 90.0,
+  "velocity": 99.0,
   "created": "2026-12-22",
   "relevance": 1.0,
-  "score": 90.0
+  "score": 99.0
  },
  {
   "source": "github",
@@ -764,13 +764,13 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
-  "stars": 239,
+  "stars": 240,
   "forks": 34,
   "age_days": 21,
-  "velocity": 11.38,
+  "velocity": 11.43,
   "created": "2026-12-04",
   "relevance": 7.0,
-  "score": 79.66
+  "score": 80.01
  },
  {
   "source": "github",
@@ -851,13 +851,13 @@
   "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
   "lang": "Rust",
   "topics": [],
-  "stars": 280,
-  "forks": 34,
+  "stars": 282,
+  "forks": 35,
   "age_days": 19,
-  "velocity": 14.74,
+  "velocity": 14.84,
   "created": "2026-12-06",
   "relevance": 4.0,
-  "score": 58.96
+  "score": 59.36
  },
  {
   "source": "github",
@@ -897,21 +897,6 @@
  },
  {
   "source": "github",
-  "title": "gameautoresearch/gameautoresearch.github.io",
-  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
-  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
-  "lang": "Python",
-  "topics": [],
-  "stars": 518,
-  "forks": 35,
-  "age_days": 33,
-  "velocity": 15.7,
-  "created": "2026-11-22",
-  "relevance": 3.0,
-  "score": 47.1
- },
- {
-  "source": "github",
   "title": "ehu66666y/gamecue-ai",
   "url": "https://github.com/ehu66666y/gamecue-ai",
   "desc": "Fast on-device AI for games and embodied AI research. Partial observations, local models and optional review for Godot, Unity and C#. • 面向游戏与具身智能研究的端侧推理、有限感知与可选模型复核",
@@ -933,13 +918,28 @@
    "offline-ai",
    "unity"
   ],
-  "stars": 101,
+  "stars": 102,
   "forks": 0,
   "age_days": 12,
-  "velocity": 8.42,
+  "velocity": 8.5,
   "created": "2026-12-13",
   "relevance": 5.5,
-  "score": 46.31
+  "score": 46.75
+ },
+ {
+  "source": "github",
+  "title": "gameautoresearch/gameautoresearch.github.io",
+  "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+  "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+  "lang": "Python",
+  "topics": [],
+  "stars": 518,
+  "forks": 35,
+  "age_days": 34,
+  "velocity": 15.24,
+  "created": "2026-11-22",
+  "relevance": 3.0,
+  "score": 45.72
  },
  {
   "source": "github",
@@ -997,13 +997,13 @@
    "shaders",
    "vfx"
   ],
-  "stars": 136,
+  "stars": 137,
   "forks": 10,
   "age_days": 26,
-  "velocity": 5.23,
+  "velocity": 5.27,
   "created": "2026-11-29",
   "relevance": 7.5,
-  "score": 39.23
+  "score": 39.52
  },
  {
   "source": "github",
@@ -1082,13 +1082,28 @@
    "prompt-engineering",
    "prompts"
   ],
-  "stars": 302,
-  "forks": 49,
+  "stars": 303,
+  "forks": 50,
   "age_days": 12,
-  "velocity": 25.17,
+  "velocity": 25.25,
   "created": "2026-12-13",
   "relevance": 1.0,
-  "score": 25.17
+  "score": 25.25
+ },
+ {
+  "source": "github",
+  "title": "Quantum-Links/TunShiTianDi.Godot",
+  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
+  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 148,
+  "forks": 33,
+  "age_days": 12,
+  "velocity": 12.33,
+  "created": "2026-12-13",
+  "relevance": 2.0,
+  "score": 24.66
  },
  {
   "source": "github",
@@ -1122,21 +1137,6 @@
   "created": "2026-11-15",
   "relevance": 5.5,
   "score": 24.58
- },
- {
-  "source": "github",
-  "title": "Quantum-Links/TunShiTianDi.Godot",
-  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
-  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
-  "lang": "GDScript",
-  "topics": [],
-  "stars": 143,
-  "forks": 33,
-  "age_days": 12,
-  "velocity": 11.92,
-  "created": "2026-12-13",
-  "relevance": 2.0,
-  "score": 23.84
  },
  {
   "source": "Unity Blog",
@@ -1174,13 +1174,13 @@
    "sound-effects",
    "unity"
   ],
-  "stars": 115,
+  "stars": 116,
   "forks": 10,
-  "age_days": 33,
-  "velocity": 3.48,
+  "age_days": 34,
+  "velocity": 3.41,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 19.14
+  "score": 18.76
  },
  {
   "source": "80.lv",
@@ -1219,13 +1219,13 @@
   "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
   "lang": "JavaScript",
   "topics": [],
-  "stars": 175,
+  "stars": 178,
   "forks": 1,
   "age_days": 10,
-  "velocity": 17.5,
+  "velocity": 17.8,
   "created": "2026-12-16",
   "relevance": 1.0,
-  "score": 17.5
+  "score": 17.8
  },
  {
   "source": "Unity Blog",
@@ -1304,30 +1304,6 @@
   "score": 16.17
  },
  {
-  "source": "github",
-  "title": "ASMALLSHELL/Scallop-OpenSource",
-  "url": "https://github.com/ASMALLSHELL/Scallop-OpenSource",
-  "desc": "扇贝的开源仓库 · Unity 2D / URP 2D 渲染与性能优化泛用源码合集（双网格铺图 / 地板过渡与法线受光 / 零网格像素水体 / 日月长影 / 2 DrawCall 雨幕 / 移轴景深 / 像素相机防抖 / 分块增量刷新）",
-  "lang": "C#",
-  "topics": [
-   "gamedev",
-   "hlsl",
-   "pixel-art",
-   "shader",
-   "tilemap",
-   "unity",
-   "unity2d",
-   "urp"
-  ],
-  "stars": 47,
-  "forks": 15,
-  "age_days": 25,
-  "velocity": 1.88,
-  "created": "2026-11-30",
-  "relevance": 8.0,
-  "score": 15.04
- },
- {
   "source": "Unity Blog",
   "title": "Our commitment to meeting you where you work",
   "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
@@ -1354,6 +1330,21 @@
   "age_days": 1,
   "velocity": 3.0,
   "created": "Fri, 11 Dec 2026",
+  "relevance": 5.0,
+  "score": 15.0
+ },
+ {
+  "source": "Unity Blog",
+  "title": "How Hell Maiden uses Unity’s Timeline for roguelite levels",
+  "url": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
+  "desc": "AstralShift built custom Unity Timeline tracks and clips to schedule enemy waves, quests, and boss fights across each 12-minute run in roguelite Hell Maiden.",
+  "lang": "",
+  "topics": [],
+  "stars": 0,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 3.0,
+  "created": "Wed, 09 Dec 2026",
   "relevance": 5.0,
   "score": 15.0
  }
