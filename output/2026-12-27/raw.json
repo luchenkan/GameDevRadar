@@ -27,13 +27,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 7806,
-  "forks": 1162,
+  "stars": 7818,
+  "forks": 1164,
   "age_days": 31,
-  "velocity": 251.81,
+  "velocity": 252.19,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 3021.72
+  "score": 3026.28
  },
  {
   "source": "github",
@@ -42,13 +42,13 @@
   "desc": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
   "lang": "Python",
   "topics": [],
-  "stars": 147,
-  "forks": 10,
+  "stars": 152,
+  "forks": 12,
   "age_days": 1,
-  "velocity": 147.0,
+  "velocity": 152.0,
   "created": "2026-12-25",
   "relevance": 5.5,
-  "score": 808.5
+  "score": 836.0
  },
  {
   "source": "github",
@@ -78,13 +78,13 @@
    "unity",
    "voxel"
   ],
-  "stars": 3195,
+  "stars": 3198,
   "forks": 251,
   "age_days": 36,
-  "velocity": 88.75,
+  "velocity": 88.83,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 621.25
+  "score": 621.81
  },
  {
   "source": "github",
@@ -109,13 +109,13 @@
    "webgl",
    "webgpu"
   ],
-  "stars": 461,
-  "forks": 46,
+  "stars": 465,
+  "forks": 47,
   "age_days": 11,
-  "velocity": 41.91,
+  "velocity": 42.27,
   "created": "2026-12-15",
   "relevance": 13.0,
-  "score": 544.83
+  "score": 549.51
  },
  {
   "source": "github",
@@ -155,32 +155,6 @@
  },
  {
   "source": "github",
-  "title": "cayden970207/nb3-pixel-character-craft",
-  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-  "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-  "lang": "Python",
-  "topics": [
-   "agent-skill",
-   "cc0",
-   "gamedev",
-   "godot",
-   "indie-game",
-   "isometric",
-   "nano-banana-3",
-   "pixel-art",
-   "sprite-sheet",
-   "top-down"
-  ],
-  "stars": 1862,
-  "forks": 218,
-  "age_days": 13,
-  "velocity": 143.23,
-  "created": "2026-12-13",
-  "relevance": 2.5,
-  "score": 358.07
- },
- {
-  "source": "github",
   "title": "DeadInternetStudios/unslop-godot",
   "url": "https://github.com/DeadInternetStudios/unslop-godot",
   "desc": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
@@ -207,13 +181,13 @@
    "mcp-server",
    "static-analysis"
   ],
-  "stars": 1345,
+  "stars": 1346,
   "forks": 23,
   "age_days": 23,
-  "velocity": 58.48,
+  "velocity": 58.52,
   "created": "2026-12-03",
   "relevance": 6.0,
-  "score": 350.88
+  "score": 351.12
  },
  {
   "source": "github",
@@ -235,13 +209,39 @@
    "indie-games",
    "playtesting"
   ],
-  "stars": 435,
+  "stars": 436,
   "forks": 43,
   "age_days": 9,
-  "velocity": 48.33,
+  "velocity": 48.44,
   "created": "2026-12-17",
   "relevance": 7.0,
-  "score": 338.31
+  "score": 339.08
+ },
+ {
+  "source": "github",
+  "title": "cayden970207/nb3-pixel-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-craft",
+  "desc": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "lang": "Python",
+  "topics": [
+   "agent-skill",
+   "cc0",
+   "gamedev",
+   "godot",
+   "indie-game",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "sprite-sheet",
+   "top-down"
+  ],
+  "stars": 1877,
+  "forks": 218,
+  "age_days": 14,
+  "velocity": 134.07,
+  "created": "2026-12-13",
+  "relevance": 2.5,
+  "score": 335.17
  },
  {
   "source": "github",
@@ -378,36 +378,6 @@
  },
  {
   "source": "github",
-  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-  "lang": "Python",
-  "topics": [
-   "biorxiv",
-   "biosignals",
-   "electrophysiology",
-   "godot",
-   "language-models",
-   "llm",
-   "llm-agents",
-   "microelectrode-arrays",
-   "neural-signals",
-   "organoid",
-   "preprint",
-   "reinforcement-learning",
-   "reproducible-research",
-   "survival-game"
-  ],
-  "stars": 1825,
-  "forks": 186,
-  "age_days": 32,
-  "velocity": 57.03,
-  "created": "2026-11-24",
-  "relevance": 3.5,
-  "score": 199.61
- },
- {
-  "source": "github",
   "title": "kofij91/unity-industrial-collection",
   "url": "https://github.com/kofij91/unity-industrial-collection",
   "desc": "Unity Industrial Collection packages the company's real-time 3D engine for Windows plant and factory teams, with digital twin workflows and IoT data integration for equipment monitoring.",
@@ -470,13 +440,43 @@
    "polybrush-windows",
    "portable"
   ],
-  "stars": 537,
+  "stars": 563,
   "forks": 0,
   "age_days": 13,
-  "velocity": 41.31,
+  "velocity": 43.31,
   "created": "2026-12-13",
   "relevance": 4.5,
-  "score": 185.9
+  "score": 194.9
+ },
+ {
+  "source": "github",
+  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+  "lang": "Python",
+  "topics": [
+   "biorxiv",
+   "biosignals",
+   "electrophysiology",
+   "godot",
+   "language-models",
+   "llm",
+   "llm-agents",
+   "microelectrode-arrays",
+   "neural-signals",
+   "organoid",
+   "preprint",
+   "reinforcement-learning",
+   "reproducible-research",
+   "survival-game"
+  ],
+  "stars": 1833,
+  "forks": 186,
+  "age_days": 33,
+  "velocity": 55.55,
+  "created": "2026-11-24",
+  "relevance": 3.5,
+  "score": 194.42
  },
  {
   "source": "github",
@@ -495,13 +495,13 @@
    "pixel-art",
    "sprite-animation"
   ],
-  "stars": 583,
+  "stars": 588,
   "forks": 85,
   "age_days": 34,
-  "velocity": 17.15,
+  "velocity": 17.29,
   "created": "2026-11-22",
   "relevance": 9.0,
-  "score": 154.35
+  "score": 155.61
  },
  {
   "source": "github",
@@ -577,6 +577,33 @@
  },
  {
   "source": "github",
+  "title": "LucasLuchetta/GeoMeshy",
+  "url": "https://github.com/LucasLuchetta/GeoMeshy",
+  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "gamedev-framework",
+   "gamedev-library",
+   "gamedev-tools",
+   "mcp-tools",
+   "meshy",
+   "meshy-ai",
+   "models",
+   "modelsim",
+   "procedural-generation",
+   "studio"
+  ],
+  "stars": 316,
+  "forks": 37,
+  "age_days": 20,
+  "velocity": 15.8,
+  "created": "2026-12-06",
+  "relevance": 8.5,
+  "score": 134.3
+ },
+ {
+  "source": "github",
   "title": "Blu3Plus87/godot-4-4",
   "url": "https://github.com/Blu3Plus87/godot-4-4",
   "desc": "Godot 4 4 is a free open source game engine for 2D and 3D projects, giving developers a scene based editor and node system to build and export games.",
@@ -649,32 +676,6 @@
  },
  {
   "source": "github",
-  "title": "yuankui/wordrush",
-  "url": "https://github.com/yuankui/wordrush",
-  "desc": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
-  "lang": "",
-  "topics": [
-   "educational-game",
-   "english-learning",
-   "godot",
-   "godot-4",
-   "japanese-learning",
-   "jlpt",
-   "language-learning",
-   "spaced-repetition",
-   "vocabulary",
-   "word-game"
-  ],
-  "stars": 215,
-  "forks": 26,
-  "age_days": 4,
-  "velocity": 53.75,
-  "created": "2026-12-22",
-  "relevance": 2.0,
-  "score": 107.5
- },
- {
-  "source": "github",
   "title": "erkamyaman/rea-games",
   "url": "https://github.com/erkamyaman/rea-games",
   "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
@@ -711,29 +712,6 @@
  },
  {
   "source": "github",
-  "title": "csdjk/LcL-SilkAndShade",
-  "url": "https://github.com/csdjk/LcL-SilkAndShade",
-  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
-  "lang": "C#",
-  "topics": [
-   "cloth-simulation",
-   "hlsl",
-   "technical-art",
-   "toon-shader",
-   "unity",
-   "urp",
-   "webgl"
-  ],
-  "stars": 236,
-  "forks": 50,
-  "age_days": 16,
-  "velocity": 14.75,
-  "created": "2026-12-10",
-  "relevance": 7.0,
-  "score": 103.25
- },
- {
-  "source": "github",
   "title": "Coretree25/stagehand",
   "url": "https://github.com/Coretree25/stagehand",
   "desc": "For QA engineers testing web apps, Stagehand is the browser automation framework that drives pages with natural-language actions and verifies results.",
@@ -760,13 +738,62 @@
    "web-crawler",
    "web-scraping"
   ],
-  "stars": 411,
+  "stars": 427,
   "forks": 0,
   "age_days": 4,
-  "velocity": 102.75,
+  "velocity": 106.75,
   "created": "2026-12-22",
   "relevance": 1.0,
-  "score": 102.75
+  "score": 106.75
+ },
+ {
+  "source": "github",
+  "title": "csdjk/LcL-SilkAndShade",
+  "url": "https://github.com/csdjk/LcL-SilkAndShade",
+  "desc": "丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
+  "lang": "C#",
+  "topics": [
+   "cloth-simulation",
+   "hlsl",
+   "technical-art",
+   "toon-shader",
+   "unity",
+   "urp",
+   "webgl"
+  ],
+  "stars": 236,
+  "forks": 50,
+  "age_days": 16,
+  "velocity": 14.75,
+  "created": "2026-12-10",
+  "relevance": 7.0,
+  "score": 103.25
+ },
+ {
+  "source": "github",
+  "title": "yuankui/wordrush",
+  "url": "https://github.com/yuankui/wordrush",
+  "desc": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D Godot game for Chinese speakers learning English and Japanese vocabulary.",
+  "lang": "",
+  "topics": [
+   "educational-game",
+   "english-learning",
+   "godot",
+   "godot-4",
+   "japanese-learning",
+   "jlpt",
+   "language-learning",
+   "spaced-repetition",
+   "vocabulary",
+   "word-game"
+  ],
+  "stars": 216,
+  "forks": 27,
+  "age_days": 5,
+  "velocity": 43.2,
+  "created": "2026-12-22",
+  "relevance": 2.0,
+  "score": 86.4
  },
  {
   "source": "github",
@@ -837,21 +864,6 @@
   "created": "2026-12-15",
   "relevance": 2.0,
   "score": 70.72
- },
- {
-  "source": "github",
-  "title": "LucasLuchetta/GeoMeshy",
-  "url": "https://github.com/LucasLuchetta/GeoMeshy",
-  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
-  "lang": "Rust",
-  "topics": [],
-  "stars": 312,
-  "forks": 36,
-  "age_days": 20,
-  "velocity": 15.6,
-  "created": "2026-12-06",
-  "relevance": 4.0,
-  "score": 62.4
  },
  {
   "source": "github",
@@ -929,11 +941,11 @@
   "topics": [],
   "stars": 518,
   "forks": 35,
-  "age_days": 34,
-  "velocity": 15.24,
+  "age_days": 35,
+  "velocity": 14.8,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 45.72
+  "score": 44.4
  },
  {
   "source": "github",
@@ -1035,6 +1047,30 @@
  },
  {
   "source": "github",
+  "title": "sangcodex/Windpost",
+  "url": "https://github.com/sangcodex/Windpost",
+  "desc": "Windpost (风栖邮湾) — Cozy lakeside town-builder, postal bay sandbox & roam experience in Unity 6.7 LTS (URP) + Blender WPM3",
+  "lang": "Python",
+  "topics": [
+   "blender",
+   "cozy-game",
+   "gamedev",
+   "town-builder",
+   "unity",
+   "unity6",
+   "urp",
+   "webgl"
+  ],
+  "stars": 6,
+  "forks": 0,
+  "age_days": 1,
+  "velocity": 6.0,
+  "created": "2026-12-26",
+  "relevance": 5.5,
+  "score": 33.0
+ },
+ {
+  "source": "github",
   "title": "SaiSubhashYeniganti/got-intro-for-your-city",
   "url": "https://github.com/SaiSubhashYeniganti/got-intro-for-your-city",
   "desc": "Create a Game of Thrones-inspired intro for your own city with Blender and an AI agent. Includes an editable Charminar example and a guided city workflow.",
@@ -1055,6 +1091,21 @@
   "created": "2026-12-18",
   "relevance": 8.0,
   "score": 28.96
+ },
+ {
+  "source": "github",
+  "title": "Quantum-Links/TunShiTianDi.Godot",
+  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
+  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 162,
+  "forks": 36,
+  "age_days": 13,
+  "velocity": 12.46,
+  "created": "2026-12-13",
+  "relevance": 2.0,
+  "score": 24.92
  },
  {
   "source": "github",
@@ -1080,21 +1131,6 @@
   "created": "2026-12-16",
   "relevance": 8.0,
   "score": 24.8
- },
- {
-  "source": "github",
-  "title": "Quantum-Links/TunShiTianDi.Godot",
-  "url": "https://github.com/Quantum-Links/TunShiTianDi.Godot",
-  "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
-  "lang": "GDScript",
-  "topics": [],
-  "stars": 161,
-  "forks": 35,
-  "age_days": 13,
-  "velocity": 12.38,
-  "created": "2026-12-13",
-  "relevance": 2.0,
-  "score": 24.76
  },
  {
   "source": "github",
@@ -1195,11 +1231,11 @@
   ],
   "stars": 118,
   "forks": 10,
-  "age_days": 34,
-  "velocity": 3.47,
+  "age_days": 35,
+  "velocity": 3.37,
   "created": "2026-11-22",
   "relevance": 5.5,
-  "score": 19.09
+  "score": 18.54
  },
  {
   "source": "80.lv",
@@ -1223,13 +1259,13 @@
   "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
   "lang": "JavaScript",
   "topics": [],
-  "stars": 192,
+  "stars": 196,
   "forks": 1,
   "age_days": 11,
-  "velocity": 17.45,
+  "velocity": 17.82,
   "created": "2026-12-16",
   "relevance": 1.0,
-  "score": 17.45
+  "score": 17.82
  },
  {
   "source": "Unity Blog",
@@ -1303,21 +1339,6 @@
   "age_days": 1,
   "velocity": 3.0,
   "created": "Thu, 17 Dec 2026",
-  "relevance": 5.0,
-  "score": 15.0
- },
- {
-  "source": "Unity Blog",
-  "title": "How Vespertales uses custom flood fill lighting in Unity",
-  "url": "https://unity.com/blog/vespertales-flood-fill-light",
-  "desc": "Nebli Games Studios on developing a custom flood fill lighting system for Vespertales, bringing dynamic lighting and soft shadows to a procedural world.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Fri, 11 Dec 2026",
   "relevance": 5.0,
   "score": 15.0
  }
