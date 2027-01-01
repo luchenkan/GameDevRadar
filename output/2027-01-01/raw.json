@@ -27,13 +27,13 @@
    "sprites",
    "weather-effects"
   ],
-  "stars": 3962,
-  "forks": 230,
+  "stars": 4308,
+  "forks": 235,
   "age_days": 1,
-  "velocity": 3962.0,
+  "velocity": 4308.0,
   "created": "2026-12-30",
   "relevance": 9.5,
-  "score": 37639.0
+  "score": 40926.0
  },
  {
   "source": "github",
@@ -63,13 +63,13 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 8283,
-  "forks": 1224,
+  "stars": 8290,
+  "forks": 1226,
   "age_days": 36,
-  "velocity": 230.08,
+  "velocity": 230.28,
   "created": "2026-11-25",
   "relevance": 12.0,
-  "score": 2760.96
+  "score": 2763.36
  },
  {
   "source": "github",
@@ -99,13 +99,13 @@
    "unity",
    "voxel"
   ],
-  "stars": 3343,
+  "stars": 3348,
   "forks": 272,
   "age_days": 41,
-  "velocity": 81.54,
+  "velocity": 81.66,
   "created": "2026-11-20",
   "relevance": 7.0,
-  "score": 570.78
+  "score": 571.62
  },
  {
   "source": "github",
@@ -130,13 +130,13 @@
    "webgl",
    "webgpu"
   ],
-  "stars": 538,
-  "forks": 61,
+  "stars": 540,
+  "forks": 62,
   "age_days": 16,
-  "velocity": 33.62,
+  "velocity": 33.75,
   "created": "2026-12-15",
   "relevance": 13.0,
-  "score": 437.06
+  "score": 438.75
  },
  {
   "source": "github",
@@ -156,13 +156,13 @@
    "sprite-sheet",
    "top-down"
   ],
-  "stars": 2306,
+  "stars": 2317,
   "forks": 267,
-  "age_days": 18,
-  "velocity": 128.11,
+  "age_days": 19,
+  "velocity": 121.95,
   "created": "2026-12-13",
   "relevance": 2.5,
-  "score": 320.28
+  "score": 304.88
  },
  {
   "source": "github",
@@ -218,13 +218,13 @@
    "unity-shader",
    "windows"
   ],
-  "stars": 156,
+  "stars": 175,
   "forks": 0,
   "age_days": 5,
-  "velocity": 31.2,
+  "velocity": 35.0,
   "created": "2026-12-27",
   "relevance": 8.0,
-  "score": 249.6
+  "score": 280.0
  },
  {
   "source": "github",
@@ -233,13 +233,13 @@
   "desc": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
   "lang": "Python",
   "topics": [],
-  "stars": 270,
+  "stars": 271,
   "forks": 20,
   "age_days": 6,
-  "velocity": 45.0,
+  "velocity": 45.17,
   "created": "2026-12-25",
   "relevance": 5.5,
-  "score": 247.5
+  "score": 248.44
  },
  {
   "source": "github",
@@ -271,6 +271,32 @@
  },
  {
   "source": "github",
+  "title": "judyc09/unity-plus-2023",
+  "url": "https://github.com/judyc09/unity-plus-2023",
+  "desc": "Unity Plus 2023; real-time 3D development platform for Windows desktop; scene editor, physics simulation and multiplatform build pipeline. Indie and mid-size game studios.",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "animation",
+   "desktop-app",
+   "graphic-design",
+   "unity",
+   "unity-3d",
+   "unity-asset",
+   "unity-plus-2023",
+   "unity-ui",
+   "windows"
+  ],
+  "stars": 189,
+  "forks": 0,
+  "age_days": 5,
+  "velocity": 37.8,
+  "created": "2026-12-27",
+  "relevance": 6.0,
+  "score": 226.8
+ },
+ {
+  "source": "github",
   "title": "opengamehq/game-character-database",
   "url": "https://github.com/opengamehq/game-character-database",
   "desc": "Free game character database: 2,375 original 3D characters, rigged and animated, as GLB and FBX for Unity, Unreal, Godot, Blender and three.js. MCP server, CLI and API.",
@@ -297,13 +323,65 @@
    "unreal-engine",
    "vibe-coding"
   ],
-  "stars": 221,
-  "forks": 28,
+  "stars": 226,
+  "forks": 29,
   "age_days": 9,
-  "velocity": 24.56,
+  "velocity": 25.11,
   "created": "2026-12-22",
   "relevance": 9.0,
-  "score": 221.04
+  "score": 225.99
+ },
+ {
+  "source": "github",
+  "title": "Michellemehta2005/unity-personal-2026",
+  "url": "https://github.com/Michellemehta2005/unity-personal-2026",
+  "desc": "Unity Personal 2026 is a 2D and 3D game engine that lets solo developers build and publish interactive projects for multiple platforms.",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "animation",
+   "desktop-app",
+   "graphic-design",
+   "unity",
+   "unity-3d",
+   "unity-asset",
+   "unity-ci",
+   "unity-personal-2026",
+   "windows"
+  ],
+  "stars": 181,
+  "forks": 0,
+  "age_days": 5,
+  "velocity": 36.2,
+  "created": "2026-12-27",
+  "relevance": 6.0,
+  "score": 217.2
+ },
+ {
+  "source": "github",
+  "title": "nunesashley22/unity-pro-6-lts",
+  "url": "https://github.com/nunesashley22/unity-pro-6-lts",
+  "desc": "Unity Pro 6 Lts; real-time 3D engine and editor for Windows desktop; scene editing, lighting and physics, cross-platform builds. Game and simulation developers.",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "animation",
+   "desktop-app",
+   "graphic-design",
+   "unity",
+   "unity-3d",
+   "unity-6",
+   "unity-catalog",
+   "unity-pro-6-lts",
+   "windows"
+  ],
+  "stars": 170,
+  "forks": 0,
+  "age_days": 5,
+  "velocity": 34.0,
+  "created": "2026-12-27",
+  "relevance": 6.0,
+  "score": 204.0
  },
  {
   "source": "github",
@@ -316,39 +394,40 @@
    "azurpromilia",
    "unity"
   ],
-  "stars": 1385,
-  "forks": 188,
+  "stars": 1389,
+  "forks": 189,
   "age_days": 35,
-  "velocity": 39.57,
+  "velocity": 39.69,
   "created": "2026-11-26",
   "relevance": 5.0,
-  "score": 197.85
+  "score": 198.45
  },
  {
   "source": "github",
-  "title": "judyc09/unity-plus-2023",
-  "url": "https://github.com/judyc09/unity-plus-2023",
-  "desc": "Unity Plus 2023; real-time 3D development platform for Windows desktop; scene editor, physics simulation and multiplatform build pipeline. Indie and mid-size game studios.",
-  "lang": "Rust",
+  "title": "cayden970207/pixel-barista",
+  "url": "https://github.com/cayden970207/pixel-barista",
+  "desc": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
+  "lang": "",
   "topics": [
-   "3d",
-   "animation",
-   "desktop-app",
-   "graphic-design",
-   "unity",
-   "unity-3d",
-   "unity-asset",
-   "unity-plus-2023",
-   "unity-ui",
-   "windows"
+   "agent-skills",
+   "antigravity",
+   "awesome-list",
+   "claude-code-plugin",
+   "curated-list",
+   "game-dev",
+   "godot4",
+   "isometric",
+   "nano-banana-3",
+   "pixel-art",
+   "spritesheet"
   ],
-  "stars": 163,
-  "forks": 0,
-  "age_days": 5,
-  "velocity": 32.6,
-  "created": "2026-12-27",
-  "relevance": 6.0,
-  "score": 195.6
+  "stars": 263,
+  "forks": 26,
+  "age_days": 14,
+  "velocity": 18.79,
+  "created": "2026-12-17",
+  "relevance": 8.5,
+  "score": 159.72
  },
  {
   "source": "github",
@@ -374,66 +453,37 @@
   ],
   "stars": 1728,
   "forks": 187,
-  "age_days": 37,
-  "velocity": 46.7,
+  "age_days": 38,
+  "velocity": 45.47,
   "created": "2026-11-24",
   "relevance": 3.5,
-  "score": 163.45
+  "score": 159.14
  },
  {
   "source": "github",
-  "title": "cayden970207/pixel-barista",
-  "url": "https://github.com/cayden970207/pixel-barista",
-  "desc": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
-  "lang": "",
+  "title": "ShortServer1985/godot-engine-mono-3-5",
+  "url": "https://github.com/ShortServer1985/godot-engine-mono-3-5",
+  "desc": "Godot Engine Mono 3 5 is a C# scripting build of the open source Godot game engine. Includes C# 7 support, Mono embedding and .NET assembly export for Windows.",
+  "lang": "Rust",
   "topics": [
-   "agent-skills",
-   "antigravity",
-   "awesome-list",
-   "claude-code-plugin",
-   "curated-list",
-   "game-dev",
-   "godot4",
-   "isometric",
-   "nano-banana-3",
-   "pixel-art",
-   "spritesheet"
-  ],
-  "stars": 262,
-  "forks": 26,
-  "age_days": 14,
-  "velocity": 18.71,
-  "created": "2026-12-17",
-  "relevance": 8.5,
-  "score": 159.03
- },
- {
-  "source": "github",
-  "title": "PandhuWibowo/asia-3d-assets",
-  "url": "https://github.com/PandhuWibowo/asia-3d-assets",
-  "desc": "Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender.",
-  "lang": "Python",
-  "topics": [
-   "3d-models",
-   "blender",
-   "blender-python",
-   "game-assets",
-   "glb",
-   "gltf",
+   "3d",
+   "animation",
+   "desktop-app",
    "godot",
-   "indonesia",
-   "low-poly",
-   "pbr",
-   "southeast-asia",
-   "threejs"
+   "godot-demo",
+   "godot-engine-mono-3-5",
+   "godot-game",
+   "godot-mono",
+   "graphic-design",
+   "windows"
   ],
-  "stars": 172,
-  "forks": 19,
-  "age_days": 6,
-  "velocity": 28.67,
-  "created": "2026-12-25",
-  "relevance": 5.0,
-  "score": 143.35
+  "stars": 182,
+  "forks": 0,
+  "age_days": 5,
+  "velocity": 36.4,
+  "created": "2026-12-27",
+  "relevance": 4.0,
+  "score": 145.6
  },
  {
   "source": "github",
@@ -459,6 +509,33 @@
   "created": "2026-11-22",
   "relevance": 9.0,
   "score": 141.66
+ },
+ {
+  "source": "github",
+  "title": "LucasLuchetta/GeoMeshy",
+  "url": "https://github.com/LucasLuchetta/GeoMeshy",
+  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+  "lang": "Rust",
+  "topics": [
+   "3d",
+   "gamedev-framework",
+   "gamedev-library",
+   "gamedev-tools",
+   "mcp-tools",
+   "meshy",
+   "meshy-ai",
+   "models",
+   "modelsim",
+   "procedural-generation",
+   "studio"
+  ],
+  "stars": 380,
+  "forks": 42,
+  "age_days": 25,
+  "velocity": 15.2,
+  "created": "2026-12-06",
+  "relevance": 8.5,
+  "score": 129.2
  },
  {
   "source": "github",
@@ -498,56 +575,31 @@
  },
  {
   "source": "github",
-  "title": "ShortServer1985/godot-engine-mono-3-5",
-  "url": "https://github.com/ShortServer1985/godot-engine-mono-3-5",
-  "desc": "Godot Engine Mono 3 5 is a C# scripting build of the open source Godot game engine. Includes C# 7 support, Mono embedding and .NET assembly export for Windows.",
-  "lang": "Rust",
+  "title": "PandhuWibowo/asia-3d-assets",
+  "url": "https://github.com/PandhuWibowo/asia-3d-assets",
+  "desc": "Free 3D assets of everyday Indonesia: ojol riders, motorbikes, market stalls, and more. Game-ready GLB for Godot, Unity, Unreal, and Blender.",
+  "lang": "Python",
   "topics": [
-   "3d",
-   "animation",
-   "desktop-app",
+   "3d-models",
+   "blender",
+   "blender-python",
+   "game-assets",
+   "glb",
+   "gltf",
    "godot",
-   "godot-demo",
-   "godot-engine-mono-3-5",
-   "godot-game",
-   "godot-mono",
-   "graphic-design",
-   "windows"
+   "indonesia",
+   "low-poly",
+   "pbr",
+   "southeast-asia",
+   "threejs"
   ],
-  "stars": 161,
-  "forks": 0,
-  "age_days": 5,
-  "velocity": 32.2,
-  "created": "2026-12-27",
-  "relevance": 4.0,
-  "score": 128.8
- },
- {
-  "source": "github",
-  "title": "LucasLuchetta/GeoMeshy",
-  "url": "https://github.com/LucasLuchetta/GeoMeshy",
-  "desc": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
-  "lang": "Rust",
-  "topics": [
-   "3d",
-   "gamedev-framework",
-   "gamedev-library",
-   "gamedev-tools",
-   "mcp-tools",
-   "meshy",
-   "meshy-ai",
-   "models",
-   "modelsim",
-   "procedural-generation",
-   "studio"
-  ],
-  "stars": 378,
-  "forks": 42,
-  "age_days": 25,
-  "velocity": 15.12,
-  "created": "2026-12-06",
-  "relevance": 8.5,
-  "score": 128.52
+  "stars": 174,
+  "forks": 19,
+  "age_days": 7,
+  "velocity": 24.86,
+  "created": "2026-12-25",
+  "relevance": 5.0,
+  "score": 124.3
  },
  {
   "source": "github",
@@ -564,13 +616,28 @@
    "urp",
    "webgl"
   ],
-  "stars": 293,
-  "forks": 57,
+  "stars": 294,
+  "forks": 58,
   "age_days": 21,
-  "velocity": 13.95,
+  "velocity": 14.0,
   "created": "2026-12-10",
   "relevance": 7.0,
-  "score": 97.65
+  "score": 98.0
+ },
+ {
+  "source": "github",
+  "title": "Quantum-Links/TunShiTianDi2.Godot",
+  "url": "https://github.com/Quantum-Links/TunShiTianDi2.Godot",
+  "desc": "《吞食天地2诸葛孔明传》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓",
+  "lang": "GDScript",
+  "topics": [],
+  "stars": 191,
+  "forks": 43,
+  "age_days": 4,
+  "velocity": 47.75,
+  "created": "2026-12-27",
+  "relevance": 2.0,
+  "score": 95.5
  },
  {
   "source": "github",
@@ -600,28 +667,13 @@
    "rust",
    "testing"
   ],
-  "stars": 981,
+  "stars": 982,
   "forks": 206,
-  "age_days": 36,
-  "velocity": 27.25,
+  "age_days": 37,
+  "velocity": 26.54,
   "created": "2026-11-25",
   "relevance": 3.5,
-  "score": 95.38
- },
- {
-  "source": "github",
-  "title": "Quantum-Links/TunShiTianDi2.Godot",
-  "url": "https://github.com/Quantum-Links/TunShiTianDi2.Godot",
-  "desc": "《吞食天地2诸葛孔明传》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓",
-  "lang": "GDScript",
-  "topics": [],
-  "stars": 186,
-  "forks": 38,
-  "age_days": 4,
-  "velocity": 46.5,
-  "created": "2026-12-27",
-  "relevance": 2.0,
-  "score": 93.0
+  "score": 92.89
  },
  {
   "source": "github",
@@ -666,32 +718,13 @@
   "desc": "Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation engine for AI agents, game engines, and robotics",
   "lang": "Rust",
   "topics": [],
-  "stars": 281,
-  "forks": 43,
+  "stars": 282,
+  "forks": 42,
   "age_days": 27,
-  "velocity": 10.41,
+  "velocity": 10.44,
   "created": "2026-12-04",
   "relevance": 7.0,
-  "score": 72.87
- },
- {
-  "source": "github",
-  "title": "CabbirdAP/Kibo",
-  "url": "https://github.com/CabbirdAP/Kibo",
-  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
-  "lang": "C++",
-  "topics": [
-   "azur-promilia",
-   "azurpromilia",
-   "unity"
-  ],
-  "stars": 400,
-  "forks": 79,
-  "age_days": 29,
-  "velocity": 13.79,
-  "created": "2026-12-03",
-  "relevance": 5.0,
-  "score": 68.95
+  "score": 73.08
  },
  {
   "source": "github",
@@ -721,39 +754,32 @@
    "web-crawler",
    "web-scraping"
   ],
-  "stars": 612,
+  "stars": 631,
   "forks": 0,
   "age_days": 9,
-  "velocity": 68.0,
+  "velocity": 70.11,
   "created": "2026-12-22",
   "relevance": 1.0,
-  "score": 68.0
+  "score": 70.11
  },
  {
   "source": "github",
-  "title": "yuankui/wordrush",
-  "url": "https://github.com/yuankui/wordrush",
-  "desc": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D game for learning English and Japanese vocabulary. Discord: https://discord.gg/VQBsXxF8Q",
-  "lang": "",
+  "title": "CabbirdAP/Kibo",
+  "url": "https://github.com/CabbirdAP/Kibo",
+  "desc": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+  "lang": "C++",
   "topics": [
-   "educational-game",
-   "english-learning",
-   "godot",
-   "godot-4",
-   "japanese-learning",
-   "jlpt",
-   "language-learning",
-   "spaced-repetition",
-   "vocabulary",
-   "word-game"
+   "azur-promilia",
+   "azurpromilia",
+   "unity"
   ],
-  "stars": 266,
-  "forks": 36,
-  "age_days": 9,
-  "velocity": 29.56,
-  "created": "2026-12-22",
-  "relevance": 2.0,
-  "score": 59.12
+  "stars": 400,
+  "forks": 79,
+  "age_days": 29,
+  "velocity": 13.79,
+  "created": "2026-12-03",
+  "relevance": 5.0,
+  "score": 68.95
  },
  {
   "source": "github",
@@ -793,6 +819,32 @@
  },
  {
   "source": "github",
+  "title": "yuankui/wordrush",
+  "url": "https://github.com/yuankui/wordrush",
+  "desc": "单词斩怪大作战（Word Rush）｜边打怪边背单词，学英语和日语。选对词义就出招，连续答对触发连击。免费、无广告、无需注册。A 3D game for learning English and Japanese vocabulary. Discord: https://discord.gg/VQBsXxF8Q",
+  "lang": "",
+  "topics": [
+   "educational-game",
+   "english-learning",
+   "godot",
+   "godot-4",
+   "japanese-learning",
+   "jlpt",
+   "language-learning",
+   "spaced-repetition",
+   "vocabulary",
+   "word-game"
+  ],
+  "stars": 266,
+  "forks": 36,
+  "age_days": 10,
+  "velocity": 26.6,
+  "created": "2026-12-22",
+  "relevance": 2.0,
+  "score": 53.2
+ },
+ {
+  "source": "github",
   "title": "EduardMalkhasyan/Directional-Impostor-Unity",
   "url": "https://github.com/EduardMalkhasyan/Directional-Impostor-Unity",
   "desc": "Unity 6 URP impostor baker. Keep existing LODs, cross-fade to directional cards or 10-triangle buildings, and track triangle savings. MIT with three playable samples.",
@@ -829,49 +881,13 @@
    "offline-ai",
    "unity"
   ],
-  "stars": 160,
+  "stars": 161,
   "forks": 1,
-  "age_days": 18,
-  "velocity": 8.89,
+  "age_days": 19,
+  "velocity": 8.47,
   "created": "2026-12-13",
   "relevance": 5.5,
-  "score": 48.9
- },
- {
-  "source": "github",
-  "title": "Garume/MeatMotion",
-  "url": "https://github.com/Garume/MeatMotion",
-  "desc": "Fast, seekable tweens and sequences for Unity 6.3+, with a LitMotion-compatible API. Open source, MIT.",
-  "lang": "C#",
-  "topics": [
-   "animation",
-   "burst",
-   "csharp",
-   "dotween",
-   "gamedev",
-   "jobs",
-   "litmotion",
-   "performance",
-   "primetween",
-   "sequence",
-   "tween",
-   "tween-library",
-   "tweening",
-   "ui-animation",
-   "unity",
-   "unity-package",
-   "unity3d",
-   "unity6",
-   "upm",
-   "upm-package"
-  ],
-  "stars": 155,
-  "forks": 6,
-  "age_days": 26,
-  "velocity": 5.96,
-  "created": "2026-12-05",
-  "relevance": 7.5,
-  "score": 44.7
+  "score": 46.59
  },
  {
   "source": "github",
@@ -918,11 +934,11 @@
   "topics": [],
   "stars": 522,
   "forks": 36,
-  "age_days": 39,
-  "velocity": 13.38,
+  "age_days": 40,
+  "velocity": 13.05,
   "created": "2026-11-22",
   "relevance": 3.0,
-  "score": 40.14
+  "score": 39.15
  },
  {
   "source": "github",
@@ -1076,13 +1092,13 @@
   "desc": "《吞食天地》HD-2D 版 · 林克斯制作的非官方同人作品。使用 Godot 4.8 和 GDScript 开发，支持 Windows 与安卓，包含八章战役、地形计策、阵法、名将装备掉落与通关挑战。",
   "lang": "GDScript",
   "topics": [],
-  "stars": 227,
+  "stars": 229,
   "forks": 62,
   "age_days": 18,
-  "velocity": 12.61,
+  "velocity": 12.72,
   "created": "2026-12-13",
   "relevance": 2.0,
-  "score": 25.22
+  "score": 25.44
  },
  {
   "source": "github",
@@ -1102,13 +1118,13 @@
    "unity",
    "unreal-engine"
   ],
-  "stars": 46,
-  "forks": 12,
+  "stars": 47,
+  "forks": 13,
   "age_days": 15,
-  "velocity": 3.07,
+  "velocity": 3.13,
   "created": "2026-12-16",
   "relevance": 8.0,
-  "score": 24.56
+  "score": 25.04
  },
  {
   "source": "github",
@@ -1145,13 +1161,13 @@
   "desc": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
   "lang": "JavaScript",
   "topics": [],
-  "stars": 300,
+  "stars": 305,
   "forks": 1,
   "age_days": 16,
-  "velocity": 18.75,
+  "velocity": 19.06,
   "created": "2026-12-16",
   "relevance": 1.0,
-  "score": 18.75
+  "score": 19.06
  },
  {
   "source": "github",
@@ -1276,21 +1292,6 @@
   "age_days": 1,
   "velocity": 3.0,
   "created": "Wed, 09 Dec 2026",
-  "relevance": 5.0,
-  "score": 15.0
- },
- {
-  "source": "Unity Blog",
-  "title": "Designing Greak 2: Alliance of the Storms for solo, local, and online co-op",
-  "url": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
-  "desc": "Discover how Navegante uses Unity and Photon Fusion to build Greak 2 for solo, local, and online co-op, with shared systems and optimized performance.",
-  "lang": "",
-  "topics": [],
-  "stars": 0,
-  "forks": 0,
-  "age_days": 1,
-  "velocity": 3.0,
-  "created": "Thu, 03 Dec 2026",
   "relevance": 5.0,
   "score": 15.0
  }
